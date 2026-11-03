@@ -57,6 +57,18 @@ if (movers.length) {
   out.push('');
 }
 
+const fresh = db.repos.filter((r) => r.created_at >= daysAgo(180)).sort((a, b) => b.stars - a.stars);
+if (fresh.length) {
+  out.push('## New open source radar (created in the last 6 months)');
+  out.push('');
+  out.push('| Repo | Stars | Created | Category | Why founders care |');
+  out.push('|---|---:|---|---|---|');
+  for (const r of fresh.slice(0, 40)) {
+    out.push(`| [${r.full_name}](${r.url}) | ${fmt(r.stars)} | ${r.created_at} | ${categories.find((c) => c.id === r.category)?.name} | ${esc(r.why_for_founders)} |`);
+  }
+  out.push('');
+}
+
 for (const c of categories) {
   const list = byCat.get(c.id);
   out.push(`## <a id="${c.id}"></a>${c.name}`);
@@ -81,4 +93,4 @@ out.push('');
 out.push('Stars refresh daily via the GitHub search API; new candidates are curated by a [looprail](https://github.com/saimeda32/looprail) loop (`looprail.yaml`) that adds a one-line "why founders care" and is checked by an independent critic. See [`data/categories.yaml`](data/categories.yaml) for the queries behind each category.');
 out.push('');
 fs.writeFileSync(FILES.readme, out.join('\n'));
-console.log(`README.md rendered: ${db.repos.length} repos, ${recent.length} added this week, ${movers.length} movers`);
+console.log(`README.md rendered: ${db.repos.length} repos, ${recent.length} added this week, ${fresh.length} created in last 6 months, ${movers.length} movers`);

@@ -7032,3 +7032,268 @@ repos:
     tags:
       - billing
       - invoicing
+  - full_name: odysseus-dev/odysseus
+    url: https://github.com/odysseus-dev/odysseus
+    description: Self-hosted AI workspace.
+    stars: 94974
+    language: Python
+    created_at: 2026-05-31
+    pushed_at: 2026-11-03
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Self-hosted AI workspace you can deploy on your own infra, keeping data in-house
+      and cutting SaaS AI subscription costs.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: ayghri/i-have-adhd
+    url: https://github.com/ayghri/i-have-adhd
+    description: A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+    stars: 59883
+    language: Python
+    created_at: 2026-05-13
+    pushed_at: 2026-10-19
+    topics:
+      - adhd
+      - claude-
+      - claude-code-plugin
+      - claude-skills
+      - developer-tools
+      - productivity
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Claude Code skill that forces concise, direct answers from your coding agent —
+      makes AI-assisted development faster when you need results quickly.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: cloudflare/security-audit-skill
+    url: https://github.com/cloudflare/security-audit-skill
+    description: A coding-agent skill for multi-phase security audits with independently verified,
+      machine-readable findings
+    stars: 57723
+    language: JavaScript
+    created_at: 2026-06-18
+    pushed_at: 2026-09-14
+    topics: []
+    archived: false
+    category: engineering-foundations
+    why_for_founders: Cloudflare's agent skill for automated multi-phase security audits — machine-readable
+      findings across your codebase without hiring a security consultant.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: alibaba/open-code-review
+    url: https://github.com/alibaba/open-code-review
+    description: "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code
+      review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in
+      multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+    stars: 49334
+    language: Go
+    created_at: 2026-05-18
+    pushed_at: 2026-11-03
+    topics:
+      - agent
+      - agent-skills
+      - code-review
+      - code-review-assistant
+      - harness
+      - repository-level-context
+    archived: false
+    category: engineering-foundations
+    why_for_founders: "Alibaba's AI code review catching NPE, thread-safety, XSS, and SQL injection in
+      CI — battle-tested at scale, self-hostable, and free."
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: JustVugg/colibri
+    url: https://github.com/JustVugg/colibri
+    description: Run frontier MoE models on hardware you already own — pure C, zero deps, experts
+      streamed from disk. Tiny engine, immense model.
+    stars: 46863
+    language: C
+    created_at: 2026-07-01
+    pushed_at: 2026-11-03
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Run frontier mixture-of-experts models on hardware you already own — zero dependencies,
+      experts streamed from disk, eliminates cloud GPU inference costs.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: Niko1221/Strata
+    url: https://github.com/Niko1221/Strata
+    description: "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux.
+      Strata inference engine, OpenAI/Anthropic API on localhost, optional image input."
+    stars: 38823
+    language: C++
+    created_at: 2026-09-24
+    pushed_at: 2026-11-02
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: One-click local LLM server with OpenAI/Anthropic-compatible API on localhost —
+      prototype AI features for free before committing to cloud API costs.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: NandhaKishorM/laya
+    url: https://github.com/NandhaKishorM/laya
+    description: Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions
+      over any text in a single forward pass, in 100+ languages, with a router that picks the right
+      checkpoint per request.
+    stars: 34932
+    language: Python
+    created_at: 2026-09-18
+    pushed_at: 2026-11-01
+    topics:
+      - calibration
+      - classification
+      - decision-model
+      - huggingface
+      - jev
+      - modernbert
+      - multilingual
+      - nlp
+      - python
+      - pytorch
+      - routing
+      - typed-decisions
+      - zero-shot
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Non-autoregressive decision engine for scoring and classifying text in one forward
+      pass across 100+ languages — faster and cheaper than a full LLM for structured decisions in your product.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: baidu/Unlimited-OCR
+    url: https://github.com/baidu/Unlimited-OCR
+    description: "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing."
+    stars: 30433
+    language: Python
+    created_at: 2026-06-18
+    pushed_at: 2026-11-02
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: "Baidu's document parsing engine that converts any document type in one shot — free
+      alternative to expensive OCR APIs for ingesting contracts, invoices, and forms."
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: yetone/magpie
+    url: https://github.com/yetone/magpie
+    description: Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.
+    stars: 28837
+    language: Go
+    created_at: 2026-09-23
+    pushed_at: 2026-11-03
+    topics:
+      - claude-code
+      - codex
+      - deepseek
+      - gemini-cli
+      - llm
+      - macos
+    archived: false
+    category: ai-for-startups
+    why_for_founders: macOS menu bar app that routes Claude Code, Codex, and Gemini CLI to cheaper providers
+      like DeepSeek — cut AI coding costs without changing your workflow.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: xai-org/grok-build
+    url: https://github.com/xai-org/grok-build
+    description: SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
+    stars: 27667
+    language: Rust
+    created_at: 2026-07-14
+    pushed_at: 2026-09-29
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: "xAI's official Grok coding agent with a fullscreen interactive TUI — evaluate another
+      capable AI coding assistant or build directly against xAI's API."
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: deepseek-ai/DeepInfer
+    url: https://github.com/deepseek-ai/DeepInfer
+    description: "DeepInfer: High-performance, large-scale inference framework for DeepSeek models"
+    stars: 25101
+    language: Python
+    created_at: 2026-10-16
+    pushed_at: 2026-11-03
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: "DeepSeek's official high-performance inference framework — self-host their models on
+      your own GPUs and swap cloud API costs for infrastructure you control."
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: browser-use/jev-ultrafast
+    url: https://github.com/browser-use/jev-ultrafast
+    description: Fastest and cheapest web agent
+    stars: 24110
+    language: Python
+    created_at: 2026-09-16
+    pushed_at: 2026-10-31
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Fastest and cheapest browser automation agent from the browser-use team — automate
+      competitor monitoring, lead scraping, and QA checks without paying for SaaS tools.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: firecrawl/anydoc
+    url: https://github.com/firecrawl/anydoc
+    description: Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean
+      Markdown. Built in Rust, with Node.js and Python bindings.
+    stars: 23326
+    language: Rust
+    created_at: 2026-08-03
+    pushed_at: 2026-10-23
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Convert Word, PDF, Excel, PowerPoint, and EPUB to clean Markdown in Rust — reliable
+      document ingestion for RAG pipelines and AI features with Node.js and Python bindings.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: PrimeIntellect-ai/prime-agent
+    url: https://github.com/PrimeIntellect-ai/prime-agent
+    description: A self-improving RLM agent for coding workflows and long-running autonomous tasks.
+    stars: 22552
+    language: Rust
+    created_at: 2026-05-08
+    pushed_at: 2026-11-03
+    topics: []
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Self-improving RL coding agent from PrimeIntellect that handles long-running autonomous
+      coding tasks — accelerates output for small engineering teams building with AI.
+    added: 2026-11-03
+    last_checked: 2026-11-03
+  - full_name: lexmount/moli
+    url: https://github.com/lexmount/moli
+    description: Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
+    stars: 22345
+    language: Rust
+    created_at: 2026-08-10
+    pushed_at: 2026-11-03
+    topics:
+      - ai-agents
+      - ai-tools
+      - browser
+      - browser-automation
+      - cloud-browser
+      - headless
+      - headless-browser
+      - kitesurf
+      - playwright
+      - puppeteer
+      - rust
+      - servo
+      - web-crawler
+      - web-crawling
+      - web-scraper
+      - web-scraping
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Lightweight Rust headless browser optimized for AI agents — faster and cheaper than
+      Playwright for web scraping and automated browser workflows.
+    added: 2026-11-03
+    last_checked: 2026-11-03

@@ -2,7 +2,7 @@
 
 A curated, daily-refreshed database of the most-starred GitHub repositories that help founders build, market, sell and run a startup from the ground up, plus notable new open source.
 
-**226 repos** across **15 categories**. Last updated: **2026-11-03**. Source of truth: [`data/repos.yaml`](data/repos.yaml).
+**241 repos** across **15 categories**. Last updated: **2026-11-03**. Source of truth: [`data/repos.yaml`](data/repos.yaml).
 
 ## Categories
 
@@ -14,11 +14,11 @@ A curated, daily-refreshed database of the most-starred GitHub repositories that
 - [Fundraising, finance & billing](#fundraising-finance) (20)
 - [Legal, hiring, HR & operations](#legal-hr-ops) (11)
 - [SaaS starter kits & boilerplates](#saas-starters) (23)
-- [Engineering foundations & best practices](#engineering-foundations) (14)
+- [Engineering foundations & best practices](#engineering-foundations) (16)
 - [DevOps, deployment & self-hosting](#devops-self-hosting) (12)
 - [Data, analytics & BI](#data-analytics) (19)
 - [No-code, low-code & automation](#no-code-automation) (24)
-- [AI & LLM tooling](#ai-for-startups) (27)
+- [AI & LLM tooling](#ai-for-startups) (40)
 - [Design, UI & UX](#design-ux) (23)
 - [New & trending open source](#new-open-source) (0)
 
@@ -48,7 +48,30 @@ A curated, daily-refreshed database of the most-starred GitHub repositories that
 - [mui/material-ui](https://github.com/mui/material-ui) (99,297 ★, Design, UI & UX) - Production-ready React component library implementing Material Design, so you ship dashboards and SaaS UI without designing from scratch.
 - [vllm-project/vllm](https://github.com/vllm-project/vllm) (96,199 ★, AI & LLM tooling) - High-throughput server for self-hosting open LLMs, to cut inference spend once your AI product has real traffic.
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (95,645 ★, DevOps, deployment & self-hosting) - Self-hosted PDF toolbox to merge, sign, convert and redact contracts and invoices without paying for Acrobat seats.
-- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) (93,414 ★, AI & LLM tooling) - Self-hosted RAG engine with document parsing and agent workflows, to build a chat-with-your-docs product or support bot.
+- [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) (94,974 ★, AI & LLM tooling) - Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs.
+
+## New open source radar (created in the last 6 months)
+
+| Repo | Stars | Created | Category | Why founders care |
+|---|---:|---|---|---|
+| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 94,974 | 2026-05-31 | AI & LLM tooling | Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs. |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 59,883 | 2026-05-13 | AI & LLM tooling | Claude Code skill that forces concise, direct answers from your coding agent — makes AI-assisted development faster when you need results quickly. |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 57,723 | 2026-06-18 | Engineering foundations & best practices | Cloudflare's agent skill for automated multi-phase security audits — machine-readable findings across your codebase without hiring a security consultant. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 49,334 | 2026-05-18 | Engineering foundations & best practices | Alibaba's AI code review catching NPE, thread-safety, XSS, and SQL injection in CI — battle-tested at scale, self-hostable, and free. |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | 46,863 | 2026-07-01 | AI & LLM tooling | Run frontier mixture-of-experts models on hardware you already own — zero dependencies, experts streamed from disk, eliminates cloud GPU inference costs. |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 38,823 | 2026-09-24 | AI & LLM tooling | One-click local LLM server with OpenAI/Anthropic-compatible API on localhost — prototype AI features for free before committing to cloud API costs. |
+| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 34,932 | 2026-09-18 | AI & LLM tooling | Non-autoregressive decision engine for scoring and classifying text in one forward pass across 100+ languages — faster and cheaper than a full LLM for structured decisions in your product. |
+| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 30,433 | 2026-06-18 | AI & LLM tooling | Baidu's document parsing engine that converts any document type in one shot — free alternative to expensive OCR APIs for ingesting contracts, invoices, and forms. |
+| [yetone/magpie](https://github.com/yetone/magpie) | 28,837 | 2026-09-23 | AI & LLM tooling | macOS menu bar app that routes Claude Code, Codex, and Gemini CLI to cheaper providers like DeepSeek — cut AI coding costs without changing your workflow. |
+| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 27,667 | 2026-07-14 | AI & LLM tooling | xAI's official Grok coding agent with a fullscreen interactive TUI — evaluate another capable AI coding assistant or build directly against xAI's API. |
+| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 25,101 | 2026-10-16 | AI & LLM tooling | DeepSeek's official high-performance inference framework — self-host their models on your own GPUs and swap cloud API costs for infrastructure you control. |
+| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,110 | 2026-09-16 | AI & LLM tooling | Fastest and cheapest browser automation agent from the browser-use team — automate competitor monitoring, lead scraping, and QA checks without paying for SaaS tools. |
+| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,326 | 2026-08-03 | AI & LLM tooling | Convert Word, PDF, Excel, PowerPoint, and EPUB to clean Markdown in Rust — reliable document ingestion for RAG pipelines and AI features with Node.js and Python bindings. |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,552 | 2026-05-08 | AI & LLM tooling | Self-improving RL coding agent from PrimeIntellect that handles long-running autonomous coding tasks — accelerates output for small engineering teams building with AI. |
+| [lexmount/moli](https://github.com/lexmount/moli) | 22,345 | 2026-08-10 | AI & LLM tooling | Lightweight Rust headless browser optimized for AI agents — faster and cheaper than Playwright for web scraping and automated browser workflows. |
+| [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 8,735 | 2026-08-29 | Marketing, SEO & growth | Free SEO MCP server and skills for Claude covering keyword research, rank tracking and audits, so an AI agent handles SEO for you. |
+| [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 2,380 | 2026-10-07 | AI & LLM tooling | Eleven Claude skills that stress-test a business idea before launch using a simulated board of advisers, for cheap early validation. |
+| [talivia-group/talivia](https://github.com/talivia-group/talivia) | 2,347 | 2026-07-29 | Data, analytics & BI | Self-hosted revenue-first analytics for founders combining web analytics, session replay and payment attribution in one place. |
 
 ## <a id="founder-playbooks"></a>Founder playbooks & startup knowledge
 
@@ -223,7 +246,9 @@ Build it right - system design, architecture, code quality, security basics and 
 | [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | 90,957 | Visual guides to how real systems work (caching, queues, auth, scaling) for founders making early architecture decisions. |  | 2025-04-04 |
 | [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 75,349 | Curated engineering write-ups from big companies on scaling and reliability, to learn what breaks as your user count grows. |  | 2026-01-04 |
 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 68,486 | Practical guide to working with Claude Code effectively, helping a small team ship faster with agentic coding. | HTML | 2026-11-03 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 57,723 | Cloudflare's agent skill for automated multi-phase security audits — machine-readable findings across your codebase without hiring a security consultant. | JavaScript | 2026-09-14 |
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,670 | Curated reading on architecture, testing, operations and team practice for founders leading their first engineering team. | Python | 2026-10-27 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 49,334 | Alibaba's AI code review catching NPE, thread-safety, XSS, and SQL injection in CI — battle-tested at scale, self-hostable, and free. | Go | 2026-11-03 |
 | [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) | 46,779 | Free structured course on scaling concepts (databases, caching, load balancing) to guide your early architecture choices. |  | 2026-10-18 |
 | [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) | 44,898 | Lightweight React form handling and validation, to build signup, checkout and settings forms quickly and reliably. | TypeScript | 2026-11-01 |
 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 33,857 | Concise security checklists for auth, sessions, APIs and input handling so a small team avoids basic breaches before launch. | JavaScript | 2026-11-02 |
@@ -331,6 +356,7 @@ Build with AI - agent frameworks, LLM app builders, RAG, model serving and AI co
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 110,660 | Orchestrate a team of AI agents with roles and budgets, a way for a solo founder to run company workflows with agents. | TypeScript | 2026-11-03 |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 108,698 | Free-tier terminal AI coding agent from Google that speeds up building and refactoring your first product. | TypeScript | 2026-11-03 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 96,199 | High-throughput server for self-hosting open LLMs, to cut inference spend once your AI product has real traffic. | Python | 2026-11-03 |
+| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 94,974 | Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs. | Python | 2026-11-03 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 93,414 | Self-hosted RAG engine with document parsing and agent workflows, to build a chat-with-your-docs product or support bot. | Go | 2026-11-03 |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 92,551 | Open-source AI software engineer agent that takes issues and writes code, giving a small team extra engineering capacity. | TypeScript | 2026-11-03 |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 92,184 | Extract structured text from PDFs, invoices and images for free, replacing paid OCR APIs in document-heavy products. | Python | 2026-09-16 |
@@ -340,7 +366,19 @@ Build with AI - agent frameworks, LLM app builders, RAG, model serving and AI co
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 84,089 | One OpenAI-compatible gateway routing to hundreds of providers with free tiers and fallback, to keep LLM costs low. | TypeScript | 2026-11-03 |
 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 83,755 | Self-hostable multi-agent workspace for building and running AI agent teams that automate repetitive company work. | TypeScript | 2026-11-03 |
 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 78,628 | Curated Claude Skills and tools to automate sales, support, docs and ops workflows with a small team. | Python | 2026-09-18 |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 59,883 | Claude Code skill that forces concise, direct answers from your coding agent — makes AI-assisted development faster when you need results quickly. | Python | 2026-10-19 |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 51,269 | Self-hosted LLM gateway unifying OpenAI, Claude and Gemini APIs with routing and quotas, to control AI cost and keys across your team. | Go | 2026-11-03 |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | 46,863 | Run frontier mixture-of-experts models on hardware you already own — zero dependencies, experts streamed from disk, eliminates cloud GPU inference costs. | C | 2026-11-03 |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 38,823 | One-click local LLM server with OpenAI/Anthropic-compatible API on localhost — prototype AI features for free before committing to cloud API costs. | C++ | 2026-11-02 |
+| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 34,932 | Non-autoregressive decision engine for scoring and classifying text in one forward pass across 100+ languages — faster and cheaper than a full LLM for structured decisions in your product. | Python | 2026-11-01 |
+| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 30,433 | Baidu's document parsing engine that converts any document type in one shot — free alternative to expensive OCR APIs for ingesting contracts, invoices, and forms. | Python | 2026-11-02 |
+| [yetone/magpie](https://github.com/yetone/magpie) | 28,837 | macOS menu bar app that routes Claude Code, Codex, and Gemini CLI to cheaper providers like DeepSeek — cut AI coding costs without changing your workflow. | Go | 2026-11-03 |
+| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 27,667 | xAI's official Grok coding agent with a fullscreen interactive TUI — evaluate another capable AI coding assistant or build directly against xAI's API. | Rust | 2026-09-29 |
+| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 25,101 | DeepSeek's official high-performance inference framework — self-host their models on your own GPUs and swap cloud API costs for infrastructure you control. | Python | 2026-11-03 |
+| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,110 | Fastest and cheapest browser automation agent from the browser-use team — automate competitor monitoring, lead scraping, and QA checks without paying for SaaS tools. | Python | 2026-10-31 |
+| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,326 | Convert Word, PDF, Excel, PowerPoint, and EPUB to clean Markdown in Rust — reliable document ingestion for RAG pipelines and AI features with Node.js and Python bindings. | Rust | 2026-10-23 |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,552 | Self-improving RL coding agent from PrimeIntellect that handles long-running autonomous coding tasks — accelerates output for small engineering teams building with AI. | Rust | 2026-11-03 |
+| [lexmount/moli](https://github.com/lexmount/moli) | 22,345 | Lightweight Rust headless browser optimized for AI agents — faster and cheaper than Playwright for web scraping and automated browser workflows. | Rust | 2026-11-03 |
 | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21,801 | Visual studio to build, debug and deploy AI agents and workflows, so non-engineers can ship chatbots and automations. | TypeScript | 2026-07-29 |
 | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 2,380 | Eleven Claude skills that stress-test a business idea before launch using a simulated board of advisers, for cheap early validation. | Python | 2026-10-07 |
 

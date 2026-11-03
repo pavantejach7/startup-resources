@@ -818,3 +818,74 @@ rejected:
     reason: README profile badges; cosmetic personal-profile material.
     stars_at_rejection: 13586
     rejected: 2026-11-03
+  - full_name: storytold/photocraft
+    reason: Consumer photo editor — no startup or business use case for founders building companies.
+    stars_at_rejection: 76379
+    rejected: 2026-11-03
+  - full_name: eternity4719/HowToLiveBetter
+    reason: Personal lifestyle guide (health, marriage, finances) — primarily covers individual life
+      decisions rather than startup or company-building topics.
+    stars_at_rejection: 72937
+    rejected: 2026-11-03
+  - full_name: bilawalsidhu/gods-eye-view
+    reason: Geospatial OSINT satellite visualization tool — not a tool founders reach for while
+      building a company.
+    stars_at_rejection: 62416
+    rejected: 2026-11-03
+  - full_name: Ebony-Vinyl/dsh-our-free-model
+    reason: Provides free frontier LLM access without API keys through unofficial channels — potential
+      terms-of-service violations.
+    stars_at_rejection: 58219
+    rejected: 2026-11-03
+  - full_name: boykopovar/AnyPS5
+    reason: PS5-to-Linux/Windows game porting tool — games and console emulation, not a startup or
+      founder use case.
+    stars_at_rejection: 50800
+    rejected: 2026-11-03
+  - full_name: Gathin23/cleanyourtv
+    reason: Consumer Android TV debloating utility — no startup or business relevance.
+    stars_at_rejection: 50772
+    rejected: 2026-11-03
+  - full_name: zhaoxuya520/reverse-skill
+    reason: Reverse engineering and penetration testing skill pack — too specialized for the typical
+      early-stage founder building a product.
+    stars_at_rejection: 44026
+    rejected: 2026-11-03
+  - full_name: anywhere-labs/dsh-desktop
+    reason: Desktop app for the dsh plugin ecosystem — too narrow for founders not already invested in
+      DeepSeek Harness.
+    stars_at_rejection: 34657
+    rejected: 2026-11-03
+  - full_name: vorssaint/vorssaint-utils
+    reason: macOS menu bar personal utilities (alt-tab, uninstaller, volume mixer) — personal
+      productivity app with no business use case.
+    stars_at_rejection: 32674
+    rejected: 2026-11-03
+  - full_name: hypit-ai/hypit
+    reason: Video face-swapping and viral content cloning tool — significant misuse potential and not
+      a core founder or startup use case.
+    stars_at_rejection: 27653
+    rejected: 2026-11-03
+  - full_name: guillaumemeyer/watermarks-remover
+    reason: AI watermark stripping tool — dubious use cases and not a tool founders build companies with.
+    stars_at_rejection: 26069
+    rejected: 2026-11-03
+  - full_name: AprilNEA/OpenLogi
+    reason: Logitech mouse driver replacement — personal peripheral software with no business relevance.
+    stars_at_rejection: 25009
+    rejected: 2026-11-03
+  - full_name: wheresryan22/anatomy
+    reason: Agent skill for isometric SVG illustrations of machines — too narrow and specialized for
+      general founder use.
+    stars_at_rejection: 24260
+    rejected: 2026-11-03
+  - full_name: google-research/harness2
+    reason: Empty description from Google Research — cannot evaluate relevance or fit without knowing
+      what this repo does.
+    stars_at_rejection: 22224
+    rejected: 2026-11-03
+  - full_name: awesome-dsh-plugin/awesome-dsh-plugin
+    reason: Curated list scoped exclusively to the dsh plugin ecosystem — too narrow for founders not
+      already using DeepSeek Harness.
+    stars_at_rejection: 22152
+    rejected: 2026-11-03
