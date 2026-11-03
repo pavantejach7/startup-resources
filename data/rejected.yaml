@@ -1,1 +1,820 @@
-rejected: []
+rejected:
+  - full_name: nilbuild/developer-roadmap
+    reason: Generic developer career roadmaps and learning paths, not startup relevant
+    stars_at_rejection: 371129
+    rejected: 2026-11-03
+  - full_name: mlabonne/llm-course
+    reason: LLM learning course, educational material rather than a founder tool
+    stars_at_rejection: 84876
+    rejected: 2026-11-03
+  - full_name: AMAI-GmbH/AI-Expert-Roadmap
+    reason: AI career roadmap from 2022, generic learning content
+    stars_at_rejection: 31333
+    rejected: 2026-11-03
+  - full_name: joshbuchea/HEAD
+    reason: HTML head element reference guide, front-end trivia not startup-specific
+    stars_at_rejection: 30271
+    rejected: 2026-11-03
+  - full_name: monicahq/monica
+    reason: Personal CRM for friends and family, not a sales tool for a business
+    stars_at_rejection: 25652
+    rejected: 2026-11-03
+  - full_name: vuejs/vuepress
+    reason: Generic static site generator, no marketing or startup angle
+    stars_at_rejection: 22715
+    rejected: 2026-11-03
+  - full_name: allinurl/goaccess
+    reason: Terminal log analyzer for sysadmins, not a growth analytics tool for founders
+    stars_at_rejection: 21112
+    rejected: 2026-11-03
+  - full_name: milanm/DevOps-Roadmap
+    reason: Generic DevOps learning roadmap, not startup specific
+    stars_at_rejection: 20917
+    rejected: 2026-11-03
+  - full_name: dariubs/GoBooks
+    reason: List of Golang books, language learning
+    stars_at_rejection: 19769
+    rejected: 2026-11-03
+  - full_name: MoienTajik/AspNetCore-Developer-Roadmap
+    reason: ASP.NET Core learning roadmap, language learning
+    stars_at_rejection: 19670
+    rejected: 2026-11-03
+  - full_name: spotify/luigi
+    reason: Python batch pipeline library, data engineering not sales
+    stars_at_rejection: 18782
+    rejected: 2026-11-03
+  - full_name: darius-khll/golang-developer-roadmap
+    reason: Go roadmap from 2020 and stale, language learning
+    stars_at_rejection: 18420
+    rejected: 2026-11-03
+  - full_name: Tonejs/Tone.js
+    reason: Web audio framework for music, unrelated to startup needs
+    stars_at_rejection: 14877
+    rejected: 2026-11-03
+  - full_name: hackerkid/Mind-Expanding-Books
+    reason: Generic book list with no specific founder focus
+    stars_at_rejection: 14495
+    rejected: 2026-11-03
+  - full_name: m3y54m/Embedded-Engineering-Roadmap
+    reason: Embedded systems learning roadmap, not startup relevant
+    stars_at_rejection: 13762
+    rejected: 2026-11-03
+  - full_name: datastacktv/data-engineer-roadmap
+    reason: Data engineering roadmap last updated 2022, learning content
+    stars_at_rejection: 12756
+    rejected: 2026-11-03
+  - full_name: aureuserp/aureuserp
+    reason: Another general ERP; ERPNext and Dolibarr already cover this need
+    stars_at_rejection: 12158
+    rejected: 2026-11-03
+  - full_name: alyssaxuu/flowy
+    reason: Flowchart JS library, niche UI component with stale activity
+    stars_at_rejection: 12147
+    rejected: 2026-11-03
+  - full_name: unopim/unopim
+    reason: Product information management for catalogs, niche e-commerce tooling
+    stars_at_rejection: 11051
+    rejected: 2026-11-03
+  - full_name: OffcierCia/DeFi-Developer-Road-Map
+    reason: DeFi developer roadmap, niche crypto learning content
+    stars_at_rejection: 10886
+    rejected: 2026-11-03
+  - full_name: react-static/react-static
+    reason: Static site generator abandoned since 2022
+    stars_at_rejection: 10335
+    rejected: 2026-11-03
+  - full_name: HugoBlox/kit
+    reason: Academic and portfolio website builder, not a startup marketing tool
+    stars_at_rejection: 9784
+    rejected: 2026-11-03
+  - full_name: github/roadmap
+    reason: GitHub own public product roadmap, not usable by founders
+    stars_at_rejection: 8958
+    rejected: 2026-11-03
+  - full_name: mouredev/roadmap-retos-programacion
+    reason: Programming exercise roadmap in Spanish, coding practice
+    stars_at_rejection: 8939
+    rejected: 2026-11-03
+  - full_name: cporter202/API-mega-list
+    reason: Unfocused mega list of APIs with low signal for founders
+    stars_at_rejection: 8278
+    rejected: 2026-11-03
+  - full_name: phodal/growth-ebook
+    reason: Chinese growth engineering book, not updated since 2022
+    stars_at_rejection: 7819
+    rejected: 2026-11-03
+  - full_name: skydoves/android-developer-roadmap
+    reason: Android developer learning roadmap
+    stars_at_rejection: 7802
+    rejected: 2026-11-03
+  - full_name: agronholm/apscheduler
+    reason: Python task scheduling library, not appointment scheduling or sales
+    stars_at_rejection: 7677
+    rejected: 2026-11-03
+  - full_name: liuchong/awesome-roadmaps
+    reason: List of generic learning roadmaps, no startup angle
+    stars_at_rejection: 7455
+    rejected: 2026-11-03
+  - full_name: Jakeschincariol/replica-skill
+    reason: Skills that clone existing apps, IP-risky and not a founder-grade tool
+    stars_at_rejection: 7221
+    rejected: 2026-11-03
+  - full_name: quartznet/quartznet
+    reason: .NET job scheduler library, backend infrastructure not sales
+    stars_at_rejection: 7102
+    rejected: 2026-11-03
+  - full_name: Elfocrash/.NET-Backend-Developer-Roadmap
+    reason: .NET roadmap from 2023, language learning
+    stars_at_rejection: 6870
+    rejected: 2026-11-03
+  - full_name: gonglei007/GameDevMind
+    reason: Game development tech map in Chinese, not startup relevant
+    stars_at_rejection: 6660
+    rejected: 2026-11-03
+  - full_name: ant-design/ant-design-landing
+    reason: Ant Design own landing pages, abandoned since 2024 and not reusable
+    stars_at_rejection: 6526
+    rejected: 2026-11-03
+  - full_name: BohdanOrlov/iOS-Developer-Roadmap
+    reason: iOS roadmap from 2018, stale learning content
+    stars_at_rejection: 6414
+    rejected: 2026-11-03
+  - full_name: openblocks-dev/openblocks
+    reason: Retool alternative abandoned since 2023-10
+    stars_at_rejection: 6243
+    rejected: 2026-11-03
+  - full_name: AhmadHassan-BTed/Jantt
+    reason: Gantt chart UI library, niche component not a founder tool
+    stars_at_rejection: 6198
+    rejected: 2026-11-03
+  - full_name: macro-inc/macro
+    reason: All-in-one team workspace with unclear traction and no clear founder job
+    stars_at_rejection: 6105
+    rejected: 2026-11-03
+  - full_name: mhinz/vim-startify
+    reason: Vim start screen plugin, unrelated to startups
+    stars_at_rejection: 5382
+    rejected: 2026-11-03
+  - full_name: zfdang/Android-Touch-Helper
+    reason: Android ad skipper utility, unrelated to company building
+    stars_at_rejection: 5338
+    rejected: 2026-11-03
+  - full_name: cruip/tailwind-landing-page-template
+    reason: Near-duplicate of the already accepted Cruip landing template
+    stars_at_rejection: 4530
+    rejected: 2026-11-03
+  - full_name: azkaban/azkaban
+    reason: Hadoop-era workflow manager, stale since 2024 and not for founders
+    stars_at_rejection: 4512
+    rejected: 2026-11-03
+  - full_name: Volmarg/personal-management-system
+    reason: Personal data management app, not a business tool
+    stars_at_rejection: 4196
+    rejected: 2026-11-03
+  - full_name: Miksus/rocketry
+    reason: Python scheduling library abandoned since 2023
+    stars_at_rejection: 3351
+    rejected: 2026-11-03
+  - full_name: ONLYOFFICE/CommunityServer
+    reason: Legacy office suite server, heavy and superseded by newer products
+    stars_at_rejection: 3177
+    rejected: 2026-11-03
+  - full_name: jobrunr/jobrunr
+    reason: Java background job library, backend infrastructure not sales
+    stars_at_rejection: 3103
+    rejected: 2026-11-03
+  - full_name: SoftEtherVPN/SoftEtherVPN_Stable
+    reason: VPN software, networking tooling unrelated to founder needs
+    stars_at_rejection: 2262
+    rejected: 2026-11-03
+  - full_name: chetannada/Namaste-React
+    reason: React course code repo for one course, coursework
+    stars_at_rejection: 2064
+    rejected: 2026-11-03
+  - full_name: realabbas/big-companies-interview-questions
+    reason: Interview question list, interview prep
+    stars_at_rejection: 1889
+    rejected: 2026-11-03
+  - full_name: csteinmetz1/ai-audio-startups
+    reason: Niche list of audio AI startups, stale since early 2025
+    stars_at_rejection: 1779
+    rejected: 2026-11-03
+  - full_name: Akkudoktor-EOS/EOS
+    reason: Home energy optimization system, unrelated to startups
+    stars_at_rejection: 1724
+    rejected: 2026-11-03
+  - full_name: Egonex-AI/Understand-Anything
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 90104
+    rejected: 2026-11-03
+  - full_name: coder/code-server
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 79763
+    rejected: 2026-11-03
+  - full_name: toeverything/AFFiNE
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 74146
+    rejected: 2026-11-03
+  - full_name: siyuan-note/siyuan
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 47050
+    rejected: 2026-11-03
+  - full_name: logseq/logseq
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 45465
+    rejected: 2026-11-03
+  - full_name: volcengine/OpenViking
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 41425
+    rejected: 2026-11-03
+  - full_name: chatchat-space/Langchain-Chatchat
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 38713
+    rejected: 2026-11-03
+  - full_name: TriliumNext/Trilium
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 38677
+    rejected: 2026-11-03
+  - full_name: denysdovhan/wtfjs
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 37684
+    rejected: 2026-11-03
+  - full_name: virgiliojr94/book-to-skill
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 36822
+    rejected: 2026-11-03
+  - full_name: Tencent/WeKnora
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 36349
+    rejected: 2026-11-03
+  - full_name: firefly-iii/firefly-iii
+    reason: Personal finance or portfolio app unrelated to running a company.
+    stars_at_rejection: 25064
+    rejected: 2026-11-03
+  - full_name: FreeTubeApp/FreeTube
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 22303
+    rejected: 2026-11-03
+  - full_name: memvid/memvid
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 17355
+    rejected: 2026-11-03
+  - full_name: suitenumerique/docs
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 16963
+    rejected: 2026-11-03
+  - full_name: trimstray/nginx-admins-handbook
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 14337
+    rejected: 2026-11-03
+  - full_name: OpenByteInc/QuantDinger
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 13468
+    rejected: 2026-11-03
+  - full_name: codexu/note-gen
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 12972
+    rejected: 2026-11-03
+  - full_name: vesoft-inc/nebula
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 12465
+    rejected: 2026-11-03
+  - full_name: jamiebuilds/babel-handbook
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 12089
+    rejected: 2026-11-03
+  - full_name: rootsongjc/kubernetes-handbook
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 11639
+    rejected: 2026-11-03
+  - full_name: 99designs/gqlgen
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 10773
+    rejected: 2026-11-03
+  - full_name: graphql-go/graphql
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 10142
+    rejected: 2026-11-03
+  - full_name: coryhouse/react-slingshot
+    reason: Outdated or generic frontend/learning starter kit, not a maintained SaaS foundation.
+    stars_at_rejection: 9624
+    rejected: 2026-11-03
+  - full_name: speedyapply/2027-SWE-College-Jobs
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 9596
+    rejected: 2026-11-03
+  - full_name: deeplethe/utopia
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 8664
+    rejected: 2026-11-03
+  - full_name: xwmx/nb
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 8462
+    rejected: 2026-11-03
+  - full_name: backend-br/vagas
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 8043
+    rejected: 2026-11-03
+  - full_name: engineerapart/TheRemoteFreelancer
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 7609
+    rejected: 2026-11-03
+  - full_name: xerrors/Yuxi
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 7580
+    rejected: 2026-11-03
+  - full_name: apache/hertzbeat
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 7453
+    rejected: 2026-11-03
+  - full_name: statping/statping
+    reason: Status page project last pushed July 2024, effectively abandoned; Cachet, Gatus and
+      openstatus cover it.
+    stars_at_rejection: 7294
+    rejected: 2026-11-03
+  - full_name: akveo/kittenTricks
+    reason: Outdated or generic frontend/learning starter kit, not a maintained SaaS foundation.
+    stars_at_rejection: 7268
+    rejected: 2026-11-03
+  - full_name: massCodeIO/massCode
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 7094
+    rejected: 2026-11-03
+  - full_name: HeyPuter/everything
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 6666
+    rejected: 2026-11-03
+  - full_name: speedyapply/2027-AI-College-Jobs
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 6620
+    rejected: 2026-11-03
+  - full_name: glpi-project/glpi
+    reason: IT asset and ITIL service desk aimed at enterprise IT, too heavy for an early startup.
+    stars_at_rejection: 6547
+    rejected: 2026-11-03
+  - full_name: athensresearch/athens
+    reason: Personal notes, knowledge-graph or RAG infrastructure project, not a startup-specific tool
+      for founders.
+    stars_at_rejection: 6300
+    rejected: 2026-11-03
+  - full_name: papercups-io/papercups
+    reason: Live chat project abandoned (last push Feb 2024); Chatwoot is the maintained alternative.
+    stars_at_rejection: 6122
+    rejected: 2026-11-03
+  - full_name: denysdovhan/bash-handbook
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 6087
+    rejected: 2026-11-03
+  - full_name: mayswind/ezbookkeeping
+    reason: Personal finance or portfolio app unrelated to running a company.
+    stars_at_rejection: 5957
+    rejected: 2026-11-03
+  - full_name: apptension/developer-handbook
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 5953
+    rejected: 2026-11-03
+  - full_name: 3proxy/3proxy
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 5572
+    rejected: 2026-11-03
+  - full_name: feiskyer/kubernetes-handbook
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 5533
+    rejected: 2026-11-03
+  - full_name: dunglas/mercure
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 5357
+    rejected: 2026-11-03
+  - full_name: zapplyjobs/Internships-2027
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 5250
+    rejected: 2026-11-03
+  - full_name: preactjs/preact-cli
+    reason: Outdated or generic frontend/learning starter kit, not a maintained SaaS foundation.
+    stars_at_rejection: 4658
+    rejected: 2026-11-03
+  - full_name: speedyapply/JobSpy
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 4619
+    rejected: 2026-11-03
+  - full_name: AndrewStetsenko/tech-jobs-with-relocation
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 4597
+    rejected: 2026-11-03
+  - full_name: futurice/pepperoni-app-kit
+    reason: Outdated or generic frontend/learning starter kit, not a maintained SaaS foundation.
+    stars_at_rejection: 4592
+    rejected: 2026-11-03
+  - full_name: postlight/headless-wp-starter
+    reason: Outdated or generic frontend/learning starter kit, not a maintained SaaS foundation.
+    stars_at_rejection: 4540
+    rejected: 2026-11-03
+  - full_name: FrontendMasters/front-end-handbook-2018
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 4176
+    rejected: 2026-11-03
+  - full_name: FrontendMasters/front-end-handbook-2019
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 4079
+    rejected: 2026-11-03
+  - full_name: rotki/rotki
+    reason: Personal finance or portfolio app unrelated to running a company.
+    stars_at_rejection: 4073
+    rejected: 2026-11-03
+  - full_name: kriasoft/graphql-starter-kit
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 3967
+    rejected: 2026-11-03
+  - full_name: async-labs/builderbook
+    reason: Outdated or generic frontend/learning starter kit, not a maintained SaaS foundation.
+    stars_at_rejection: 3791
+    rejected: 2026-11-03
+  - full_name: FrontendMasters/front-end-handbook-2017
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 3774
+    rejected: 2026-11-03
+  - full_name: strelov1/freehire
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 3517
+    rejected: 2026-11-03
+  - full_name: w3tecch/express-typescript-boilerplate
+    reason: Outdated or generic frontend/learning starter kit, not a maintained SaaS foundation.
+    stars_at_rejection: 3410
+    rejected: 2026-11-03
+  - full_name: ElementUI/element-starter
+    reason: Outdated or generic frontend/learning starter kit, not a maintained SaaS foundation.
+    stars_at_rejection: 3136
+    rejected: 2026-11-03
+  - full_name: apiato/apiato
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 3102
+    rejected: 2026-11-03
+  - full_name: Charmve/computer-vision-in-action
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 2871
+    rejected: 2026-11-03
+  - full_name: TNT-Likely/BeeCount
+    reason: Personal finance or portfolio app unrelated to running a company.
+    stars_at_rejection: 2725
+    rejected: 2026-11-03
+  - full_name: naiveHobo/InvoiceNet
+    reason: Invoicing project not updated in over two years or research-grade, better maintained options
+      exist.
+    stars_at_rejection: 2700
+    rejected: 2026-11-03
+  - full_name: caicloud/kube-ladder
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 2594
+    rejected: 2026-11-03
+  - full_name: vasu-devs/JustHireMe
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 2271
+    rejected: 2026-11-03
+  - full_name: remote-jp/remote-in-japan
+    reason: Language/learning material or job listing, not something a founder reaches for when building
+      a company.
+    stars_at_rejection: 1990
+    rejected: 2026-11-03
+  - full_name: enisdenjo/graphql-ws
+    reason: Generic developer library or unrelated utility with no direct founder use case.
+    stars_at_rejection: 1872
+    rejected: 2026-11-03
+  - full_name: panshak/accountill
+    reason: Invoicing project not updated in over two years or research-grade, better maintained options
+      exist.
+    stars_at_rejection: 1694
+    rejected: 2026-11-03
+  - full_name: jwasham/coding-interview-university
+    reason: Interview prep study plan, not useful for building a company.
+    stars_at_rejection: 363784
+    rejected: 2026-11-03
+  - full_name: CyC2018/CS-Notes
+    reason: Chinese interview prep and CS study notes, no startup angle.
+    stars_at_rejection: 186439
+    rejected: 2026-11-03
+  - full_name: Snailclimb/JavaGuide
+    reason: Java interview guide in Chinese, language-specific interview prep.
+    stars_at_rejection: 159400
+    rejected: 2026-11-03
+  - full_name: yangshun/tech-interview-handbook
+    reason: Coding interview preparation material, explicitly out of scope.
+    stars_at_rejection: 143204
+    rejected: 2026-11-03
+  - full_name: d3/d3
+    reason: General-purpose charting library with no business or startup angle.
+    stars_at_rejection: 113859
+    rejected: 2026-11-03
+  - full_name: ruvnet/RuView
+    reason: WiFi sensing research project, not something founders adopt for a company.
+    stars_at_rejection: 102154
+    rejected: 2026-11-03
+  - full_name: ryanmcdermott/clean-code-javascript
+    reason: Language-specific clean code style notes, stale since 2024 with little startup value.
+    stars_at_rejection: 94693
+    rejected: 2026-11-03
+  - full_name: tt-a1i/archify
+    reason: Agent skill for diagram generation, niche tooling with no clear founder job.
+    stars_at_rejection: 92942
+    rejected: 2026-11-03
+  - full_name: PanJiaChen/vue-element-admin
+    reason: Vue admin template, last pushed over a year ago and framework-specific.
+    stars_at_rejection: 90126
+    rejected: 2026-11-03
+  - full_name: koala73/worldmonitor
+    reason: Geopolitical news dashboard, not relevant to building a company.
+    stars_at_rejection: 90048
+    rejected: 2026-11-03
+  - full_name: unslothai/unsloth
+    reason: LLM fine-tuning tooling for ML practitioners, not an early-stage founder tool.
+    stars_at_rejection: 78995
+    rejected: 2026-11-03
+  - full_name: cathrynlavery/diagram-design
+    reason: Diagram styling skill for coding agents, niche and not startup-specific.
+    stars_at_rejection: 64497
+    rejected: 2026-11-03
+  - full_name: usememos/memos
+    reason: Personal note-taking app, not a business tool.
+    stars_at_rejection: 64247
+    rejected: 2026-11-03
+  - full_name: pi-hole/pi-hole
+    reason: Home network ad blocker, not relevant to running a startup.
+    stars_at_rejection: 61644
+    rejected: 2026-11-03
+  - full_name: pathwaycom/serviette
+    reason: Niche RAG server template tied to Pathway, little founder adoption path.
+    stars_at_rejection: 58731
+    rejected: 2026-11-03
+  - full_name: HKUDS/nanobot
+    reason: Personal agent framework hobby project, no concrete startup use.
+    stars_at_rejection: 49783
+    rejected: 2026-11-03
+  - full_name: nilbuild/design-patterns-for-humans
+    reason: Design patterns tutorial; general programming learning, stale since 2024.
+    stars_at_rejection: 48926
+    rejected: 2026-11-03
+  - full_name: pixijs/pixijs
+    reason: 2D WebGL game and graphics renderer, not a startup tool.
+    stars_at_rejection: 48621
+    rejected: 2026-11-03
+  - full_name: SimplifyJobs/Summer2027-Internships
+    reason: Internship job listings for students, not for founders.
+    stars_at_rejection: 48273
+    rejected: 2026-11-03
+  - full_name: gogs/gogs
+    reason: Self-hosted Git service superseded by Gitea, already curated, adds nothing new.
+    stars_at_rejection: 47915
+    rejected: 2026-11-03
+  - full_name: ColorlibHQ/AdminLTE
+    reason: Generic Bootstrap admin template with no business angle beyond UI chrome.
+    stars_at_rejection: 45671
+    rejected: 2026-11-03
+  - full_name: janhq/jan
+    reason: Local offline ChatGPT desktop app for individuals, not a startup-building tool.
+    stars_at_rejection: 45364
+    rejected: 2026-11-03
+  - full_name: reactive-resume/reactive-resume
+    reason: Personal resume builder for job seekers, not a company tool.
+    stars_at_rejection: 45251
+    rejected: 2026-11-03
+  - full_name: ray-project/ray
+    reason: Distributed ML compute engine, too heavy for early-stage teams.
+    stars_at_rejection: 44191
+    rejected: 2026-11-03
+  - full_name: gradio-app/gradio
+    reason: ML demo UI library aimed at ML practitioners, not a general founder tool.
+    stars_at_rejection: 43975
+    rejected: 2026-11-03
+  - full_name: tabler/tabler
+    reason: Generic admin dashboard UI kit with no business angle.
+    stars_at_rejection: 41991
+    rejected: 2026-11-03
+  - full_name: ant-design/ant-design-pro
+    reason: Framework-specific admin scaffold, narrow audience and heavy for an MVP.
+    stars_at_rejection: 38928
+    rejected: 2026-11-03
+  - full_name: microsoft/Data-Science-For-Beginners
+    reason: Data science coursework, learning material not startup practice.
+    stars_at_rejection: 37918
+    rejected: 2026-11-03
+  - full_name: AllThingsSmitty/css-protips
+    reason: CSS tips list, language tutorial-level content.
+    stars_at_rejection: 30299
+    rejected: 2026-11-03
+  - full_name: academic/awesome-datascience
+    reason: Generic data science awesome list with no startup angle.
+    stars_at_rejection: 30271
+    rejected: 2026-11-03
+  - full_name: systemdesign42/system-design-academy
+    reason: Newsletter promo repo with mostly interview-oriented system design content.
+    stars_at_rejection: 29496
+    rejected: 2026-11-03
+  - full_name: elsewhencode/project-guidelines
+    reason: JavaScript guidelines stale since 2024, low signal.
+    stars_at_rejection: 29417
+    rejected: 2026-11-03
+  - full_name: akveo/ngx-admin
+    reason: Angular admin template, last pushed over a year ago and framework-specific.
+    stars_at_rejection: 25674
+    rejected: 2026-11-03
+  - full_name: checkcheckzz/system-design-interview
+    reason: System design interview prep, stale since 2023.
+    stars_at_rejection: 23877
+    rejected: 2026-11-03
+  - full_name: lukasmasuch/best-of-ml-python
+    reason: Ranked list of ML libraries, not relevant for founders building products.
+    stars_at_rejection: 23855
+    rejected: 2026-11-03
+  - full_name: matplotlib/matplotlib
+    reason: General-purpose plotting library with no business angle.
+    stars_at_rejection: 23417
+    rejected: 2026-11-03
+  - full_name: ColorlibHQ/gentelella
+    reason: Generic admin dashboard template with no business angle.
+    stars_at_rejection: 21555
+    rejected: 2026-11-03
+  - full_name: airbnb/visx
+    reason: Low-level React charting primitives, general charting library.
+    stars_at_rejection: 21094
+    rejected: 2026-11-03
+  - full_name: futurice/android-best-practices
+    reason: Android dev guidance last updated 2021, outdated.
+    stars_at_rejection: 20410
+    rejected: 2026-11-03
+  - full_name: inancgumus/learngo
+    reason: Go language tutorial exercises, pure language learning.
+    stars_at_rejection: 20177
+    rejected: 2026-11-03
+  - full_name: ahmedkhaleel2004/gitdiagram
+    reason: Codebase-to-diagram visualizer, convenience toy with no clear founder job.
+    stars_at_rejection: 18707
+    rejected: 2026-11-03
+  - full_name: InterviewReady/system-design-resources
+    reason: System design interview resource list, interview prep.
+    stars_at_rejection: 18543
+    rejected: 2026-11-03
+  - full_name: uber-go/guide
+    reason: Go language style guide, language-specific and not founder-relevant.
+    stars_at_rejection: 17754
+    rejected: 2026-11-03
+  - full_name: aidenybai/million
+    reason: React optimizing compiler, niche front-end performance tool.
+    stars_at_rejection: 17663
+    rejected: 2026-11-03
+  - full_name: immich-app/immich
+    reason: Self-hosted personal photo backup, a consumer app not a business tool.
+    stars_at_rejection: 118044
+    rejected: 2026-11-03
+  - full_name: ashishps1/awesome-system-design-resources
+    reason: Interview-prep-oriented system design link list, overlaps with curated primers.
+    stars_at_rejection: 43042
+    rejected: 2026-11-03
+  - full_name: apache/echarts
+    reason: General-purpose charting library with no business angle.
+    stars_at_rejection: 67670
+    rejected: 2026-11-03
+  - full_name: lissy93/dashy
+    reason: Personal homelab start page dashboard, not a business tool.
+    stars_at_rejection: 26901
+    rejected: 2026-11-03
+  - full_name: donnemartin/system-design-primer
+    reason: Interview-prep study material for system design, not a tool or playbook for building a company.
+    stars_at_rejection: 376631
+    rejected: 2026-11-03
+  - full_name: affaan-m/ECC
+    reason: Personal agent config collection (skills, instincts) with unclear product value for founders.
+    stars_at_rejection: 296012
+    rejected: 2026-11-03
+  - full_name: deepseek-ai/deepseek-harness
+    reason: Vague plugin harness with no clear startup use case from the description.
+    stars_at_rejection: 270403
+    rejected: 2026-11-03
+  - full_name: DietrichGebert/ponytail
+    reason: Prompt/persona tweak for coding agents; a novelty with no real product angle.
+    stars_at_rejection: 183229
+    rejected: 2026-11-03
+  - full_name: f/prompts.chat
+    reason: Community prompt collection with no product angle for building a company.
+    stars_at_rejection: 175663
+    rejected: 2026-11-03
+  - full_name: huggingface/transformers
+    reason: ML model-definition research library; too low-level for founders shipping products.
+    stars_at_rejection: 168482
+    rejected: 2026-11-03
+  - full_name: TauricResearch/TradingAgents
+    reason: Financial trading research framework; not a founder tool and risky domain.
+    stars_at_rejection: 120118
+    rejected: 2026-11-03
+  - full_name: JuliusBrussee/caveman
+    reason: Gimmicky token-trimming prompt skill; marginal value beyond other cost tools.
+    stars_at_rejection: 117045
+    rejected: 2026-11-03
+  - full_name: rasbt/LLMs-from-scratch
+    reason: Educational ML course on building LLMs from scratch, not a startup tool.
+    stars_at_rejection: 107734
+    rejected: 2026-11-03
+  - full_name: datawhalechina/hello-agents
+    reason: Chinese-language agent tutorial course, learning material not a startup tool.
+    stars_at_rejection: 85878
+    rejected: 2026-11-03
+  - full_name: ruvnet/ruflo
+    reason: Hype-heavy agent swarm harness with unclear, unproven production use.
+    stars_at_rejection: 80715
+    rejected: 2026-11-03
+  - full_name: shareAI-lab/learn-claude-code
+    reason: Teaching project that rebuilds a coding agent from scratch; coursework.
+    stars_at_rejection: 79796
+    rejected: 2026-11-03
+  - full_name: Semantic-Org/Semantic-UI
+    reason: Effectively unmaintained since late 2024; superior maintained alternatives exist.
+    stars_at_rejection: 51003
+    rejected: 2026-11-03
+  - full_name: roboflow/supervision
+    reason: Computer vision utilities for ML practitioners, not a general founder tool.
+    stars_at_rejection: 51470
+    rejected: 2026-11-03
+  - full_name: freestylefly/awesome-gpt-image-2
+    reason: Image prompt/case collection with no product or business angle.
+    stars_at_rejection: 35403
+    rejected: 2026-11-03
+  - full_name: 4ian/GDevelop
+    reason: Game engine; games are out of scope for this founder database.
+    stars_at_rejection: 28377
+    rejected: 2026-11-03
+  - full_name: eza-community/eza
+    reason: Command-line ls replacement; a personal dev utility, not startup-relevant.
+    stars_at_rejection: 23757
+    rejected: 2026-11-03
+  - full_name: jnMetaCode/agency-agents-zh
+    reason: Collection of persona prompts for coding tools, no product angle.
+    stars_at_rejection: 21814
+    rejected: 2026-11-03
+  - full_name: GeekyAnts/NativeBase
+    reason: Largely superseded by successor library and slow maintenance; poor pick for new projects.
+    stars_at_rejection: 20368
+    rejected: 2026-11-03
+  - full_name: datawhalechina/easy-vibe
+    reason: Vibe coding course for learners; coursework rather than a tool.
+    stars_at_rejection: 20313
+    rejected: 2026-11-03
+  - full_name: HBAI-Ltd/Toonflow-app
+    reason: Niche short-drama video creation app, not relevant to building a typical company.
+    stars_at_rejection: 20302
+    rejected: 2026-11-03
+  - full_name: gztchan/awesome-design
+    reason: Generic design link list not updated since mid-2024; stale reference.
+    stars_at_rejection: 17727
+    rejected: 2026-11-03
+  - full_name: lsd-rs/lsd
+    reason: Command-line ls replacement; a personal dev utility, not startup-relevant.
+    stars_at_rejection: 16284
+    rejected: 2026-11-03
+  - full_name: Tencent/QMUI_Android
+    reason: Android UI library, last pushed late 2024 and aimed at Chinese-market native apps; stale.
+    stars_at_rejection: 14485
+    rejected: 2026-11-03
+  - full_name: bootstrap-vue/bootstrap-vue
+    reason: Repo states it moved to bootstrap-vue-next; this one is obsolete.
+    stars_at_rejection: 14410
+    rejected: 2026-11-03
+  - full_name: alexandresanlim/Badges4-README.md-Profile
+    reason: README profile badges; cosmetic personal-profile material.
+    stars_at_rejection: 13586
+    rejected: 2026-11-03
