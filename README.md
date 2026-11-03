@@ -2,76 +2,83 @@
 
 A curated, daily-refreshed database of the most-starred GitHub repositories that help founders build, market, sell and run a startup from the ground up, plus notable new open source.
 
-**241 repos** across **15 categories**. Last updated: **2026-11-03**. Source of truth: [`data/repos.yaml`](data/repos.yaml).
+**317 repos** across **15 categories**. Last updated: **2026-11-03**. Source of truth: [`data/repos.yaml`](data/repos.yaml).
 
 ## Categories
 
-- [Founder playbooks & startup knowledge](#founder-playbooks) (9)
-- [Product management & discovery](#product-management) (8)
-- [Marketing, SEO & growth](#marketing-growth) (19)
-- [Sales & CRM](#sales-crm) (10)
-- [Customer support & community](#customer-support) (7)
-- [Fundraising, finance & billing](#fundraising-finance) (20)
-- [Legal, hiring, HR & operations](#legal-hr-ops) (11)
-- [SaaS starter kits & boilerplates](#saas-starters) (23)
-- [Engineering foundations & best practices](#engineering-foundations) (16)
-- [DevOps, deployment & self-hosting](#devops-self-hosting) (12)
-- [Data, analytics & BI](#data-analytics) (19)
-- [No-code, low-code & automation](#no-code-automation) (24)
-- [AI & LLM tooling](#ai-for-startups) (40)
-- [Design, UI & UX](#design-ux) (23)
-- [New & trending open source](#new-open-source) (0)
+- [Founder playbooks & startup knowledge](#founder-playbooks) (10)
+- [Product management & discovery](#product-management) (10)
+- [Marketing, SEO & growth](#marketing-growth) (27)
+- [Sales & CRM](#sales-crm) (15)
+- [Customer support & community](#customer-support) (10)
+- [Fundraising, finance & billing](#fundraising-finance) (26)
+- [Legal, hiring, HR & operations](#legal-hr-ops) (12)
+- [SaaS starter kits & boilerplates](#saas-starters) (31)
+- [Engineering foundations & best practices](#engineering-foundations) (23)
+- [DevOps, deployment & self-hosting](#devops-self-hosting) (17)
+- [Data, analytics & BI](#data-analytics) (24)
+- [No-code, low-code & automation](#no-code-automation) (28)
+- [AI & LLM tooling](#ai-for-startups) (52)
+- [Design, UI & UX](#design-ux) (27)
+- [New & trending open source](#new-open-source) (5)
 
 ## Added this week
 
-- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (333,264 ★, DevOps, deployment & self-hosting) - Catalog of self-hostable apps to replace paid SaaS (CRM, helpdesk, analytics, billing) and cut your monthly tool bill.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (260,034 ★, AI & LLM tooling) - Self-hostable persistent AI agent with memory and skills that a solo founder can run as an always-on assistant for ops work.
-- [n8n-io/n8n](https://github.com/n8n-io/n8n) (209,426 ★, No-code, low-code & automation) - Self-hostable Zapier alternative: wire up APIs, internal ops and AI agents with a visual builder and drop into code when needed.
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (198,140 ★, AI & LLM tooling) - Turn any website into clean LLM-ready data via API, for feeding RAG, lead research and competitor monitoring without building scrapers.
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) (187,886 ★, AI & LLM tooling) - Build and run autonomous AI agents with a visual builder, to automate repetitive ops tasks without writing an agent runtime.
-- [ollama/ollama](https://github.com/ollama/ollama) (185,759 ★, AI & LLM tooling) - Run open LLMs locally with one command and an OpenAI-style API, so prototypes and internal tools avoid per-token bills.
-- [langgenius/dify](https://github.com/langgenius/dify) (160,309 ★, AI & LLM tooling) - Self-hosted LLM app builder with agent workflows, RAG and model management, to ship an AI product or internal copilot without a custom stack.
-- [open-webui/open-webui](https://github.com/open-webui/open-webui) (157,627 ★, AI & LLM tooling) - Self-hosted ChatGPT-style UI for Ollama and OpenAI APIs, so your team gets a private AI workspace without per-seat fees.
-- [langchain-ai/langchain](https://github.com/langchain-ai/langchain) (148,932 ★, AI & LLM tooling) - Standard framework for wiring LLMs, tools and retrieval into agent features for your product, with a large integration ecosystem.
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (144,500 ★, Design, UI & UX) - AI skill giving coding agents UI/UX design rules across platforms, so a founder without a designer ships more polished screens.
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (143,793 ★, AI & LLM tooling) - Copy-ready examples of RAG apps and AI agents to jump-start an LLM feature instead of designing the architecture from scratch.
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (141,465 ★, AI & LLM tooling) - Turns a codebase and its docs into a queryable knowledge graph so new hires and agents can get oriented quickly.
-- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) (137,848 ★, Marketing, SEO & growth) - Generate short marketing videos from a topic automatically, cutting the cost of producing social content for launches.
-- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (125,361 ★, Design, UI & UX) - Collection of DESIGN.md files distilled from popular brand design systems, to drop into a project so AI builds a consistent UI.
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) (119,910 ★, AI & LLM tooling) - Let AI agents operate real websites, to automate form-filling, research and QA on tools that have no API.
-- [stablyai/orca](https://github.com/stablyai/orca) (113,986 ★, AI & LLM tooling) - Run and supervise multiple coding agents in parallel on one codebase so a tiny team ships features faster.
-- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (111,194 ★, AI & LLM tooling) - Gives coding agents persistent memory across sessions, so a small team stops re-explaining project context every time.
-- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) (110,660 ★, AI & LLM tooling) - Orchestrate a team of AI agents with roles and budgets, a way for a solo founder to run company workflows with agents.
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (109,111 ★, Design, UI & UX) - Agent skills adding art direction and browser checks to coding agents, to avoid generic AI-looking interfaces in your product.
-- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) (108,698 ★, AI & LLM tooling) - Free-tier terminal AI coding agent from Google that speeds up building and refactoring your first product.
-- [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) (105,712 ★, Engineering foundations & best practices) - Comprehensive Node.js best-practices checklist covering structure, errors, security and testing for a backend you can maintain.
-- [mui/material-ui](https://github.com/mui/material-ui) (99,297 ★, Design, UI & UX) - Production-ready React component library implementing Material Design, so you ship dashboards and SaaS UI without designing from scratch.
-- [vllm-project/vllm](https://github.com/vllm-project/vllm) (96,199 ★, AI & LLM tooling) - High-throughput server for self-hosting open LLMs, to cut inference spend once your AI product has real traffic.
-- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (95,645 ★, DevOps, deployment & self-hosting) - Self-hosted PDF toolbox to merge, sign, convert and redact contracts and invoices without paying for Acrobat seats.
-- [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) (94,974 ★, AI & LLM tooling) - Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs.
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (333,328 ★, DevOps, deployment & self-hosting) - Catalog of self-hostable apps to replace paid SaaS (CRM, helpdesk, analytics, billing) and cut your monthly tool bill.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (260,126 ★, AI & LLM tooling) - Self-hostable persistent AI agent with memory and skills that a solo founder can run as an always-on assistant for ops work.
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) (209,444 ★, No-code, low-code & automation) - Self-hostable Zapier alternative: wire up APIs, internal ops and AI agents with a visual builder and drop into code when needed.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (198,206 ★, AI & LLM tooling) - Turn any website into clean LLM-ready data via API, for feeding RAG, lead research and competitor monitoring without building scrapers.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) (187,885 ★, AI & LLM tooling) - Build and run autonomous AI agents with a visual builder, to automate repetitive ops tasks without writing an agent runtime.
+- [ollama/ollama](https://github.com/ollama/ollama) (185,786 ★, AI & LLM tooling) - Run open LLMs locally with one command and an OpenAI-style API, so prototypes and internal tools avoid per-token bills.
+- [langgenius/dify](https://github.com/langgenius/dify) (160,320 ★, AI & LLM tooling) - Self-hosted LLM app builder with agent workflows, RAG and model management, to ship an AI product or internal copilot without a custom stack.
+- [open-webui/open-webui](https://github.com/open-webui/open-webui) (157,650 ★, AI & LLM tooling) - Self-hosted ChatGPT-style UI for Ollama and OpenAI APIs, so your team gets a private AI workspace without per-seat fees.
+- [langchain-ai/langchain](https://github.com/langchain-ai/langchain) (148,943 ★, AI & LLM tooling) - Standard framework for wiring LLMs, tools and retrieval into agent features for your product, with a large integration ecosystem.
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (144,636 ★, Design, UI & UX) - AI skill giving coding agents UI/UX design rules across platforms, so a founder without a designer ships more polished screens.
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (143,814 ★, AI & LLM tooling) - Copy-ready examples of RAG apps and AI agents to jump-start an LLM feature instead of designing the architecture from scratch.
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (141,612 ★, AI & LLM tooling) - Turns a codebase and its docs into a queryable knowledge graph so new hires and agents can get oriented quickly.
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) (138,094 ★, Marketing, SEO & growth) - Generate short marketing videos from a topic automatically, cutting the cost of producing social content for launches.
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (125,411 ★, Design, UI & UX) - Collection of DESIGN.md files distilled from popular brand design systems, to drop into a project so AI builds a consistent UI.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) (119,934 ★, AI & LLM tooling) - Let AI agents operate real websites, to automate form-filling, research and QA on tools that have no API.
+- [stablyai/orca](https://github.com/stablyai/orca) (114,205 ★, AI & LLM tooling) - Run and supervise multiple coding agents in parallel on one codebase so a tiny team ships features faster.
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (111,454 ★, AI & LLM tooling) - Gives coding agents persistent memory across sessions, so a small team stops re-explaining project context every time.
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) (110,739 ★, AI & LLM tooling) - Orchestrate a team of AI agents with roles and budgets, a way for a solo founder to run company workflows with agents.
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (109,294 ★, Design, UI & UX) - Agent skills adding art direction and browser checks to coding agents, to avoid generic AI-looking interfaces in your product.
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) (108,699 ★, AI & LLM tooling) - Free-tier terminal AI coding agent from Google that speeds up building and refactoring your first product.
+- [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) (105,716 ★, Engineering foundations & best practices) - Comprehensive Node.js best-practices checklist covering structure, errors, security and testing for a backend you can maintain.
+- [mui/material-ui](https://github.com/mui/material-ui) (99,298 ★, Design, UI & UX) - Production-ready React component library implementing Material Design, so you ship dashboards and SaaS UI without designing from scratch.
+- [vllm-project/vllm](https://github.com/vllm-project/vllm) (96,221 ★, AI & LLM tooling) - High-throughput server for self-hosting open LLMs, to cut inference spend once your AI product has real traffic.
+- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (95,667 ★, DevOps, deployment & self-hosting) - Self-hosted PDF toolbox to merge, sign, convert and redact contracts and invoices without paying for Acrobat seats.
+- [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) (95,001 ★, AI & LLM tooling) - Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs.
 
 ## New open source radar (created in the last 6 months)
 
 | Repo | Stars | Created | Category | Why founders care |
 |---|---:|---|---|---|
-| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 94,974 | 2026-05-31 | AI & LLM tooling | Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs. |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 59,883 | 2026-05-13 | AI & LLM tooling | Claude Code skill that forces concise, direct answers from your coding agent — makes AI-assisted development faster when you need results quickly. |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 57,723 | 2026-06-18 | Engineering foundations & best practices | Cloudflare's agent skill for automated multi-phase security audits — machine-readable findings across your codebase without hiring a security consultant. |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 49,334 | 2026-05-18 | Engineering foundations & best practices | Alibaba's AI code review catching NPE, thread-safety, XSS, and SQL injection in CI — battle-tested at scale, self-hostable, and free. |
-| [JustVugg/colibri](https://github.com/JustVugg/colibri) | 46,863 | 2026-07-01 | AI & LLM tooling | Run frontier mixture-of-experts models on hardware you already own — zero dependencies, experts streamed from disk, eliminates cloud GPU inference costs. |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 38,823 | 2026-09-24 | AI & LLM tooling | One-click local LLM server with OpenAI/Anthropic-compatible API on localhost — prototype AI features for free before committing to cloud API costs. |
-| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 34,932 | 2026-09-18 | AI & LLM tooling | Non-autoregressive decision engine for scoring and classifying text in one forward pass across 100+ languages — faster and cheaper than a full LLM for structured decisions in your product. |
-| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 30,433 | 2026-06-18 | AI & LLM tooling | Baidu's document parsing engine that converts any document type in one shot — free alternative to expensive OCR APIs for ingesting contracts, invoices, and forms. |
-| [yetone/magpie](https://github.com/yetone/magpie) | 28,837 | 2026-09-23 | AI & LLM tooling | macOS menu bar app that routes Claude Code, Codex, and Gemini CLI to cheaper providers like DeepSeek — cut AI coding costs without changing your workflow. |
-| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 27,667 | 2026-07-14 | AI & LLM tooling | xAI's official Grok coding agent with a fullscreen interactive TUI — evaluate another capable AI coding assistant or build directly against xAI's API. |
-| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 25,101 | 2026-10-16 | AI & LLM tooling | DeepSeek's official high-performance inference framework — self-host their models on your own GPUs and swap cloud API costs for infrastructure you control. |
-| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,110 | 2026-09-16 | AI & LLM tooling | Fastest and cheapest browser automation agent from the browser-use team — automate competitor monitoring, lead scraping, and QA checks without paying for SaaS tools. |
-| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,326 | 2026-08-03 | AI & LLM tooling | Convert Word, PDF, Excel, PowerPoint, and EPUB to clean Markdown in Rust — reliable document ingestion for RAG pipelines and AI features with Node.js and Python bindings. |
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,552 | 2026-05-08 | AI & LLM tooling | Self-improving RL coding agent from PrimeIntellect that handles long-running autonomous coding tasks — accelerates output for small engineering teams building with AI. |
-| [lexmount/moli](https://github.com/lexmount/moli) | 22,345 | 2026-08-10 | AI & LLM tooling | Lightweight Rust headless browser optimized for AI agents — faster and cheaper than Playwright for web scraping and automated browser workflows. |
-| [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 8,735 | 2026-08-29 | Marketing, SEO & growth | Free SEO MCP server and skills for Claude covering keyword research, rank tracking and audits, so an AI agent handles SEO for you. |
-| [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 2,380 | 2026-10-07 | AI & LLM tooling | Eleven Claude skills that stress-test a business idea before launch using a simulated board of advisers, for cheap early validation. |
+| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 95,001 | 2026-05-31 | AI & LLM tooling | Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs. |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 59,907 | 2026-05-13 | AI & LLM tooling | Claude Code skill that forces concise, direct answers from your coding agent — makes AI-assisted development faster when you need results quickly. |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 57,925 | 2026-06-18 | Engineering foundations & best practices | Cloudflare's agent skill for automated multi-phase security audits — machine-readable findings across your codebase without hiring a security consultant. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 49,349 | 2026-05-18 | Engineering foundations & best practices | Alibaba's AI code review catching NPE, thread-safety, XSS, and SQL injection in CI — battle-tested at scale, self-hostable, and free. |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | 47,016 | 2026-07-01 | AI & LLM tooling | Run frontier mixture-of-experts models on hardware you already own — zero dependencies, experts streamed from disk, eliminates cloud GPU inference costs. |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 39,023 | 2026-09-24 | AI & LLM tooling | One-click local LLM server with OpenAI/Anthropic-compatible API on localhost — prototype AI features for free before committing to cloud API costs. |
+| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 34,943 | 2026-09-18 | AI & LLM tooling | Non-autoregressive decision engine for scoring and classifying text in one forward pass across 100+ languages — faster and cheaper than a full LLM for structured decisions in your product. |
+| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 30,456 | 2026-06-18 | AI & LLM tooling | Baidu's document parsing engine that converts any document type in one shot — free alternative to expensive OCR APIs for ingesting contracts, invoices, and forms. |
+| [yetone/magpie](https://github.com/yetone/magpie) | 28,979 | 2026-09-23 | AI & LLM tooling | macOS menu bar app that routes Claude Code, Codex, and Gemini CLI to cheaper providers like DeepSeek — cut AI coding costs without changing your workflow. |
+| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 27,669 | 2026-07-14 | AI & LLM tooling | xAI's official Grok coding agent with a fullscreen interactive TUI — evaluate another capable AI coding assistant or build directly against xAI's API. |
+| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 25,134 | 2026-10-16 | AI & LLM tooling | DeepSeek's official high-performance inference framework — self-host their models on your own GPUs and swap cloud API costs for infrastructure you control. |
+| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,124 | 2026-09-16 | AI & LLM tooling | Fastest and cheapest browser automation agent from the browser-use team — automate competitor monitoring, lead scraping, and QA checks without paying for SaaS tools. |
+| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,330 | 2026-08-03 | AI & LLM tooling | Convert Word, PDF, Excel, PowerPoint, and EPUB to clean Markdown in Rust — reliable document ingestion for RAG pipelines and AI features with Node.js and Python bindings. |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,553 | 2026-05-08 | AI & LLM tooling | Self-improving RL coding agent from PrimeIntellect that handles long-running autonomous coding tasks — accelerates output for small engineering teams building with AI. |
+| [lexmount/moli](https://github.com/lexmount/moli) | 22,403 | 2026-08-10 | AI & LLM tooling | Lightweight Rust headless browser optimized for AI agents — faster and cheaper than Playwright for web scraping and automated browser workflows. |
+| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 21,155 | 2026-09-29 | New & trending open source | Converts 263 file formats offline by drag-and-drop—image, PDF, Word, video, audio—with no upload and no Office license needed for any document pipeline. |
+| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 19,368 | 2026-09-30 | New & trending open source | Pure-Rust PDF reader and editor—embed document viewing and editing in your product or replace cloud-PDF SaaS fees with a self-hosted library. |
+| [robbietilton/Compositor](https://github.com/robbietilton/Compositor) | 18,406 | 2026-09-16 | New & trending open source | Native Swift image compositor for macOS matching Photoshop layer model—early-access open-source baseline for teams building image or design tooling on Mac. |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 17,392 | 2026-09-30 | New & trending open source | Open-source nonlinear video editor in Rust—embeddable video editing core for teams building video creation, review, or collaboration products. |
+| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 17,149 | 2026-10-07 | New & trending open source | Clean-room Rust reimplementation of Microsoft Word—self-hostable document editor for products that need Word-compatible editing without Office licensing. |
+| [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 8,743 | 2026-08-29 | Marketing, SEO & growth | Free SEO MCP server and skills for Claude covering keyword research, rank tracking and audits, so an AI agent handles SEO for you. |
+| [inkeep/open-knowledge](https://github.com/inkeep/open-knowledge) | 4,776 | 2026-06-03 | AI & LLM tooling | AI-native markdown wiki with skills for Claude and Codex—gives your AI agents a structured, editable knowledge base they can query and update inline. |
+| [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 2,393 | 2026-10-07 | AI & LLM tooling | Eleven Claude skills that stress-test a business idea before launch using a simulated board of advisers, for cheap early validation. |
 | [talivia-group/talivia](https://github.com/talivia-group/talivia) | 2,347 | 2026-07-29 | Data, analytics & BI | Self-hosted revenue-first analytics for founders combining web analytics, session replay and payment attribution in one place. |
+| [Mahanaicoach/google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) | 2,165 | 2026-06-21 | Sales & CRM | Scrapes Google Maps to export business names, phones, emails, and social links as CSV with no API key—generates qualified B2B leads in seconds. |
 
 ## <a id="founder-playbooks"></a>Founder playbooks & startup knowledge
 
@@ -79,15 +86,16 @@ How to start, validate, and grow a company - curated reading, YC-style advice, c
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [kuchin/awesome-cto](https://github.com/kuchin/awesome-cto) | 35,684 | Curated reading on running engineering as a technical founder or CTO: hiring, architecture, process and leadership. |  | 2026-03-02 |
+| [kuchin/awesome-cto](https://github.com/kuchin/awesome-cto) | 35,682 | Curated reading on running engineering as a technical founder or CTO: hiring, architecture, process and leadership. |  | 2026-03-02 |
 | [RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) | 19,829 | Directory of open-source alternatives to SaaS products, useful for cutting tool bills and for spotting startups to compete with. | Python | 2025-09-03 |
-| [255kb/stack-on-a-budget](https://github.com/255kb/stack-on-a-budget) | 12,492 | Curated services with generous free tiers for hosting, auth, email and more, to stretch pre-revenue runway. |  | 2026-11-03 |
-| [Anil-matcha/awesome-open-source-saas-alternatives](https://github.com/Anil-matcha/awesome-open-source-saas-alternatives) | 3,449 | Curated open-source alternatives to paid SaaS (Notion, Slack, Auth0...) to cut your startup tool spend. | JavaScript | 2026-11-02 |
+| [255kb/stack-on-a-budget](https://github.com/255kb/stack-on-a-budget) | 12,493 | Curated services with generous free tiers for hosting, auth, email and more, to stretch pre-revenue runway. |  | 2026-11-03 |
+| [Anil-matcha/awesome-open-source-saas-alternatives](https://github.com/Anil-matcha/awesome-open-source-saas-alternatives) | 3,450 | Curated open-source alternatives to paid SaaS (Notion, Slack, Auth0...) to cut your startup tool spend. | JavaScript | 2026-11-03 |
 | [kuchin/awesome-ceo](https://github.com/kuchin/awesome-ceo) | 2,680 | Curated reading list for startup founders and CEOs on decision making, leadership and scaling a company. |  | 2023-02-16 |
 | [KrishMunot/awesome-startup](https://github.com/KrishMunot/awesome-startup) | 2,394 | Broad collection of resources for building your own startup, from ideation and tooling to launch and growth. |  | 2026-08-26 |
 | [avinash201199/founders-kit](https://github.com/avinash201199/founders-kit) | 2,332 | Curated tools, playbooks and resources for founders to build, launch and grow, serving as a one-stop starting list. |  | 2026-10-28 |
 | [Divide-By-0/ideas-for-projects-people-would-use](https://github.com/Divide-By-0/ideas-for-projects-people-would-use) | 2,216 | Pool of software ideas based on real problems, handy when you are looking for a product idea to validate. |  | 2026-09-09 |
 | [jtmuller5/The-HustleGPT-Challenge](https://github.com/jtmuller5/The-HustleGPT-Challenge) | 2,127 | Log of building startups with an AI co-founder, useful as a worked example of using ChatGPT for business ideation and execution. |  | 2026-09-10 |
+| [ferdinandobons/startup-skill](https://github.com/ferdinandobons/startup-skill) | 1,253 | Claude Code skills for startup validation, competitive intelligence, and battle-card generation—automate market research a founder would otherwise spend days on. |  | 2026-07-01 |
 
 ## <a id="product-management"></a>Product management & discovery
 
@@ -95,14 +103,16 @@ Finding product-market fit - roadmaps, feedback boards, feature flags, experimen
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [makeplane/plane](https://github.com/makeplane/plane) | 61,907 | Open-source Jira/Linear alternative to run issues, cycles and roadmaps for your team without per-seat SaaS fees. | TypeScript | 2026-11-03 |
-| [hcengineering/platform](https://github.com/hcengineering/platform) | 28,046 | Huly: one self-hosted workspace combining tasks, chat, docs and CRM, replacing Linear, Slack and Notion for a small team. | TypeScript | 2026-11-02 |
-| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 27,648 | Marketplace of 100+ agent skills covering discovery, strategy and PRDs, giving a founder-PM a repeatable product process in Claude Code. |  | 2026-10-29 |
-| [opf/openproject](https://github.com/opf/openproject) | 16,950 | Mature open-source project management suite with roadmaps, boards and Gantt charts you can self-host for planning product delivery. | Ruby | 2026-11-03 |
-| [Unleash/unleash](https://github.com/Unleash/unleash) | 13,927 | Open-source feature flag platform for gradual rollouts and kill switches, so you can ship to a few users first and test safely. | TypeScript | 2026-11-03 |
+| [makeplane/plane](https://github.com/makeplane/plane) | 61,911 | Open-source Jira/Linear alternative to run issues, cycles and roadmaps for your team without per-seat SaaS fees. | TypeScript | 2026-11-03 |
+| [hcengineering/platform](https://github.com/hcengineering/platform) | 28,045 | Huly: one self-hosted workspace combining tasks, chat, docs and CRM, replacing Linear, Slack and Notion for a small team. | TypeScript | 2026-11-02 |
+| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 27,652 | Marketplace of 100+ agent skills covering discovery, strategy and PRDs, giving a founder-PM a repeatable product process in Claude Code. |  | 2026-10-29 |
+| [opf/openproject](https://github.com/opf/openproject) | 16,954 | Mature open-source project management suite with roadmaps, boards and Gantt charts you can self-host for planning product delivery. | Ruby | 2026-11-03 |
+| [Unleash/unleash](https://github.com/Unleash/unleash) | 13,929 | Open-source feature flag platform for gradual rollouts and kill switches, so you can ship to a few users first and test safely. | TypeScript | 2026-11-03 |
 | [growthbook/growthbook](https://github.com/growthbook/growthbook) | 8,560 | Open-source feature flags and A/B testing with a warehouse-native stats engine, to run product experiments without paying for Optimizely. | TypeScript | 2026-11-03 |
-| [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) | 7,843 | PM frameworks packaged as agent skills for Claude Code and others, to produce PRDs, discovery and prioritization with AI help. | Shell | 2026-10-16 |
-| [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) | 6,640 | Open-source feature flag and remote config platform with self-hosting, to control rollouts and run experiments safely. | Python | 2026-11-03 |
+| [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) | 7,853 | PM frameworks packaged as agent skills for Claude Code and others, to produce PRDs, discovery and prioritization with AI help. | Shell | 2026-10-16 |
+| [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) | 6,641 | Open-source feature flag and remote config platform with self-hosting, to control rollouts and run experiments safely. | Python | 2026-11-03 |
+| [flipt-io/flipt](https://github.com/flipt-io/flipt) | 4,935 | Git-native self-hosted feature flag platform—run A/B tests and staged rollouts without paying LaunchDarkly hundreds per month. | Go | 2026-10-29 |
+| [ProductHired/open-product-management](https://github.com/ProductHired/open-product-management) | 4,511 | Curated PM resources written for technical people—covers discovery, prioritization, roadmaps, and stakeholder communication for engineer-founders stepping into PM. |  | 2024-07-01 |
 
 ## <a id="marketing-growth"></a>Marketing, SEO & growth
 
@@ -110,25 +120,33 @@ Getting customers - SEO, content, growth hacking, email, social, landing pages a
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 137,848 | Generate short marketing videos from a topic automatically, cutting the cost of producing social content for launches. | Python | 2026-11-02 |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 58,187 | Drop-in Claude Code skills for CRO, copywriting, SEO and growth work, so a solo founder can run marketing with an AI agent. | JavaScript | 2026-10-31 |
-| [every-app/open-seo](https://github.com/every-app/open-seo) | 26,145 | Open-source Semrush/Ahrefs alternative for keyword research and backlink analysis without a $100+/month SEO subscription. | TypeScript | 2026-10-31 |
-| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 26,129 | Claude Code SEO skill with sub-agents for technical audits, E-E-A-T and content checks, doing an SEO review of your site on demand. | Python | 2026-11-01 |
-| [knadh/listmonk](https://github.com/knadh/listmonk) | 24,128 | Single-binary self-hosted newsletter and mailing list manager that replaces Mailchimp for launch emails and updates at near-zero cost. | Go | 2026-11-03 |
-| [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) | 16,176 | Self-hosted mail server plus newsletter and email marketing stack in one, to send campaigns without paying per-subscriber fees. | Go | 2026-06-11 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 138,094 | Generate short marketing videos from a topic automatically, cutting the cost of producing social content for launches. | Python | 2026-11-02 |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 58,239 | Drop-in Claude Code skills for CRO, copywriting, SEO and growth work, so a solo founder can run marketing with an AI agent. | JavaScript | 2026-10-31 |
+| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 26,208 | Claude Code SEO skill with sub-agents for technical audits, E-E-A-T and content checks, doing an SEO review of your site on demand. | Python | 2026-11-01 |
+| [every-app/open-seo](https://github.com/every-app/open-seo) | 26,192 | Open-source Semrush/Ahrefs alternative for keyword research and backlink analysis without a $100+/month SEO subscription. | TypeScript | 2026-10-31 |
+| [knadh/listmonk](https://github.com/knadh/listmonk) | 24,130 | Single-binary self-hosted newsletter and mailing list manager that replaces Mailchimp for launch emails and updates at near-zero cost. | Go | 2026-11-03 |
+| [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) | 16,178 | Self-hosted mail server plus newsletter and email marketing stack in one, to send campaigns without paying per-subscriber fees. | Go | 2026-06-11 |
 | [leemunroe/responsive-html-email-template](https://github.com/leemunroe/responsive-html-email-template) | 13,708 | Free tested responsive HTML email template to send clean transactional and launch emails without designing from scratch. | HTML | 2024-08-20 |
-| [mautic/mautic](https://github.com/mautic/mautic) | 10,919 | Open-source marketing automation for lead capture, email drip campaigns and segmentation, replacing HubSpot-style tools. | PHP | 2026-11-02 |
-| [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 8,735 | Free SEO MCP server and skills for Claude covering keyword research, rank tracking and audits, so an AI agent handles SEO for you. | Shell | 2026-10-27 |
+| [mautic/mautic](https://github.com/mautic/mautic) | 10,925 | Open-source marketing automation for lead capture, email drip campaigns and segmentation, replacing HubSpot-style tools. | PHP | 2026-11-03 |
+| [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 8,743 | Free SEO MCP server and skills for Claude covering keyword research, rank tracking and audits, so an AI agent handles SEO for you. | Shell | 2026-10-27 |
 | [garmeeh/next-seo](https://github.com/garmeeh/next-seo) | 8,542 | Next.js plugin that manages meta tags and JSON-LD structured data so your marketing site ranks properly in search. | TypeScript | 2026-07-29 |
-| [mmccaff/PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) | 8,347 | Crowd-sourced list of places to post your startup for first beta users and launch exposure. |  | 2026-08-29 |
-| [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) | 7,782 | Generates polished App Store screenshots with AI, saving a mobile founder designer time on the listing that drives installs. | TypeScript | 2026-10-16 |
+| [mmccaff/PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) | 8,351 | Crowd-sourced list of places to post your startup for first beta users and launch exposure. |  | 2026-08-29 |
+| [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) | 7,786 | Generates polished App Store screenshots with AI, saving a mobile founder designer time on the listing that drives installs. | TypeScript | 2026-10-16 |
 | [goenning/google-indexing-script](https://github.com/goenning/google-indexing-script) | 7,723 | Script that gets new pages indexed by Google quickly, useful when launching a site or content hub and waiting on SEO. | TypeScript | 2024-10-10 |
-| [miantiao-me/Sink](https://github.com/miantiao-me/Sink) | 7,249 | Serverless link shortener with click analytics on Cloudflare, a free Bitly replacement for tracking campaign links. | TypeScript | 2026-10-27 |
-| [EdoStra/Marketing-for-Founders](https://github.com/EdoStra/Marketing-for-Founders) | 7,160 | Practical resources for getting your first 10, 100 and 1000 users of a SaaS or app, organized by channel and stage. |  | 2026-07-13 |
-| [irinabuht12-oss/marketing-skills](https://github.com/irinabuht12-oss/marketing-skills) | 6,734 | 49 free Claude marketing skills covering Google Ads, Meta ads and more, for running campaigns with an AI agent. |  | 2026-10-27 |
+| [miantiao-me/Sink](https://github.com/miantiao-me/Sink) | 7,252 | Serverless link shortener with click analytics on Cloudflare, a free Bitly replacement for tracking campaign links. | TypeScript | 2026-10-27 |
+| [EdoStra/Marketing-for-Founders](https://github.com/EdoStra/Marketing-for-Founders) | 7,163 | Practical resources for getting your first 10, 100 and 1000 users of a SaaS or app, organized by channel and stage. |  | 2026-07-13 |
+| [irinabuht12-oss/marketing-skills](https://github.com/irinabuht12-oss/marketing-skills) | 6,746 | 49 free Claude marketing skills covering Google Ads, Meta ads and more, for running campaigns with an AI agent. |  | 2026-10-27 |
+| [arthelokyo/astrowind](https://github.com/arthelokyo/astrowind) | 6,116 | Free Astro 7 + Tailwind landing page theme with blog, SEO, and CTA sections—launch a polished marketing site in under an hour without a designer. | Astro | 2026-09-12 |
+| [YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) | 6,037 | AI batch short-video generator for product marketing—produce TikTok and Reels content at scale from product assets without a video editor. | TypeScript | 2026-11-02 |
+| [Mailtrain-org/mailtrain](https://github.com/Mailtrain-org/mailtrain) | 5,754 | Self-hosted newsletter and campaign app—replace Mailchimp with zero per-subscriber fees once you control your own server. | JavaScript | 2025-10-05 |
 | [draftdev/startup-marketing-checklist](https://github.com/draftdev/startup-marketing-checklist) | 5,677 | Checklist of tactics for marketing a startup, a quick ideas list to work through when you need your first customers. |  | 2021-11-08 |
+| [aimeos/aimeos](https://github.com/aimeos/aimeos) | 5,474 | Ultra-fast Laravel e-commerce framework with B2B and marketplace support—build a custom shop without Shopify transaction fees or platform lock-in. | JavaScript | 2026-11-03 |
+| [unlayer/react-email-editor](https://github.com/unlayer/react-email-editor) | 5,253 | Embeddable drag-and-drop email template builder for React—add a Mailchimp-style editor inside your product without building drag-and-drop from scratch. | TypeScript | 2026-11-01 |
+| [emailmonday/Cerberus](https://github.com/emailmonday/Cerberus) | 5,141 | Battle-tested HTML email templates that render correctly in Outlook and Gmail—the quickest starting point for any transactional or campaign email build. | HTML | 2026-09-14 |
+| [stereobooster/react-snap](https://github.com/stereobooster/react-snap) | 5,123 | Zero-config static pre-rendering for React SPAs—adds server-side rendering for SEO without rewriting your app in Next.js. | JavaScript | 2026-02-02 |
 | [naxiaoduo/1000UserGuide](https://github.com/naxiaoduo/1000UserGuide) | 4,128 | Catalog of 300+ channels for finding your first 1000 users as an indie developer, with domestic and international options. | HTML | 2026-10-01 |
 | [trekhleb/promote-your-next-startup](https://github.com/trekhleb/promote-your-next-startup) | 2,242 | Free resources and channels to promote a new startup, a quick launch checklist of sites and directories. |  | 2026-06-19 |
+| [issaafalkattan/React-Landing-Page-Template](https://github.com/issaafalkattan/React-Landing-Page-Template) | 1,649 | Clean JSON-configurable React startup landing page—quickest path to a live marketing site before investing in a designer or custom build. | JavaScript | 2026-07-21 |
 
 ## <a id="sales-crm"></a>Sales & CRM
 
@@ -136,16 +154,21 @@ Closing deals - CRMs, outreach, lead generation, scheduling and sales playbooks.
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 60,356 | Modern open-source Salesforce alternative: track leads, deals and pipelines on your own infrastructure for free. | TypeScript | 2026-11-03 |
-| [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24,099 | Free Laravel CRM for managing leads, contacts and sales pipelines on your own server, with multi-tenant SaaS support. | PHP | 2026-11-01 |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 60,365 | Modern open-source Salesforce alternative: track leads, deals and pipelines on your own infrastructure for free. | TypeScript | 2026-11-03 |
+| [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24,097 | Free Laravel CRM for managing leads, contacts and sales pipelines on your own server, with multi-tenant SaaS support. | PHP | 2026-11-01 |
 | [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) | 8,934 | Simple open-source ERP/CRM with invoicing and quotes built on Node and React, a good base for a small-business back office. | JavaScript | 2026-08-14 |
-| [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | 5,839 | Long-running open-source CRM for contacts, cases and sales pipeline, a free alternative to Salesforce for small teams. | PHP | 2026-10-29 |
-| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | 5,087 | Self-hosted CRM with AI sales agents and WhatsApp integration, handy for founders selling through chat in WhatsApp-heavy markets. | TypeScript | 2026-11-03 |
-| [ethanplusai/harvey](https://github.com/ethanplusai/harvey) | 4,171 | Autonomous AI sales agent that finds prospects, writes cold emails and sends them, automating top-of-funnel outreach for a solo founder. | Python | 2026-11-02 |
-| [omkarcloud/google-maps-scraper](https://github.com/omkarcloud/google-maps-scraper) | 3,861 | Scrapes business emails, phones and reviews from Google Maps to build local lead lists for outbound sales. |  | 2026-11-03 |
-| [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) | 3,482 | Open-source AI agent that finds B2B prospects matching your product and runs outreach, replacing a paid lead generation tool. | Python | 2026-10-23 |
+| [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | 5,840 | Long-running open-source CRM for contacts, cases and sales pipeline, a free alternative to Salesforce for small teams. | PHP | 2026-10-29 |
+| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | 5,094 | Self-hosted CRM with AI sales agents and WhatsApp integration, handy for founders selling through chat in WhatsApp-heavy markets. | TypeScript | 2026-11-03 |
+| [ethanplusai/harvey](https://github.com/ethanplusai/harvey) | 4,217 | Autonomous AI sales agent that finds prospects, writes cold emails and sends them, automating top-of-funnel outreach for a solo founder. | Python | 2026-11-02 |
+| [omkarcloud/google-maps-scraper](https://github.com/omkarcloud/google-maps-scraper) | 3,862 | Scrapes business emails, phones and reviews from Google Maps to build local lead lists for outbound sales. |  | 2026-11-03 |
+| [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) | 3,487 | Open-source AI agent that finds B2B prospects matching your product and runs outreach, replacing a paid lead generation tool. | Python | 2026-10-23 |
 | [1Panel-dev/CordysCRM](https://github.com/1Panel-dev/CordysCRM) | 2,833 | Open-source AI-enabled CRM that can be privately deployed, for teams who need lead and customer management with data sovereignty. | Java | 2026-11-03 |
 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 2,658 | Self-hostable WhatsApp CRM template with shared inbox, sales pipelines and broadcasts for selling via chat. | TypeScript | 2026-11-02 |
+| [frappe/frappe_docker](https://github.com/frappe/frappe_docker) | 2,616 | Official Docker stack for ERPNext and Frappe—deploy a full CRM, ERP, and HRMS on your own server with one compose command. | Python | 2026-11-03 |
+| [metasfresh/metasfresh](https://github.com/metasfresh/metasfresh) | 2,463 | Open-source Java ERP with CRM, accounting, manufacturing, and logistics—full business management without a Salesforce or SAP subscription. | Java | 2026-11-03 |
+| [Django-CRM/Django-CRM](https://github.com/Django-CRM/Django-CRM) | 2,462 | Self-hosted CRM with sales pipeline, support tickets, invoicing, and unlimited users—a Salesforce replacement that costs only your server bill. | Python | 2026-10-31 |
+| [Bottelet/DaybydayCRM](https://github.com/Bottelet/DaybydayCRM) | 2,329 | Lightweight Laravel CRM for tracking clients, tasks, projects, and invoices—a self-hosted Pipedrive alternative deployable in minutes. | JavaScript | 2026-08-31 |
+| [Mahanaicoach/google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) | 2,165 | Scrapes Google Maps to export business names, phones, emails, and social links as CSV with no API key—generates qualified B2B leads in seconds. | Python | 2026-11-02 |
 
 ## <a id="customer-support"></a>Customer support & community
 
@@ -153,13 +176,16 @@ Keeping customers - helpdesks, live chat, knowledge bases, community platforms a
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 38,783 | Open-source Intercom/Zendesk replacement: live chat, email and social inboxes in one shared support desk you host yourself. | Ruby | 2026-11-03 |
-| [docmost/docmost](https://github.com/docmost/docmost) | 22,209 | Open-source Notion/Confluence alternative for team wikis and public documentation or help-center content on your own server. | TypeScript | 2026-11-03 |
+| [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 38,806 | Open-source Intercom/Zendesk replacement: live chat, email and social inboxes in one shared support desk you host yourself. | Ruby | 2026-11-03 |
+| [docmost/docmost](https://github.com/docmost/docmost) | 22,211 | Open-source Notion/Confluence alternative for team wikis and public documentation or help-center content on your own server. | TypeScript | 2026-11-03 |
 | [uvdesk/community-skeleton](https://github.com/uvdesk/community-skeleton) | 19,637 | Self-hosted ticketing system with email-to-ticket, agents and a knowledge base, so you can run support without a Zendesk bill. | CSS | 2026-10-07 |
-| [emcie-co/parlant](https://github.com/emcie-co/parlant) | 18,319 | Framework for building controllable customer-facing AI chat agents that follow your business guidelines, for automating first-line support. | Python | 2026-11-02 |
-| [cachethq/cachet](https://github.com/cachethq/cachet) | 15,263 | Self-hosted public status page to tell customers about incidents and uptime without paying for Statuspage. | PHP | 2026-11-02 |
-| [TwiN/gatus](https://github.com/TwiN/gatus) | 12,487 | Lightweight status page that also monitors your endpoints and alerts you, a free alternative to paid uptime tools. | Go | 2026-10-29 |
-| [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) | 9,243 | Open-source status page plus uptime monitoring and incident communication to keep early customers informed when things break. | TypeScript | 2026-11-01 |
+| [emcie-co/parlant](https://github.com/emcie-co/parlant) | 18,319 | Framework for building controllable customer-facing AI chat agents that follow your business guidelines, for automating first-line support. | Python | 2026-11-03 |
+| [cachethq/cachet](https://github.com/cachethq/cachet) | 15,261 | Self-hosted public status page to tell customers about incidents and uptime without paying for Statuspage. | PHP | 2026-11-02 |
+| [TwiN/gatus](https://github.com/TwiN/gatus) | 12,491 | Lightweight status page that also monitors your endpoints and alerts you, a free alternative to paid uptime tools. | Go | 2026-10-29 |
+| [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) | 9,244 | Open-source status page plus uptime monitoring and incident communication to keep early customers informed when things break. | TypeScript | 2026-11-03 |
+| [zammad/zammad](https://github.com/zammad/zammad) | 6,070 | Full-featured open-source helpdesk with email, chat, phone, and social in one shared inbox—replaces Zendesk for nothing on your own server. | Ruby | 2026-11-03 |
+| [rajnandan1/kener](https://github.com/rajnandan1/kener) | 5,236 | Open-source status page with Slack and webhook alerts—give customers real-time uptime visibility and reduce support tickets during incidents for free. | TypeScript | 2026-11-02 |
+| [colanode/colanode](https://github.com/colanode/colanode) | 5,185 | Local-first self-hosted Slack and Notion replacement—end two SaaS subscriptions for a team willing to run their own server. | TypeScript | 2026-04-03 |
 
 ## <a id="fundraising-finance"></a>Fundraising, finance & billing
 
@@ -167,26 +193,32 @@ Money - pitch decks, investor lists, cap tables, accounting, invoicing, subscrip
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [getlago/lago](https://github.com/getlago/lago) | 10,752 | Open-source usage-based billing API handling metering, subscriptions and invoicing, an alternative to Stripe Billing. | Go | 2026-11-03 |
-| [polarsource/polar](https://github.com/polarsource/polar) | 10,453 | Billing and merchant-of-record platform for selling subscriptions and digital products, with tax handled for you. | Python | 2026-11-03 |
-| [akaunting/akaunting](https://github.com/akaunting/akaunting) | 10,272 | Free online accounting software for invoices, expenses and bookkeeping, replacing QuickBooks for a small startup. | PHP | 2026-11-03 |
+| [getlago/lago](https://github.com/getlago/lago) | 10,754 | Open-source usage-based billing API handling metering, subscriptions and invoicing, an alternative to Stripe Billing. | Go | 2026-11-03 |
+| [polarsource/polar](https://github.com/polarsource/polar) | 10,454 | Billing and merchant-of-record platform for selling subscriptions and digital products, with tax handled for you. | Python | 2026-11-03 |
+| [akaunting/akaunting](https://github.com/akaunting/akaunting) | 10,273 | Free online accounting software for invoices, expenses and bookkeeping, replacing QuickBooks for a small startup. | PHP | 2026-11-03 |
 | [flexprice/flexprice](https://github.com/flexprice/flexprice) | 6,874 | Usage-based pricing and billing with real-time metering, self-hostable, for monetizing API and AI products. | Go | 2026-11-03 |
 | [vas3k/TaxHacker](https://github.com/vas3k/TaxHacker) | 6,797 | Self-hosted AI accountant that parses receipts and invoices into categorized transactions for tax time. | TypeScript | 2026-10-31 |
 | [ledger/ledger](https://github.com/ledger/ledger) | 6,064 | Command-line double-entry accounting that gives a technical founder auditable company books in plain text. | C++ | 2026-11-03 |
-| [killbill/killbill](https://github.com/killbill/killbill) | 5,836 | Battle-tested open-source subscription billing and payments engine you can own instead of renting a billing SaaS. | Java | 2026-10-28 |
-| [kimai/kimai](https://github.com/kimai/kimai) | 5,133 | Open-source time tracking with invoicing, useful for billing client hours or tracking contractor time. | PHP | 2026-11-03 |
-| [hledgerorg/hledger](https://github.com/hledgerorg/hledger) | 4,809 | Plain-text double-entry accounting with CLI, TUI and web UI for keeping startup books lean and version-controlled. | Haskell | 2026-11-03 |
-| [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) | 4,047 | Open-source accounting and reporting alternative to QuickBooks and Xero for running company books for free. | TypeScript | 2026-11-02 |
+| [killbill/killbill](https://github.com/killbill/killbill) | 5,837 | Battle-tested open-source subscription billing and payments engine you can own instead of renting a billing SaaS. | Java | 2026-10-28 |
+| [kimai/kimai](https://github.com/kimai/kimai) | 5,135 | Open-source time tracking with invoicing, useful for billing client hours or tracking contractor time. | PHP | 2026-11-03 |
+| [hledgerorg/hledger](https://github.com/hledgerorg/hledger) | 4,810 | Plain-text double-entry accounting with CLI, TUI and web UI for keeping startup books lean and version-controlled. | Haskell | 2026-11-03 |
+| [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) | 4,052 | Open-source accounting and reporting alternative to QuickBooks and Xero for running company books for free. | TypeScript | 2026-11-02 |
 | [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) | 3,273 | Self-hosted invoicing app for managing clients, quotes and payments, a free alternative to FreshBooks or Harvest. | PHP | 2026-11-03 |
 | [dakshshah96/awesome-startup-credits](https://github.com/dakshshah96/awesome-startup-credits) | 2,977 | List of companies offering free or discounted plans to startups, to stretch your runway on cloud and SaaS spend. |  | 2024-08-10 |
 | [laravel/cashier-stripe](https://github.com/laravel/cashier-stripe) | 2,549 | Official Laravel integration that adds Stripe subscription billing, coupons and invoices to your SaaS in minutes. | PHP | 2026-10-20 |
-| [openmeterio/openmeter](https://github.com/openmeterio/openmeter) | 2,431 | Real-time usage metering and billing for AI, API and DevOps products so you can charge per usage. | Go | 2026-11-03 |
+| [openmeterio/openmeter](https://github.com/openmeterio/openmeter) | 2,432 | Real-time usage metering and billing for AI, API and DevOps products so you can charge per usage. | Go | 2026-11-03 |
 | [uselotus/lotus](https://github.com/uselotus/lotus) | 1,842 | Open-source pricing and packaging infrastructure to experiment with plans and usage-based pricing. | Python | 2026-11-02 |
 | [dj-stripe/dj-stripe](https://github.com/dj-stripe/dj-stripe) | 1,795 | Syncs Stripe customers, subscriptions and invoices into Django models so SaaS billing logic stays queryable. | Python | 2026-11-02 |
-| [FOSSBilling/FOSSBilling](https://github.com/FOSSBilling/FOSSBilling) | 1,737 | Free self-hosted client management, invoicing and billing automation, especially for hosting and service businesses. | PHP | 2026-11-03 |
+| [FOSSBilling/FOSSBilling](https://github.com/FOSSBilling/FOSSBilling) | 1,740 | Free self-hosted client management, invoicing and billing automation, especially for hosting and service businesses. | PHP | 2026-11-03 |
 | [andrewdwallo/erpsaas](https://github.com/andrewdwallo/erpsaas) | 1,480 | Laravel/Filament accounting platform with double-entry books, invoicing and bills for small-business bookkeeping. | PHP | 2026-03-05 |
 | [kdeldycke/awesome-billing](https://github.com/kdeldycke/awesome-billing) | 1,368 | Knowledge base on billing, payments, tax and subscription tooling to plan monetization infrastructure for a SaaS. |  | 2026-10-26 |
 | [meteroid-oss/meteroid](https://github.com/meteroid-oss/meteroid) | 1,354 | Open-source billing stack with subscriptions, invoicing and usage-based pricing to monetize without vendor lock-in. | Rust | 2026-10-30 |
+| [kittendevv/Invio](https://github.com/kittendevv/Invio) | 1,199 | Minimal self-hosted invoicing with no bloat—send professional invoices without Freshbooks or Stripe Billing fees when you are just getting started. | TypeScript | 2026-10-28 |
+| [SolidInvoice/SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) | 980 | Self-hosted Symfony invoicing app with client management, quotes, and payment tracking—a Freshbooks replacement for early-stage service businesses. | PHP | 2026-11-03 |
+| [sunbigfly/ppt-agent-skills](https://github.com/sunbigfly/ppt-agent-skills) | 919 | Generates pitch decks via multi-agent code pipelines—produce investor-ready slides from a brief without PowerPoint or a designer. | Python | 2026-06-08 |
+| [VonHoltenCodes/SlowBooks-Pro-2026](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026) | 841 | Free source-available accounting with double-entry bookkeeping, invoicing, payroll, and bank feeds—QuickBooks replacement for sub-$1M ARR at zero subscription cost. | Python | 2026-11-01 |
+| [civicrm/civicrm-core](https://github.com/civicrm/civicrm-core) | 794 | Gold-standard open-source CRM for nonprofits—fundraising campaigns, donor management, membership, and events on a self-hosted stack with no per-contact fees. | PHP | 2026-11-03 |
+| [jonathimer/awesome-oss-investors](https://github.com/jonathimer/awesome-oss-investors) | 479 | Curated list of VCs who invest in commercial open-source companies—the first stop when researching aligned investors before a raise. |  | 2025-07-25 |
 
 ## <a id="legal-hr-ops"></a>Legal, hiring, HR & operations
 
@@ -194,17 +226,18 @@ Running the company - contracts, hiring, remote work, handbooks, HR tooling and 
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | 53,109 | List of companies with sane interview processes, useful as a model when designing your own first engineering hires. | JavaScript | 2026-09-24 |
-| [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) | 41,005 | Directory of remote-friendly tech companies to benchmark remote policies and find places to source remote talent. | JavaScript | 2026-10-30 |
-| [frappe/erpnext](https://github.com/frappe/erpnext) | 40,883 | Free full ERP covering accounting, inventory, HR and CRM, to run the whole back office of a growing company without NetSuite costs. | Python | 2026-11-03 |
+| [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | 53,113 | List of companies with sane interview processes, useful as a model when designing your own first engineering hires. | JavaScript | 2026-09-24 |
+| [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) | 41,006 | Directory of remote-friendly tech companies to benchmark remote policies and find places to source remote talent. | JavaScript | 2026-10-30 |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | 40,889 | Free full ERP covering accounting, inventory, HR and CRM, to run the whole back office of a growing company without NetSuite costs. | Python | 2026-11-03 |
 | [greatghoul/remote-working](https://github.com/greatghoul/remote-working) | 11,808 | Collected resources on working and running teams remotely, handy when setting up a distributed startup. | Ruby | 2026-11-02 |
-| [frappe/hrms](https://github.com/frappe/hrms) | 9,014 | Open-source HR and payroll system covering leave, attendance, expenses and payroll so you can skip paid HR software. | Python | 2026-11-03 |
-| [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy) | 8,681 | Open business management platform bundling CRM, HR, time tracking and invoicing for running an agency or small company. | TypeScript | 2026-11-03 |
-| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 7,824 | Modular open-source ERP and CRM for quotes, invoices, contacts and inventory, for running a small business back office. | PHP | 2026-11-03 |
+| [frappe/hrms](https://github.com/frappe/hrms) | 9,015 | Open-source HR and payroll system covering leave, attendance, expenses and payroll so you can skip paid HR software. | Python | 2026-11-03 |
+| [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy) | 8,684 | Open business management platform bundling CRM, HR, time tracking and invoicing for running an agency or small company. | TypeScript | 2026-11-03 |
+| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 7,826 | Modular open-source ERP and CRM for quotes, invoices, contacts and inventory, for running a small business back office. | PHP | 2026-11-03 |
 | [kuaifan/dootask](https://github.com/kuaifan/dootask) | 5,602 | Self-hosted project and task management with chat, docs and mind maps to run a small team without paid collaboration tools. | PHP | 2026-10-29 |
 | [osano/cookieconsent](https://github.com/osano/cookieconsent) | 3,583 | Free drop-in cookie consent banner that helps your site meet GDPR and CCPA rules before launch. | JavaScript | 2026-08-11 |
-| [DyegoCosta/trabalhando-remoto](https://github.com/DyegoCosta/trabalhando-remoto) | 2,773 | Portuguese-language guide to remote work practices and tools for founders building distributed teams in Brazil. |  | 2026-04-02 |
+| [DyegoCosta/trabalhando-remoto](https://github.com/DyegoCosta/trabalhando-remoto) | 2,774 | Portuguese-language guide to remote work practices and tools for founders building distributed teams in Brazil. |  | 2026-04-02 |
 | [leonar15/startup-checklist](https://github.com/leonar15/startup-checklist) | 2,602 | Incorporation checklist covering Delaware, California and early company setup, so you can get back to building and fundraising. |  | 2025-10-23 |
+| [hugo53/awesome-RemoteWork](https://github.com/hugo53/awesome-RemoteWork) | 1,664 | Curated remote work guides, hiring pages, and async practices—useful for founders building distributed-first teams from day one. |  | 2025-12-27 |
 
 ## <a id="saas-starters"></a>SaaS starter kits & boilerplates
 
@@ -212,28 +245,36 @@ Ship the first version fast - production-ready SaaS boilerplates with auth, bill
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [strapi/strapi](https://github.com/strapi/strapi) | 73,427 | Open-source headless CMS to power your marketing site, docs or app content with an admin UI, saving custom backend work. | TypeScript | 2026-11-03 |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 57,855 | Open-source backend with auth, database, storage and functions, so you ship your MVP backend in days instead of building it. | TypeScript | 2026-11-03 |
-| [h5bp/html5-boilerplate](https://github.com/h5bp/html5-boilerplate) | 57,658 | Battle-tested front-end starter template with sensible performance and caching defaults for a fast marketing site. | JavaScript | 2026-11-01 |
-| [directus/directus](https://github.com/directus/directus) | 38,804 | Wraps any SQL database in an instant API and admin panel, so you get a back-office and backend for your MVP quickly. | TypeScript | 2026-11-03 |
+| [strapi/strapi](https://github.com/strapi/strapi) | 73,425 | Open-source headless CMS to power your marketing site, docs or app content with an admin UI, saving custom backend work. | TypeScript | 2026-11-03 |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 57,856 | Open-source backend with auth, database, storage and functions, so you ship your MVP backend in days instead of building it. | TypeScript | 2026-11-03 |
+| [h5bp/html5-boilerplate](https://github.com/h5bp/html5-boilerplate) | 57,659 | Battle-tested front-end starter template with sensible performance and caching defaults for a fast marketing site. | JavaScript | 2026-11-01 |
+| [directus/directus](https://github.com/directus/directus) | 38,807 | Wraps any SQL database in an instant API and admin panel, so you get a back-office and backend for your MVP quickly. | TypeScript | 2026-11-03 |
 | [sahat/hackathon-starter](https://github.com/sahat/hackathon-starter) | 35,259 | Node.js boilerplate with auth, OAuth providers and many API integrations to get a web MVP running fast. | JavaScript | 2026-11-02 |
-| [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | 28,987 | Build full-stack web apps in pure Python, letting a Python-only team ship a product UI without hiring front-end engineers. | Python | 2026-11-03 |
+| [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | 28,985 | Build full-stack web apps in pure Python, letting a Python-only team ship a product UI without hiring front-end engineers. | Python | 2026-11-03 |
 | [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit) | 23,705 | Modern React, tRPC and Stripe starter on Cloudflare Workers for shipping a production SaaS quickly. | TypeScript | 2026-11-02 |
-| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | 16,242 | Free full-featured SaaS template with auth, Stripe payments, AI examples and admin dashboard to launch in days. | MDX | 2026-10-28 |
+| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | 16,244 | Free full-featured SaaS template with auth, Stripe payments, AI examples and admin dashboard to launch in days. | MDX | 2026-10-28 |
 | [abpframework/abp](https://github.com/abpframework/abp) | 14,468 | Opinionated ASP.NET Core framework with modular architecture, multi-tenancy and identity for building enterprise SaaS. | C# | 2026-11-03 |
 | [ixartz/Next-js-Boilerplate](https://github.com/ixartz/Next-js-Boilerplate) | 13,092 | Next.js + Tailwind starter with auth, i18n, testing and CI preconfigured to start a product on solid footing. | TypeScript | 2026-11-01 |
-| [vercel/next-forge](https://github.com/vercel/next-forge) | 7,726 | Production-grade Turborepo Next.js template with auth, payments and analytics wired up, to launch a SaaS faster. | TypeScript | 2026-05-28 |
-| [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) | 7,480 | Next.js SaaS boilerplate with multi-tenancy, roles, auth and Stripe billing built in for faster launch. | TypeScript | 2026-11-01 |
+| [vercel/next-forge](https://github.com/vercel/next-forge) | 7,727 | Production-grade Turborepo Next.js template with auth, payments and analytics wired up, to launch a SaaS faster. | TypeScript | 2026-05-28 |
+| [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) | 7,481 | Next.js SaaS boilerplate with multi-tenancy, roles, auth and Stripe billing built in for faster launch. | TypeScript | 2026-11-01 |
 | [Blazity/next-enterprise](https://github.com/Blazity/next-enterprise) | 7,470 | Opinionated Next.js boilerplate with testing, CI and performance tooling already set up for a maintainable product codebase. | TypeScript | 2026-11-02 |
 | [hexclave/hexclave](https://github.com/hexclave/hexclave) | 6,884 | Open-source user infrastructure covering auth, users and orgs so you skip building identity from scratch. | TypeScript | 2026-11-03 |
 | [fullstackhero/dotnet-starter-kit](https://github.com/fullstackhero/dotnet-starter-kit) | 6,846 | Production-grade .NET starter with multitenancy and React client for founders building SaaS in the .NET stack. | C# | 2026-10-09 |
 | [thedevdojo/wave](https://github.com/thedevdojo/wave) | 6,553 | Laravel SaaS starter kit with subscriptions, user profiles, blog and admin so you can monetize quickly. | CSS | 2026-07-31 |
 | [thecodingmachine/react-native-boilerplate](https://github.com/thecodingmachine/react-native-boilerplate) | 5,565 | React Native template with solid structure and tooling to get a mobile app MVP started quickly. | TypeScript | 2026-06-30 |
-| [boxyhq/saas-starter-kit](https://github.com/boxyhq/saas-starter-kit) | 4,966 | Enterprise-ready Next.js SaaS starter with SSO, teams, audit logs and webhooks to win larger customers. | TypeScript | 2026-07-20 |
+| [boxyhq/saas-starter-kit](https://github.com/boxyhq/saas-starter-kit) | 4,965 | Enterprise-ready Next.js SaaS starter with SSO, teams, audit logs and webhooks to win larger customers. | TypeScript | 2026-07-20 |
 | [cruip/open-react-template](https://github.com/cruip/open-react-template) | 4,718 | Free React/Next.js landing page template for showcasing an open-source project or SaaS product at launch. | TypeScript | 2025-12-12 |
 | [async-labs/saas](https://github.com/async-labs/saas) | 4,534 | SaaS boilerplate with team management, Stripe billing and email already wired up on a React/Next stack. | TypeScript | 2025-03-21 |
 | [archtechx/tenancy](https://github.com/archtechx/tenancy) | 4,427 | Laravel package adding automatic multi-tenancy with no code changes, the core need of a B2B SaaS. | PHP | 2026-11-03 |
 | [michaelshimeles/nextjs-starter-kit](https://github.com/michaelshimeles/nextjs-starter-kit) | 3,048 | Next.js starter with auth, payments and database wired together for shipping a SaaS product quickly. | TypeScript | 2025-12-14 |
+| [apptension/saas-boilerplate](https://github.com/apptension/saas-boilerplate) | 3,027 | Production React + Django + AWS SaaS stack with auth, subscriptions, and CI/CD pre-wired—cuts time-to-first-user from months to days. | TypeScript | 2026-10-12 |
+| [mickasmt/next-saas-stripe-starter](https://github.com/mickasmt/next-saas-stripe-starter) | 3,011 | Next.js 16 SaaS starter with multi-tenant orgs, Stripe billing, and an admin panel—ships everything a B2B SaaS needs before the first real user. | TypeScript | 2026-09-28 |
+| [juicycleff/ultimate-backend](https://github.com/juicycleff/ultimate-backend) | 2,907 | NestJS multi-tenant SaaS backend with GraphQL federation, CQRS, event sourcing, and Stripe—reference architecture for founders who need multi-tenancy from day one. | TypeScript | 2026-02-16 |
+| [nextify-limited/saasfly](https://github.com/nextify-limited/saasfly) | 2,903 | Next.js 15 + Clerk + Stripe + Prisma SaaS boilerplate with i18n and multi-region support—production-ready in a single bun create command. | TypeScript | 2025-08-04 |
+| [scosman/CMSaasStarter](https://github.com/scosman/CMSaasStarter) | 2,372 | SvelteKit + Supabase + Stripe SaaS template with marketing site, blog, subscriptions, auth, and pricing page all pre-built—launch in a weekend. | Svelte | 2026-03-21 |
+| [EinGuterWaran/awesome-opensource-boilerplates](https://github.com/EinGuterWaran/awesome-opensource-boilerplates) | 1,987 | Curated list of production-ready free SaaS boilerplates across every stack—saves days of evaluation when choosing the right foundation for a new product. |  | 2026-10-18 |
+| [open-mercato/open-mercato](https://github.com/open-mercato/open-mercato) | 1,899 | TypeScript business-app framework with multi-tenancy, RBAC, and domain modules pre-decided—AI coding tools build features instead of re-debating architecture. | TypeScript | 2026-11-03 |
+| [graphile/starter](https://github.com/graphile/starter) | 1,832 | Full-stack SaaS quick-start with PostGraphile, Next.js, Apollo, and PostgreSQL—reference app for founders building type-safe, customizable GraphQL APIs. | TypeScript | 2026-10-09 |
 | [NextJSTemplates/startup-nextjs](https://github.com/NextJSTemplates/startup-nextjs) | 1,688 | Free Next.js template for SaaS startups with landing, pricing and blog pages ready, to get a marketing site online fast. | TypeScript | 2025-12-12 |
 
 ## <a id="engineering-foundations"></a>Engineering foundations & best practices
@@ -242,22 +283,29 @@ Build it right - system design, architecture, code quality, security basics and 
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105,712 | Comprehensive Node.js best-practices checklist covering structure, errors, security and testing for a backend you can maintain. | Dockerfile | 2026-06-15 |
-| [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | 90,957 | Visual guides to how real systems work (caching, queues, auth, scaling) for founders making early architecture decisions. |  | 2025-04-04 |
-| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 75,349 | Curated engineering write-ups from big companies on scaling and reliability, to learn what breaks as your user count grows. |  | 2026-01-04 |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 68,486 | Practical guide to working with Claude Code effectively, helping a small team ship faster with agentic coding. | HTML | 2026-11-03 |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 57,723 | Cloudflare's agent skill for automated multi-phase security audits — machine-readable findings across your codebase without hiring a security consultant. | JavaScript | 2026-09-14 |
+| [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105,716 | Comprehensive Node.js best-practices checklist covering structure, errors, security and testing for a backend you can maintain. | Dockerfile | 2026-06-15 |
+| [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | 90,959 | Visual guides to how real systems work (caching, queues, auth, scaling) for founders making early architecture decisions. |  | 2025-04-04 |
+| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 75,353 | Curated engineering write-ups from big companies on scaling and reliability, to learn what breaks as your user count grows. |  | 2026-01-04 |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 68,496 | Practical guide to working with Claude Code effectively, helping a small team ship faster with agentic coding. | HTML | 2026-11-03 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 57,925 | Cloudflare's agent skill for automated multi-phase security audits — machine-readable findings across your codebase without hiring a security consultant. | JavaScript | 2026-09-14 |
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,670 | Curated reading on architecture, testing, operations and team practice for founders leading their first engineering team. | Python | 2026-10-27 |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 49,334 | Alibaba's AI code review catching NPE, thread-safety, XSS, and SQL injection in CI — battle-tested at scale, self-hostable, and free. | Go | 2026-11-03 |
-| [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) | 46,779 | Free structured course on scaling concepts (databases, caching, load balancing) to guide your early architecture choices. |  | 2026-10-18 |
-| [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) | 44,898 | Lightweight React form handling and validation, to build signup, checkout and settings forms quickly and reliably. | TypeScript | 2026-11-01 |
-| [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 33,857 | Concise security checklists for auth, sessions, APIs and input handling so a small team avoids basic breaches before launch. | JavaScript | 2026-11-02 |
-| [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | 31,006 | Audits page speed, SEO and accessibility with a score, a quick way to fix your landing page before paying for traffic. | JavaScript | 2026-11-03 |
-| [d2lang/d2](https://github.com/d2lang/d2) | 25,787 | Text-to-diagram language for architecture diagrams that live in git, useful for docs and investor or engineering decks. | Go | 2026-10-11 |
-| [temporalio/temporal](https://github.com/temporalio/temporal) | 24,154 | Durable execution platform for reliable long-running jobs like billing, onboarding and payments that must not lose state. | Go | 2026-11-03 |
-| [zhanymkanov/fastapi-best-practices](https://github.com/zhanymkanov/fastapi-best-practices) | 18,285 | Conventions from a real startup for structuring FastAPI projects, giving a small Python team a sane backend layout from day one. |  | 2026-08-27 |
-| [marko-js/marko](https://github.com/marko-js/marko) | 14,469 | Fast HTML-based UI framework with streaming server rendering, an option for content-heavy sites that must load quickly. | JavaScript | 2026-11-03 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 49,349 | Alibaba's AI code review catching NPE, thread-safety, XSS, and SQL injection in CI — battle-tested at scale, self-hostable, and free. | Go | 2026-11-03 |
+| [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) | 46,782 | Free structured course on scaling concepts (databases, caching, load balancing) to guide your early architecture choices. |  | 2026-10-18 |
+| [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) | 44,897 | Lightweight React form handling and validation, to build signup, checkout and settings forms quickly and reliably. | TypeScript | 2026-11-03 |
+| [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 33,862 | Concise security checklists for auth, sessions, APIs and input handling so a small team avoids basic breaches before launch. | JavaScript | 2026-11-03 |
+| [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | 31,010 | Audits page speed, SEO and accessibility with a score, a quick way to fix your landing page before paying for traffic. | JavaScript | 2026-11-03 |
+| [d2lang/d2](https://github.com/d2lang/d2) | 25,785 | Text-to-diagram language for architecture diagrams that live in git, useful for docs and investor or engineering decks. | Go | 2026-10-11 |
+| [temporalio/temporal](https://github.com/temporalio/temporal) | 24,162 | Durable execution platform for reliable long-running jobs like billing, onboarding and payments that must not lose state. | Go | 2026-11-03 |
+| [zhanymkanov/fastapi-best-practices](https://github.com/zhanymkanov/fastapi-best-practices) | 18,288 | Conventions from a real startup for structuring FastAPI projects, giving a small Python team a sane backend layout from day one. |  | 2026-08-27 |
+| [github/opensource.guide](https://github.com/github/opensource.guide) | 15,779 | GitHub canonical guide to starting and growing an open-source project—covers licensing, governance, community building, and contribution workflows. | HTML | 2026-10-20 |
+| [andkret/Cookbook](https://github.com/andkret/Cookbook) | 15,528 | Hands-on data engineering cookbook covering ingestion, batch jobs, streaming, and storage patterns—the fastest way to learn what a data team needs before hiring one. | Python | 2026-10-16 |
+| [Sairyss/domain-driven-hexagon](https://github.com/Sairyss/domain-driven-hexagon) | 15,002 | TypeScript/NestJS reference for DDD, hexagonal architecture, CQRS, and event sourcing—the architecture blueprint to study before your codebase becomes hard to change. | TypeScript | 2024-06-11 |
+| [marko-js/marko](https://github.com/marko-js/marko) | 14,467 | Fast HTML-based UI framework with streaming server rendering, an option for content-heavy sites that must load quickly. | JavaScript | 2026-11-03 |
+| [visenger/awesome-mlops](https://github.com/visenger/awesome-mlops) | 14,258 | Curated MLOps reading list covering model serving, monitoring, feature stores, and governance—maps all the decisions your first ML engineer will need to make. |  | 2024-11-21 |
+| [kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd) | 14,114 | Full C# modular monolith reference using DDD—shows how to avoid microservices complexity while keeping architecture clean enough to split later. | C# | 2024-06-04 |
+| [cheatsnake/backend-cheats](https://github.com/cheatsnake/backend-cheats) | 5,262 | Visual reference for backend essentials—OS, networking, databases, security, and architectural patterns—helps founders evaluate technical architecture decisions. |  | 2025-02-02 |
 | [forter/security-101-for-saas-startups](https://github.com/forter/security-101-for-saas-startups) | 4,659 | Practical security checklist for SaaS startups, to cover baseline protections before your first enterprise customer asks. |  | 2026-01-27 |
+| [bahmutov/start-server-and-test](https://github.com/bahmutov/start-server-and-test) | 1,585 | Starts your dev server, waits for it to be ready, runs e2e tests, then shuts it down—missing glue for reliable CI pipelines testing against a real server. | JavaScript | 2026-11-03 |
 
 ## <a id="devops-self-hosting"></a>DevOps, deployment & self-hosting
 
@@ -265,18 +313,23 @@ Run it cheaply - PaaS alternatives, deployment tools, monitoring and the self-ho
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 333,264 | Catalog of self-hostable apps to replace paid SaaS (CRM, helpdesk, analytics, billing) and cut your monthly tool bill. |  | 2026-11-02 |
-| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 95,645 | Self-hosted PDF toolbox to merge, sign, convert and redact contracts and invoices without paying for Acrobat seats. | TypeScript | 2026-11-03 |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 93,208 | Self-hosted uptime monitor with status pages and alerts, replacing a paid Pingdom or StatusCake plan for your launch. | JavaScript | 2026-11-03 |
-| [netdata/netdata](https://github.com/netdata/netdata) | 81,260 | Install-in-a-minute observability for servers and containers, giving a lean team real-time metrics and alerts without a Datadog bill. | Go | 2026-11-03 |
-| [grafana/grafana](https://github.com/grafana/grafana) | 77,655 | Open-source dashboards and alerting over metrics, logs and SQL, so a small team can watch both infrastructure and product KPIs. | TypeScript | 2026-11-03 |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 333,328 | Catalog of self-hostable apps to replace paid SaaS (CRM, helpdesk, analytics, billing) and cut your monthly tool bill. |  | 2026-11-02 |
+| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 95,667 | Self-hosted PDF toolbox to merge, sign, convert and redact contracts and invoices without paying for Acrobat seats. | TypeScript | 2026-11-03 |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 93,212 | Self-hosted uptime monitor with status pages and alerts, replacing a paid Pingdom or StatusCake plan for your launch. | JavaScript | 2026-11-03 |
+| [netdata/netdata](https://github.com/netdata/netdata) | 81,259 | Install-in-a-minute observability for servers and containers, giving a lean team real-time metrics and alerts without a Datadog bill. | Go | 2026-11-03 |
+| [grafana/grafana](https://github.com/grafana/grafana) | 77,656 | Open-source dashboards and alerting over metrics, logs and SQL, so a small team can watch both infrastructure and product KPIs. | TypeScript | 2026-11-03 |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | 66,920 | De facto standard for metrics and alerting; gives you production monitoring of your services for free once you outgrow a single box. | Go | 2026-11-03 |
-| [coollabsio/coolify](https://github.com/coollabsio/coolify) | 65,575 | Self-hosted Heroku/Vercel alternative: deploy apps, databases and services to your own cheap VPS and skip the PaaS bill. | PHP | 2026-11-02 |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 58,842 | Lightweight self-hosted Git with code review and CI, a cheap way to own your repos instead of paying per seat on GitHub. | Go | 2026-11-03 |
-| [getsentry/sentry](https://github.com/getsentry/sentry) | 45,700 | Error tracking and performance monitoring that tells you what is breaking for real users right after you launch. | Python | 2026-11-03 |
-| [Unitech/pm2](https://github.com/Unitech/pm2) | 43,330 | Process manager with zero-downtime reloads and clustering to run a Node app in production on one cheap server. | JavaScript | 2026-10-23 |
-| [fastlane/fastlane](https://github.com/fastlane/fastlane) | 42,346 | Automates iOS and Android builds, screenshots and store releases, so a tiny mobile team ships updates without manual steps. | Ruby | 2026-11-03 |
+| [coollabsio/coolify](https://github.com/coollabsio/coolify) | 65,579 | Self-hosted Heroku/Vercel alternative: deploy apps, databases and services to your own cheap VPS and skip the PaaS bill. | PHP | 2026-11-03 |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 58,847 | Lightweight self-hosted Git with code review and CI, a cheap way to own your repos instead of paying per seat on GitHub. | Go | 2026-11-03 |
+| [getsentry/sentry](https://github.com/getsentry/sentry) | 45,698 | Error tracking and performance monitoring that tells you what is breaking for real users right after you launch. | Python | 2026-11-03 |
+| [Unitech/pm2](https://github.com/Unitech/pm2) | 43,327 | Process manager with zero-downtime reloads and clustering to run a Node app in production on one cheap server. | JavaScript | 2026-11-03 |
+| [fastlane/fastlane](https://github.com/fastlane/fastlane) | 42,344 | Automates iOS and Android builds, screenshots and store releases, so a tiny mobile team ships updates without manual steps. | Ruby | 2026-11-03 |
+| [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | 38,210 | Free self-hosted Vercel, Netlify, and Heroku replacement—deploys apps, manages databases, and handles SSL on your own VPS. | TypeScript | 2026-11-03 |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 36,953 | Open-source LLM observability: trace every prompt, evaluate outputs, and version prompts—the monitoring layer every AI product needs before shipping. | TypeScript | 2026-11-03 |
+| [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | 35,484 | Automated alerts when any website changes—track competitor pricing, restock signals, and your own pages without a monitoring SaaS subscription. | Python | 2026-11-03 |
 | [OneUptime/oneuptime](https://github.com/OneUptime/oneuptime) | 7,785 | All-in-one monitoring, status page, incident and on-call tool that replaces several paid SaaS products for a small team. | TypeScript | 2026-11-03 |
+| [fluxcd/flagger](https://github.com/fluxcd/flagger) | 5,428 | Kubernetes canary and A/B deployment operator—ship to a small user slice and auto-rollback on metric degradation without a paid progressive delivery service. | Go | 2026-09-21 |
+| [tldr-devops/startpack](https://github.com/tldr-devops/startpack) | 1,256 | Docker Swarm pack bundling GitLab, Portainer, MinIO, Bitwarden, NocoDB, and monitoring—entire self-hosted dev infrastructure up in a single command. | Shell | 2023-07-17 |
 
 ## <a id="data-analytics"></a>Data, analytics & BI
 
@@ -284,22 +337,27 @@ Know your numbers - product analytics, dashboards, business intelligence and dat
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [apache/superset](https://github.com/apache/superset) | 75,395 | Self-hosted BI platform with SQL explorer and dashboards, giving the team Tableau-style reporting without licence fees. | Python | 2026-11-03 |
-| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 50,725 | Fast open-source analytics database for event and product data once Postgres queries on your growing usage data get slow. | C++ | 2026-11-03 |
-| [metabase/metabase](https://github.com/metabase/metabase) | 50,122 | Easiest self-hosted BI: non-technical founders ask questions of the product database and share dashboards with no SQL required. | Clojure | 2026-11-03 |
-| [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,222 | Turn Python scripts into shareable data apps and internal dashboards in minutes without front-end work. | Python | 2026-11-03 |
-| [PostHog/posthog](https://github.com/PostHog/posthog) | 40,612 | All-in-one product analytics, session replay, feature flags and A/B tests you can self-host to learn what users actually do. | Python | 2026-11-03 |
-| [umami-software/umami](https://github.com/umami-software/umami) | 39,887 | Simple privacy-first web analytics you can self-host as a cookie-free Google Analytics replacement for your landing page and app. | TypeScript | 2026-11-03 |
-| [plausible/analytics](https://github.com/plausible/analytics) | 29,753 | Lightweight cookie-free Google Analytics alternative, self-hostable, to track traffic and campaign conversions in one page. | Elixir | 2026-11-03 |
-| [getredash/redash](https://github.com/getredash/redash) | 28,860 | Connect your databases, write queries and share dashboards, a lightweight way to make the company data-driven. | TypeScript | 2026-11-02 |
-| [dataease/dataease](https://github.com/dataease/dataease) | 24,671 | Open-source Tableau-style BI tool with drag-and-drop dashboards, letting non-engineers build reports from company data. | Java | 2026-11-03 |
+| [apache/superset](https://github.com/apache/superset) | 75,398 | Self-hosted BI platform with SQL explorer and dashboards, giving the team Tableau-style reporting without licence fees. | Python | 2026-11-03 |
+| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 50,731 | Fast open-source analytics database for event and product data once Postgres queries on your growing usage data get slow. | C++ | 2026-11-03 |
+| [metabase/metabase](https://github.com/metabase/metabase) | 50,133 | Easiest self-hosted BI: non-technical founders ask questions of the product database and share dashboards with no SQL required. | Clojure | 2026-11-03 |
+| [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,226 | Turn Python scripts into shareable data apps and internal dashboards in minutes without front-end work. | Python | 2026-11-03 |
+| [PostHog/posthog](https://github.com/PostHog/posthog) | 40,619 | All-in-one product analytics, session replay, feature flags and A/B tests you can self-host to learn what users actually do. | Python | 2026-11-03 |
+| [umami-software/umami](https://github.com/umami-software/umami) | 39,895 | Simple privacy-first web analytics you can self-host as a cookie-free Google Analytics replacement for your landing page and app. | TypeScript | 2026-11-03 |
+| [plausible/analytics](https://github.com/plausible/analytics) | 29,756 | Lightweight cookie-free Google Analytics alternative, self-hostable, to track traffic and campaign conversions in one page. | Elixir | 2026-11-03 |
+| [getredash/redash](https://github.com/getredash/redash) | 28,860 | Connect your databases, write queries and share dashboards, a lightweight way to make the company data-driven. | TypeScript | 2026-11-03 |
+| [dataease/dataease](https://github.com/dataease/dataease) | 24,673 | Open-source Tableau-style BI tool with drag-and-drop dashboards, letting non-engineers build reports from company data. | Java | 2026-11-03 |
 | [plotly/dash](https://github.com/plotly/dash) | 24,477 | Build interactive analytics dashboards and data apps in pure Python, useful for customer-facing reports or internal KPIs. | Python | 2026-11-02 |
-| [sinaptik-ai/pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | 23,925 | Ask questions of your CSVs and databases in plain English, so a founder without an analyst can answer data questions. | Python | 2025-10-28 |
-| [marimo-team/marimo](https://github.com/marimo-team/marimo) | 23,415 | Reactive Python notebook that deploys as an app, a reproducible way to do ad hoc analysis and share it with the team. | Python | 2026-11-03 |
+| [sinaptik-ai/pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | 23,927 | Ask questions of your CSVs and databases in plain English, so a founder without an analyst can answer data questions. | Python | 2025-10-28 |
+| [marimo-team/marimo](https://github.com/marimo-team/marimo) | 23,417 | Reactive Python notebook that deploys as an app, a reproducible way to do ad hoc analysis and share it with the team. | Python | 2026-11-03 |
 | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 22,005 | Mature self-hostable Google Analytics alternative giving you full ownership of web analytics data and GDPR-friendly tracking. | PHP | 2026-11-03 |
-| [cube-js/cube](https://github.com/cube-js/cube) | 21,151 | Open-source semantic layer that defines business metrics once and serves them to BI tools, apps and embedded customer analytics. | Rust | 2026-11-03 |
-| [dagster-io/dagster](https://github.com/dagster-io/dagster) | 16,363 | Orchestrator for data pipelines with asset lineage, to keep analytics and ML data reliable as your startup scales. | Python | 2026-11-02 |
-| [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) | 13,203 | Privacy-friendly Google Analytics alternative with product analytics and session replay that is simple enough for non-analysts. | TypeScript | 2026-11-02 |
+| [cube-js/cube](https://github.com/cube-js/cube) | 21,154 | Open-source semantic layer that defines business metrics once and serves them to BI tools, apps and embedded customer analytics. | Rust | 2026-11-03 |
+| [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 19,486 | Cross-platform automated time tracker with an open API—see where team hours go without Toggl fees and pipe the data into your own dashboards. | Python | 2026-11-01 |
+| [Avaiga/taipy](https://github.com/Avaiga/taipy) | 19,455 | Turns Python data scripts into production web apps in days—ship internal dashboards and AI-driven data products without frontend expertise. | Python | 2026-08-10 |
+| [plotly/plotly.py](https://github.com/plotly/plotly.py) | 18,875 | Python's go-to interactive charting library—build investor dashboards, product analytics views, and ML output visualizations with a single import. | Python | 2026-11-01 |
+| [plotly/plotly.js](https://github.com/plotly/plotly.js) | 18,376 | JavaScript charting library behind Plotly and Dash—drop interactive charts into any web product without a BI vendor or a D3 specialist. | JavaScript | 2026-10-29 |
+| [Canner/WrenAI](https://github.com/Canner/WrenAI) | 18,056 | Natural-language to SQL across BigQuery, Snowflake, Postgres, and 20+ sources—lets non-technical cofounders query business data without writing SQL. | Python | 2026-11-03 |
+| [dagster-io/dagster](https://github.com/dagster-io/dagster) | 16,364 | Orchestrator for data pipelines with asset lineage, to keep analytics and ML data reliable as your startup scales. | Python | 2026-11-02 |
+| [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) | 13,204 | Privacy-friendly Google Analytics alternative with product analytics and session replay that is simple enough for non-analysts. | TypeScript | 2026-11-02 |
 | [openreplay/openreplay](https://github.com/openreplay/openreplay) | 13,092 | Self-hostable session replay and product analytics to watch how real users get stuck and reproduce bugs in your early product. | TypeScript | 2026-11-03 |
 | [Countly/countly-server](https://github.com/Countly/countly-server) | 5,925 | Self-hostable product analytics for web and mobile apps with crash reporting and push, keeping user data under your control. | JavaScript | 2026-11-03 |
 | [talivia-group/talivia](https://github.com/talivia-group/talivia) | 2,347 | Self-hosted revenue-first analytics for founders combining web analytics, session replay and payment attribution in one place. | TypeScript | 2026-10-25 |
@@ -310,30 +368,34 @@ Do more with fewer people - workflow automation, internal tools, form builders a
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 209,426 | Self-hostable Zapier alternative: wire up APIs, internal ops and AI agents with a visual builder and drop into code when needed. | TypeScript | 2026-11-03 |
-| [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65,413 | Self-hosted Airtable alternative that turns any database into a spreadsheet UI, replacing per-seat Airtable plans. | TypeScript | 2026-11-03 |
-| [huginn/huginn](https://github.com/huginn/huginn) | 50,279 | Self-hosted agents that watch the web and trigger actions, handy for competitor monitoring and lead alerts without paid tools. | Ruby | 2026-11-02 |
-| [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,366 | Low-code platform that generates full-stack admin systems and AI apps from prompts, speeding up internal tool building. | Java | 2026-11-02 |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 209,444 | Self-hostable Zapier alternative: wire up APIs, internal ops and AI agents with a visual builder and drop into code when needed. | TypeScript | 2026-11-03 |
+| [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65,414 | Self-hosted Airtable alternative that turns any database into a spreadsheet UI, replacing per-seat Airtable plans. | TypeScript | 2026-11-03 |
+| [huginn/huginn](https://github.com/huginn/huginn) | 50,281 | Self-hosted agents that watch the web and trigger actions, handy for competitor monitoring and lead alerts without paid tools. | Ruby | 2026-11-03 |
+| [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,369 | Low-code platform that generates full-stack admin systems and AI apps from prompts, speeding up internal tool building. | Java | 2026-11-03 |
 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,184 | Open-source low-code builder for admin panels and internal tools on top of your database, replacing weeks of back-office work. | HTML | 2026-11-03 |
 | [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) | 41,154 | Open-source builder for admin panels and internal dashboards connected to your DB and APIs, so support and ops get tools fast. | TypeScript | 2026-11-03 |
-| [refinedev/refine](https://github.com/refinedev/refine) | 35,987 | React framework for internal tools, admin panels and B2B dashboards, to stand up back-office UIs in days. | TypeScript | 2026-09-10 |
-| [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32,406 | Durable workflow engine for orchestrating microservices and AI agents, handling retries so backend processes survive failures. | Java | 2026-11-03 |
-| [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30,135 | Declarative workflow orchestrator with a UI for scheduling data and ops pipelines without writing glue scripts. | Java | 2026-11-03 |
+| [refinedev/refine](https://github.com/refinedev/refine) | 35,990 | React framework for internal tools, admin panels and B2B dashboards, to stand up back-office UIs in days. | TypeScript | 2026-09-10 |
+| [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32,407 | Durable workflow engine for orchestrating microservices and AI agents, handling retries so backend processes survive failures. | Java | 2026-11-03 |
+| [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30,138 | Declarative workflow orchestrator with a UI for scheduling data and ops pipelines without writing glue scripts. | Java | 2026-11-03 |
 | [simstudioai/sim](https://github.com/simstudioai/sim) | 29,981 | Visual builder to design, deploy and monitor AI agent workflows, for shipping LLM automations without custom backend code. | TypeScript | 2026-11-03 |
 | [Budibase/budibase](https://github.com/Budibase/budibase) | 28,378 | Low-code platform to build internal tools, forms and automations on your own data, replacing Retool-style subscriptions. | TypeScript | 2026-11-03 |
-| [GrapesJS/grapesjs](https://github.com/GrapesJS/grapesjs) | 26,369 | Embeddable drag-and-drop web page and email builder, to add a no-code editor to your product or build landing pages. | TypeScript | 2026-11-03 |
-| [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 26,243 | 280+ ready n8n workflows for Gmail, Slack, Sheets and more, so you automate ops by importing instead of building. |  | 2026-09-12 |
-| [activepieces/activepieces](https://github.com/activepieces/activepieces) | 25,353 | Open-source Zapier alternative with AI agents and MCP: wire your apps together without paying per task. | TypeScript | 2026-11-03 |
-| [nocobase/nocobase](https://github.com/nocobase/nocobase) | 24,825 | Open-source no-code platform to build internal tools, admin panels and business systems quickly instead of hand-coding them. | TypeScript | 2026-11-03 |
-| [node-red/node-red](https://github.com/node-red/node-red) | 23,806 | Flow-based low-code tool to wire APIs, webhooks and devices together, handy for quick integrations and IoT backends. | JavaScript | 2026-10-26 |
+| [GrapesJS/grapesjs](https://github.com/GrapesJS/grapesjs) | 26,370 | Embeddable drag-and-drop web page and email builder, to add a no-code editor to your product or build landing pages. | TypeScript | 2026-11-03 |
+| [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 26,249 | 280+ ready n8n workflows for Gmail, Slack, Sheets and more, so you automate ops by importing instead of building. |  | 2026-09-12 |
+| [activepieces/activepieces](https://github.com/activepieces/activepieces) | 25,358 | Open-source Zapier alternative with AI agents and MCP: wire your apps together without paying per task. | TypeScript | 2026-11-03 |
+| [nocobase/nocobase](https://github.com/nocobase/nocobase) | 24,826 | Open-source no-code platform to build internal tools, admin panels and business systems quickly instead of hand-coding them. | TypeScript | 2026-11-03 |
+| [node-red/node-red](https://github.com/node-red/node-red) | 23,808 | Flow-based low-code tool to wire APIs, webhooks and devices together, handy for quick integrations and IoT backends. | JavaScript | 2026-10-26 |
 | [teableio/teable](https://github.com/teableio/teable) | 21,952 | Self-hosted no-code Postgres-backed spreadsheet database, an Airtable replacement for business data and lightweight apps. | TypeScript | 2026-11-03 |
-| [baidu/amis](https://github.com/baidu/amis) | 18,886 | Generate admin pages and forms from JSON config, to produce internal back-office UIs with minimal frontend code. | TypeScript | 2026-03-18 |
-| [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON) | 18,391 | Auto-generates REST-style APIs and docs from your database without backend code, speeding up an MVP backend. | Java | 2026-11-01 |
-| [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | 18,365 | Self-hostable platform to turn scripts into workflows, internal apps and cron jobs, a code-first Retool plus Zapier. | Rust | 2026-11-03 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,138 | Point-and-click web scraping that turns any site into an API, for lead lists and competitor price monitoring. | TypeScript | 2026-10-28 |
-| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 16,703 | Run durable background jobs and AI agent workflows in TypeScript with retries and observability, no queue infrastructure to manage. | TypeScript | 2026-10-31 |
-| [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) | 15,329 | Docker template that stands up n8n, Ollama and a vector DB locally so you can prototype AI automations without API costs. |  | 2026-10-12 |
-| [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) | 3,972 | Open-source Typeform alternative for building forms and surveys to collect leads and customer feedback cheaply. | PHP | 2026-11-03 |
+| [baidu/amis](https://github.com/baidu/amis) | 18,885 | Generate admin pages and forms from JSON config, to produce internal back-office UIs with minimal frontend code. | TypeScript | 2026-03-18 |
+| [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON) | 18,390 | Auto-generates REST-style APIs and docs from your database without backend code, speeding up an MVP backend. | Java | 2026-11-01 |
+| [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | 18,367 | Self-hostable platform to turn scripts into workflows, internal apps and cron jobs, a code-first Retool plus Zapier. | Rust | 2026-11-03 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,141 | Point-and-click web scraping that turns any site into an API, for lead lists and competitor price monitoring. | TypeScript | 2026-10-28 |
+| [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) | 16,706 | Run durable background jobs and AI agent workflows in TypeScript with retries and observability, no queue infrastructure to manage. | TypeScript | 2026-11-03 |
+| [apitable/apitable](https://github.com/apitable/apitable) | 15,658 | Self-hosted Airtable with automatic REST APIs on every sheet—gives your team a spreadsheet-style internal database without Airtable per-seat fees. | TypeScript | 2026-09-06 |
+| [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) | 15,328 | Docker template that stands up n8n, Ollama and a vector DB locally so you can prototype AI automations without API costs. |  | 2026-10-12 |
+| [automatisch/automatisch](https://github.com/automatisch/automatisch) | 14,008 | Self-hosted Zapier with 60+ integrations—run marketing and ops automations on your own server for nothing instead of paying hundreds per month. | JavaScript | 2026-02-11 |
+| [puckeditor/puck](https://github.com/puckeditor/puck) | 13,611 | Embeddable drag-and-drop React page editor—give customers a self-service CMS inside your SaaS product without building the editor yourself. | TypeScript | 2026-10-29 |
+| [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) | 3,977 | Open-source Typeform alternative for building forms and surveys to collect leads and customer feedback cheaply. | PHP | 2026-11-03 |
+| [silexlabs/Silex](https://github.com/silexlabs/Silex) | 3,028 | Drag-and-drop website builder with MCP server integration—lets non-technical cofounders edit marketing pages without touching code or hiring a developer. | TypeScript | 2026-10-30 |
 
 ## <a id="ai-for-startups"></a>AI & LLM tooling
 
@@ -341,46 +403,58 @@ Build with AI - agent frameworks, LLM app builders, RAG, model serving and AI co
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 260,034 | Self-hostable persistent AI agent with memory and skills that a solo founder can run as an always-on assistant for ops work. | Python | 2026-11-03 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 198,140 | Turn any website into clean LLM-ready data via API, for feeding RAG, lead research and competitor monitoring without building scrapers. | TypeScript | 2026-11-03 |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 187,886 | Build and run autonomous AI agents with a visual builder, to automate repetitive ops tasks without writing an agent runtime. | Python | 2026-11-03 |
-| [ollama/ollama](https://github.com/ollama/ollama) | 185,759 | Run open LLMs locally with one command and an OpenAI-style API, so prototypes and internal tools avoid per-token bills. | Go | 2026-11-03 |
-| [langgenius/dify](https://github.com/langgenius/dify) | 160,309 | Self-hosted LLM app builder with agent workflows, RAG and model management, to ship an AI product or internal copilot without a custom stack. | Python | 2026-11-03 |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 157,627 | Self-hosted ChatGPT-style UI for Ollama and OpenAI APIs, so your team gets a private AI workspace without per-seat fees. | Python | 2026-11-03 |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 148,932 | Standard framework for wiring LLMs, tools and retrieval into agent features for your product, with a large integration ecosystem. | Python | 2026-11-03 |
-| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 143,793 | Copy-ready examples of RAG apps and AI agents to jump-start an LLM feature instead of designing the architecture from scratch. | Python | 2026-10-22 |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 141,465 | Turns a codebase and its docs into a queryable knowledge graph so new hires and agents can get oriented quickly. | Python | 2026-11-02 |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 119,910 | Let AI agents operate real websites, to automate form-filling, research and QA on tools that have no API. | Python | 2026-11-02 |
-| [stablyai/orca](https://github.com/stablyai/orca) | 113,986 | Run and supervise multiple coding agents in parallel on one codebase so a tiny team ships features faster. | TypeScript | 2026-11-03 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 111,194 | Gives coding agents persistent memory across sessions, so a small team stops re-explaining project context every time. | TypeScript | 2026-11-03 |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 110,660 | Orchestrate a team of AI agents with roles and budgets, a way for a solo founder to run company workflows with agents. | TypeScript | 2026-11-03 |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 108,698 | Free-tier terminal AI coding agent from Google that speeds up building and refactoring your first product. | TypeScript | 2026-11-03 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 96,199 | High-throughput server for self-hosting open LLMs, to cut inference spend once your AI product has real traffic. | Python | 2026-11-03 |
-| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 94,974 | Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs. | Python | 2026-11-03 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 93,414 | Self-hosted RAG engine with document parsing and agent workflows, to build a chat-with-your-docs product or support bot. | Go | 2026-11-03 |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 92,551 | Open-source AI software engineer agent that takes issues and writes code, giving a small team extra engineering capacity. | TypeScript | 2026-11-03 |
-| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 92,184 | Extract structured text from PDFs, invoices and images for free, replacing paid OCR APIs in document-heavy products. | Python | 2026-09-16 |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 86,817 | Open-source crawler that turns websites into LLM-ready Markdown, for building AI features on scraped market or product data. | Python | 2026-11-02 |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 85,392 | CLI proxy that trims token use of dev command output for coding agents, lowering your AI coding bill. | Rust | 2026-11-03 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 84,926 | Long-running research and coding agent harness with sandboxes, usable for automated market research and prototyping. | Python | 2026-11-03 |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 84,089 | One OpenAI-compatible gateway routing to hundreds of providers with free tiers and fallback, to keep LLM costs low. | TypeScript | 2026-11-03 |
-| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 83,755 | Self-hostable multi-agent workspace for building and running AI agent teams that automate repetitive company work. | TypeScript | 2026-11-03 |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 78,628 | Curated Claude Skills and tools to automate sales, support, docs and ops workflows with a small team. | Python | 2026-09-18 |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 59,883 | Claude Code skill that forces concise, direct answers from your coding agent — makes AI-assisted development faster when you need results quickly. | Python | 2026-10-19 |
-| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 51,269 | Self-hosted LLM gateway unifying OpenAI, Claude and Gemini APIs with routing and quotas, to control AI cost and keys across your team. | Go | 2026-11-03 |
-| [JustVugg/colibri](https://github.com/JustVugg/colibri) | 46,863 | Run frontier mixture-of-experts models on hardware you already own — zero dependencies, experts streamed from disk, eliminates cloud GPU inference costs. | C | 2026-11-03 |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 38,823 | One-click local LLM server with OpenAI/Anthropic-compatible API on localhost — prototype AI features for free before committing to cloud API costs. | C++ | 2026-11-02 |
-| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 34,932 | Non-autoregressive decision engine for scoring and classifying text in one forward pass across 100+ languages — faster and cheaper than a full LLM for structured decisions in your product. | Python | 2026-11-01 |
-| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 30,433 | Baidu's document parsing engine that converts any document type in one shot — free alternative to expensive OCR APIs for ingesting contracts, invoices, and forms. | Python | 2026-11-02 |
-| [yetone/magpie](https://github.com/yetone/magpie) | 28,837 | macOS menu bar app that routes Claude Code, Codex, and Gemini CLI to cheaper providers like DeepSeek — cut AI coding costs without changing your workflow. | Go | 2026-11-03 |
-| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 27,667 | xAI's official Grok coding agent with a fullscreen interactive TUI — evaluate another capable AI coding assistant or build directly against xAI's API. | Rust | 2026-09-29 |
-| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 25,101 | DeepSeek's official high-performance inference framework — self-host their models on your own GPUs and swap cloud API costs for infrastructure you control. | Python | 2026-11-03 |
-| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,110 | Fastest and cheapest browser automation agent from the browser-use team — automate competitor monitoring, lead scraping, and QA checks without paying for SaaS tools. | Python | 2026-10-31 |
-| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,326 | Convert Word, PDF, Excel, PowerPoint, and EPUB to clean Markdown in Rust — reliable document ingestion for RAG pipelines and AI features with Node.js and Python bindings. | Rust | 2026-10-23 |
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,552 | Self-improving RL coding agent from PrimeIntellect that handles long-running autonomous coding tasks — accelerates output for small engineering teams building with AI. | Rust | 2026-11-03 |
-| [lexmount/moli](https://github.com/lexmount/moli) | 22,345 | Lightweight Rust headless browser optimized for AI agents — faster and cheaper than Playwright for web scraping and automated browser workflows. | Rust | 2026-11-03 |
-| [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21,801 | Visual studio to build, debug and deploy AI agents and workflows, so non-engineers can ship chatbots and automations. | TypeScript | 2026-07-29 |
-| [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 2,380 | Eleven Claude skills that stress-test a business idea before launch using a simulated board of advisers, for cheap early validation. | Python | 2026-10-07 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 260,126 | Self-hostable persistent AI agent with memory and skills that a solo founder can run as an always-on assistant for ops work. | Python | 2026-11-03 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 198,206 | Turn any website into clean LLM-ready data via API, for feeding RAG, lead research and competitor monitoring without building scrapers. | TypeScript | 2026-11-03 |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 187,885 | Build and run autonomous AI agents with a visual builder, to automate repetitive ops tasks without writing an agent runtime. | Python | 2026-11-03 |
+| [ollama/ollama](https://github.com/ollama/ollama) | 185,786 | Run open LLMs locally with one command and an OpenAI-style API, so prototypes and internal tools avoid per-token bills. | Go | 2026-11-03 |
+| [langgenius/dify](https://github.com/langgenius/dify) | 160,320 | Self-hosted LLM app builder with agent workflows, RAG and model management, to ship an AI product or internal copilot without a custom stack. | Python | 2026-11-03 |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 157,650 | Self-hosted ChatGPT-style UI for Ollama and OpenAI APIs, so your team gets a private AI workspace without per-seat fees. | Svelte | 2026-11-03 |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 148,943 | Standard framework for wiring LLMs, tools and retrieval into agent features for your product, with a large integration ecosystem. | Python | 2026-11-03 |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 143,814 | Copy-ready examples of RAG apps and AI agents to jump-start an LLM feature instead of designing the architecture from scratch. | Python | 2026-10-22 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 141,612 | Turns a codebase and its docs into a queryable knowledge graph so new hires and agents can get oriented quickly. | Python | 2026-11-02 |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 119,934 | Let AI agents operate real websites, to automate form-filling, research and QA on tools that have no API. | Python | 2026-11-02 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 114,205 | Run and supervise multiple coding agents in parallel on one codebase so a tiny team ships features faster. | TypeScript | 2026-11-03 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 111,454 | Gives coding agents persistent memory across sessions, so a small team stops re-explaining project context every time. | TypeScript | 2026-11-03 |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 110,739 | Orchestrate a team of AI agents with roles and budgets, a way for a solo founder to run company workflows with agents. | TypeScript | 2026-11-03 |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 108,699 | Free-tier terminal AI coding agent from Google that speeds up building and refactoring your first product. | TypeScript | 2026-11-03 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 96,221 | High-throughput server for self-hosting open LLMs, to cut inference spend once your AI product has real traffic. | Python | 2026-11-03 |
+| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 95,001 | Self-hosted AI workspace you can deploy on your own infra, keeping data in-house and cutting SaaS AI subscription costs. | Python | 2026-11-03 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 93,431 | Self-hosted RAG engine with document parsing and agent workflows, to build a chat-with-your-docs product or support bot. | Go | 2026-11-03 |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 92,576 | Open-source AI software engineer agent that takes issues and writes code, giving a small team extra engineering capacity. | TypeScript | 2026-11-03 |
+| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 92,198 | Extract structured text from PDFs, invoices and images for free, replacing paid OCR APIs in document-heavy products. | Python | 2026-09-16 |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 86,825 | Open-source crawler that turns websites into LLM-ready Markdown, for building AI features on scraped market or product data. | Python | 2026-11-03 |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 85,425 | CLI proxy that trims token use of dev command output for coding agents, lowering your AI coding bill. | Rust | 2026-11-03 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 84,940 | Long-running research and coding agent harness with sandboxes, usable for automated market research and prototyping. | Python | 2026-11-03 |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 84,158 | One OpenAI-compatible gateway routing to hundreds of providers with free tiers and fallback, to keep LLM costs low. | TypeScript | 2026-11-03 |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 83,774 | Self-hostable multi-agent workspace for building and running AI agent teams that automate repetitive company work. | TypeScript | 2026-11-03 |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 79,772 | The most cited prompt engineering guide—covers RAG, agents, and chain-of-thought, saving weeks of scattered research for any team building LLM products. | MDX | 2026-03-11 |
+| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 78,788 | Microsoft 18-lesson agent curriculum gets a team to production AI agents in days using AutoGen, Semantic Kernel, and OpenAI. | Jupyter Notebook | 2026-11-02 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 78,708 | Cuts LLM token costs 20-95% by compressing context before it reaches the API—direct savings on your monthly AI bill with no code changes. | Python | 2026-11-03 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 78,647 | Curated Claude Skills and tools to automate sales, support, docs and ops workflows with a small team. | Python | 2026-09-18 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 78,135 | Render polished HTML/CSS-templated videos programmatically—lets AI agents produce marketing and product demo videos without a video editor. | TypeScript | 2026-11-03 |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 70,659 | TUI that connects Claude, GPT, Gemini, and Codex in one orchestration workspace—run multi-model agents side-by-side from a single prompt. | TypeScript | 2026-11-03 |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 59,907 | Claude Code skill that forces concise, direct answers from your coding agent — makes AI-assisted development faster when you need results quickly. | Python | 2026-10-19 |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 51,281 | Self-hosted LLM gateway unifying OpenAI, Claude and Gemini APIs with routing and quotas, to control AI cost and keys across your team. | Go | 2026-11-03 |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | 47,016 | Run frontier mixture-of-experts models on hardware you already own — zero dependencies, experts streamed from disk, eliminates cloud GPU inference costs. | C | 2026-11-03 |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 39,023 | One-click local LLM server with OpenAI/Anthropic-compatible API on localhost — prototype AI features for free before committing to cloud API costs. | C++ | 2026-11-02 |
+| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 37,972 | Self-hostable AI second brain that researches the web and your own docs—replace Perplexity and Notion AI with one on-premises agent stack. | Python | 2026-08-02 |
+| [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 37,283 | Self-hostable AI assistant with extensible skills and MCP support—deploy a team-wide AI that knows your docs without sending data to third parties. | TypeScript | 2026-11-03 |
+| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 34,943 | Non-autoregressive decision engine for scoring and classifying text in one forward pass across 100+ languages — faster and cheaper than a full LLM for structured decisions in your product. | Python | 2026-11-01 |
+| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 30,456 | Baidu's document parsing engine that converts any document type in one shot — free alternative to expensive OCR APIs for ingesting contracts, invoices, and forms. | Python | 2026-11-02 |
+| [yetone/magpie](https://github.com/yetone/magpie) | 28,979 | macOS menu bar app that routes Claude Code, Codex, and Gemini CLI to cheaper providers like DeepSeek — cut AI coding costs without changing your workflow. | Go | 2026-11-03 |
+| [xai-org/grok-build](https://github.com/xai-org/grok-build) | 27,669 | xAI's official Grok coding agent with a fullscreen interactive TUI — evaluate another capable AI coding assistant or build directly against xAI's API. | Rust | 2026-09-29 |
+| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 25,134 | DeepSeek's official high-performance inference framework — self-host their models on your own GPUs and swap cloud API costs for infrastructure you control. | Python | 2026-11-03 |
+| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,124 | Fastest and cheapest browser automation agent from the browser-use team — automate competitor monitoring, lead scraping, and QA checks without paying for SaaS tools. | Python | 2026-11-03 |
+| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,330 | Convert Word, PDF, Excel, PowerPoint, and EPUB to clean Markdown in Rust — reliable document ingestion for RAG pipelines and AI features with Node.js and Python bindings. | Rust | 2026-10-23 |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,553 | Self-improving RL coding agent from PrimeIntellect that handles long-running autonomous coding tasks — accelerates output for small engineering teams building with AI. | Rust | 2026-11-03 |
+| [lexmount/moli](https://github.com/lexmount/moli) | 22,403 | Lightweight Rust headless browser optimized for AI agents — faster and cheaper than Playwright for web scraping and automated browser workflows. | Rust | 2026-11-03 |
+| [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21,802 | Visual studio to build, debug and deploy AI agents and workflows, so non-engineers can ship chatbots and automations. | TypeScript | 2026-07-29 |
+| [cft0808/edict](https://github.com/cft0808/edict) | 17,047 | Nine specialized AI agents with shared real-time dashboard and audit trails—orchestrate research, writing, and analysis tasks without custom glue code. | Python | 2026-09-28 |
+| [the-open-agent/openagent](https://github.com/the-open-agent/openagent) | 5,736 | LLM assistant with browser control, computer use, and coding agent loops—an open-source Operator alternative you can self-host or extend. | Go | 2026-11-02 |
+| [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) | 5,372 | Desktop MCP client compatible with OpenAI, Anthropic, Google, and Mistral plus a local knowledge base—one app for founders juggling multiple AI providers. | TypeScript | 2026-10-30 |
+| [VectifyAI/OpenKB](https://github.com/VectifyAI/OpenKB) | 4,842 | Self-hosted RAG knowledge base over your own documents—runs the retrieval layer for your LLM app without Pinecone or Weaviate fees at scale. | Python | 2026-07-22 |
+| [inkeep/open-knowledge](https://github.com/inkeep/open-knowledge) | 4,776 | AI-native markdown wiki with skills for Claude and Codex—gives your AI agents a structured, editable knowledge base they can query and update inline. | TypeScript | 2026-11-03 |
+| [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 2,393 | Eleven Claude skills that stress-test a business idea before launch using a simulated board of advisers, for cheap early validation. | Python | 2026-10-07 |
 
 ## <a id="design-ux"></a>Design, UI & UX
 
@@ -388,35 +462,45 @@ Look credible on day one - design systems, component libraries, icon sets, templ
 
 | Repo | Stars | Why founders care | Lang | Last push |
 |---|---:|---|---|---|
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 144,500 | AI skill giving coding agents UI/UX design rules across platforms, so a founder without a designer ships more polished screens. | Python | 2026-11-02 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 125,361 | Collection of DESIGN.md files distilled from popular brand design systems, to drop into a project so AI builds a consistent UI. |  | 2026-10-28 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 109,111 | Agent skills adding art direction and browser checks to coding agents, to avoid generic AI-looking interfaces in your product. | JavaScript | 2026-11-03 |
-| [mui/material-ui](https://github.com/mui/material-ui) | 99,297 | Production-ready React component library implementing Material Design, so you ship dashboards and SaaS UI without designing from scratch. | JavaScript | 2026-11-03 |
-| [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | 77,018 | Ubiquitous icon set and CSS toolkit to drop consistent icons into your landing page and app on day one. | JavaScript | 2026-07-15 |
-| [google/material-design-icons](https://github.com/google/material-design-icons) | 54,218 | Free Google icon library (Material Symbols) with thousands of consistent icons for web and mobile product UI. |  | 2026-10-23 |
-| [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) | 52,739 | UI toolkit for shipping iOS, Android and PWA apps from one web codebase, so a small team avoids separate native builds. | TypeScript | 2026-11-03 |
-| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | 51,105 | Animated, copy-paste React components to make a landing page feel polished without hiring a motion designer. | JavaScript | 2026-10-31 |
-| [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | 42,731 | Tailwind CSS component classes with themes so you get a good-looking SaaS UI with little custom CSS. | JavaScript | 2026-10-31 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 144,636 | AI skill giving coding agents UI/UX design rules across platforms, so a founder without a designer ships more polished screens. | Python | 2026-11-02 |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 125,411 | Collection of DESIGN.md files distilled from popular brand design systems, to drop into a project so AI builds a consistent UI. |  | 2026-10-28 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 109,294 | Agent skills adding art direction and browser checks to coding agents, to avoid generic AI-looking interfaces in your product. | JavaScript | 2026-11-03 |
+| [mui/material-ui](https://github.com/mui/material-ui) | 99,298 | Production-ready React component library implementing Material Design, so you ship dashboards and SaaS UI without designing from scratch. | JavaScript | 2026-11-03 |
+| [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | 77,019 | Ubiquitous icon set and CSS toolkit to drop consistent icons into your landing page and app on day one. | JavaScript | 2026-07-15 |
+| [google/material-design-icons](https://github.com/google/material-design-icons) | 54,220 | Free Google icon library (Material Symbols) with thousands of consistent icons for web and mobile product UI. |  | 2026-10-23 |
+| [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) | 52,737 | UI toolkit for shipping iOS, Android and PWA apps from one web codebase, so a small team avoids separate native builds. | TypeScript | 2026-11-03 |
+| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | 51,142 | Animated, copy-paste React components to make a landing page feel polished without hiring a motion designer. | JavaScript | 2026-10-31 |
+| [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | 42,730 | Tailwind CSS component classes with themes so you get a good-looking SaaS UI with little custom CSS. | JavaScript | 2026-10-31 |
 | [vuetifyjs/vuetify](https://github.com/vuetifyjs/vuetify) | 41,034 | Full Material-style component framework for Vue, giving Vue teams ready-made dashboards and forms for an MVP. | TypeScript | 2026-11-03 |
 | [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) | 40,711 | Accessible React component system built for SaaS products, to assemble a consistent UI quickly. | TypeScript | 2026-11-02 |
-| [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | 27,091 | Open-source visual editor that designs and edits a real React app with AI, bridging design and code for tiny teams. | TypeScript | 2026-10-21 |
-| [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) | 26,125 | SVG logos of popular brands for integration pages, footers and "works with" sections on your site. | JavaScript | 2026-11-01 |
+| [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | 27,096 | Open-source visual editor that designs and edits a real React app with AI, bridging design and code for tiny teams. | TypeScript | 2026-10-21 |
+| [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) | 26,128 | SVG logos of popular brands for integration pages, footers and "works with" sections on your site. | JavaScript | 2026-11-03 |
 | [feathericons/feather](https://github.com/feathericons/feather) | 26,038 | Simple, lightweight open-source icon set that is easy to drop into a landing page or app UI for free. | JavaScript | 2025-03-11 |
-| [react-native-elements/react-native-elements](https://github.com/react-native-elements/react-native-elements) | 25,876 | Ready-made React Native UI toolkit that gets a mobile MVP looking consistent without custom design work. | MDX | 2026-05-21 |
-| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 25,483 | Clean, consistent open-source icon set with React and other framework packages for your app UI. | TypeScript | 2026-11-03 |
-| [tabler/tabler-icons](https://github.com/tabler/tabler-icons) | 22,532 | 6000+ free MIT SVG icons with framework packages, enough to cover every screen of a SaaS app. | JavaScript | 2026-10-29 |
-| [radix-ui/primitives](https://github.com/radix-ui/primitives) | 19,467 | Unstyled accessible UI primitives to build your own design system without fighting dropdown and dialog accessibility. | TypeScript | 2026-10-14 |
-| [tusen-ai/naive-ui](https://github.com/tusen-ai/naive-ui) | 18,602 | Complete, themeable Vue 3 component library in TypeScript for building a product UI quickly. | TypeScript | 2026-10-26 |
-| [ionic-team/ionicons](https://github.com/ionic-team/ionicons) | 18,232 | Hand-crafted open-source icon set usable in any web or mobile app, free for commercial products. | TypeScript | 2026-07-28 |
+| [react-native-elements/react-native-elements](https://github.com/react-native-elements/react-native-elements) | 25,874 | Ready-made React Native UI toolkit that gets a mobile MVP looking consistent without custom design work. | MDX | 2026-05-21 |
+| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 25,489 | Clean, consistent open-source icon set with React and other framework packages for your app UI. | TypeScript | 2026-11-03 |
+| [tabler/tabler-icons](https://github.com/tabler/tabler-icons) | 22,533 | 6000+ free MIT SVG icons with framework packages, enough to cover every screen of a SaaS app. | JavaScript | 2026-10-29 |
+| [radix-ui/primitives](https://github.com/radix-ui/primitives) | 19,466 | Unstyled accessible UI primitives to build your own design system without fighting dropdown and dialog accessibility. | TypeScript | 2026-10-14 |
+| [tusen-ai/naive-ui](https://github.com/tusen-ai/naive-ui) | 18,601 | Complete, themeable Vue 3 component library in TypeScript for building a product UI quickly. | TypeScript | 2026-10-26 |
+| [ionic-team/ionicons](https://github.com/ionic-team/ionicons) | 18,233 | Hand-crafted open-source icon set usable in any web or mobile app, free for commercial products. | TypeScript | 2026-07-28 |
+| [satnaing/shadcn-admin](https://github.com/satnaing/shadcn-admin) | 16,440 | Ready-to-clone shadcn/ui admin dashboard covering auth pages, data tables, and settings—skip weeks of layout work and ship your SaaS admin panel fast. | TypeScript | 2026-09-10 |
 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 16,006 | Accessible, well-tested React UI hooks and components, a strong base for a design system that works for all users. | TypeScript | 2026-11-03 |
-| [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) | 14,667 | Curated links to free stock photos, video and illustrations for landing pages and marketing without licensing fees. | Ruby | 2026-02-11 |
+| [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) | 14,668 | Curated links to free stock photos, video and illustrations for landing pages and marketing without licensing fees. | Ruby | 2026-02-11 |
 | [tamagui/tamagui](https://github.com/tamagui/tamagui) | 14,296 | Style system and UI kit sharing one codebase across React web and React Native, so one team ships web and mobile. | TypeScript | 2026-11-01 |
+| [mdbootstrap/TW-Elements](https://github.com/mdbootstrap/TW-Elements) | 13,188 | 500+ MIT-licensed Tailwind CSS v4 components including marketing sections and dashboards—ship a polished UI without a designer on day one. | JavaScript | 2026-03-27 |
+| [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui) | 12,925 | Drop-in TypeScript/React components for AI chat—handles threads, streaming, tool-call rendering, and history so you don't build them from scratch. | TypeScript | 2026-11-03 |
+| [markmead/hyperui](https://github.com/markmead/hyperui) | 12,275 | Free Tailwind CSS v4 component library covering marketing pages, app UI, and e-commerce—the fastest Tailwind starting point for a startup front end. | Astro | 2026-10-25 |
 
 ## <a id="new-open-source"></a>New & trending open source
 
 Fresh projects gaining stars fast - created recently, across any domain, worth a founder's look.
 
-_No entries yet._
+| Repo | Stars | Why founders care | Lang | Last push |
+|---|---:|---|---|---|
+| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 21,155 | Converts 263 file formats offline by drag-and-drop—image, PDF, Word, video, audio—with no upload and no Office license needed for any document pipeline. | C# | 2026-11-03 |
+| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 19,368 | Pure-Rust PDF reader and editor—embed document viewing and editing in your product or replace cloud-PDF SaaS fees with a self-hosted library. | Rust | 2026-11-03 |
+| [robbietilton/Compositor](https://github.com/robbietilton/Compositor) | 18,406 | Native Swift image compositor for macOS matching Photoshop layer model—early-access open-source baseline for teams building image or design tooling on Mac. | Swift | 2026-11-03 |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 17,392 | Open-source nonlinear video editor in Rust—embeddable video editing core for teams building video creation, review, or collaboration products. | Rust | 2026-11-03 |
+| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 17,149 | Clean-room Rust reimplementation of Microsoft Word—self-hostable document editor for products that need Word-compatible editing without Office licensing. | Rust | 2026-11-03 |
 
 ---
 

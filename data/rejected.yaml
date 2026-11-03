@@ -889,3 +889,186 @@ rejected:
       already using DeepSeek Harness.
     stars_at_rejection: 22152
     rejected: 2026-11-03
+  - full_name: joonspk-research/generative_agents
+    reason: Stanford academic simulation research — no practical use for founders building products
+      today.
+    stars_at_rejection: 25086
+    rejected: 2026-11-03
+  - full_name: openai/openai-realtime-console
+    reason: Demo console for the Realtime API — example app, not a tool a founder would deploy or
+      extend.
+    stars_at_rejection: 8064
+    rejected: 2026-11-03
+  - full_name: humanloop/humanloop-tutorial-code
+    reason: Tutorial code accompanying Humanloop documentation — educational examples only, not a
+      deployable tool.
+    stars_at_rejection: 1147
+    rejected: 2026-11-03
+  - full_name: civitai/civitai
+    reason: Consumer AI image generation platform and community — not a startup building block.
+    stars_at_rejection: 7843
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashQuickMiner
+    reason: Cryptocurrency mining client — consumer app unrelated to startup building.
+    stars_at_rejection: 1867
+    rejected: 2026-11-03
+  - full_name: getcursor/blog
+    reason: Marketing blog repository with no deployable code — not usable by founders.
+    stars_at_rejection: 2437
+    rejected: 2026-11-03
+  - full_name: openai/openai-node
+    reason: Official OpenAI Node.js SDK — a dependency, not a standalone founder tool.
+    stars_at_rejection: 8785
+    rejected: 2026-11-03
+  - full_name: openai/openai-python
+    reason: Official OpenAI Python SDK — a dependency, not a standalone founder tool.
+    stars_at_rejection: 28012
+    rejected: 2026-11-03
+  - full_name: anthropics/anthropic-sdk-python
+    reason: Official Anthropic Python SDK — a dependency, not a standalone founder tool.
+    stars_at_rejection: 2768
+    rejected: 2026-11-03
+  - full_name: google/generative-ai-python
+    reason: Official Google Generative AI Python SDK — a dependency, not a standalone founder tool.
+    stars_at_rejection: 4010
+    rejected: 2026-11-03
+  - full_name: microsoft/vscode
+    reason: The VS Code editor — a developer tool for engineers, not a startup-building resource.
+    stars_at_rejection: 170217
+    rejected: 2026-11-03
+  - full_name: vercel/next.js
+    reason: Web framework — a programming dependency evaluated when choosing a tech stack, not a
+      startup resource.
+    stars_at_rejection: 131817
+    rejected: 2026-11-03
+  - full_name: twbs/bootstrap
+    reason: CSS framework — a programming dependency, not a startup-building resource.
+    stars_at_rejection: 172682
+    rejected: 2026-11-03
+  - full_name: torvalds/linux
+    reason: Linux kernel — OS/systems project, out of scope for startup founders.
+    stars_at_rejection: 196291
+    rejected: 2026-11-03
+  - full_name: nickvdyck/webbundle-tools
+    reason: Niche web-bundle tooling for packaging web assets — too narrow and esoteric for general
+      founder use.
+    stars_at_rejection: 43
+    rejected: 2026-11-03
+  - full_name: AmosCao/AI_SaaS_Boilerplate
+    reason: Description-less boilerplate — cannot evaluate quality or distinguish from already-accepted
+      SaaS starters.
+    stars_at_rejection: 185
+    rejected: 2026-11-03
+  - full_name: hackclub/sprig
+    reason: Hack Club educational game console for young developers — consumer/education toy, not
+      a startup tool.
+    stars_at_rejection: 1632
+    rejected: 2026-11-03
+  - full_name: shadcn-ui/taxonomy
+    reason: Demo Next.js app showcasing shadcn components — example project, not a deployable SaaS
+      starter.
+    stars_at_rejection: 20777
+    rejected: 2026-11-03
+  - full_name: gothinkster/realworld
+    reason: RealWorld demo app for framework comparison — educational reference, not a startup
+      starter.
+    stars_at_rejection: 81553
+    rejected: 2026-11-03
+  - full_name: donnemartin/system-design-primer
+    reason: Generic system design interview prep resource — educational content rather than a tool
+      founders deploy.
+    stars_at_rejection: 302434
+    rejected: 2026-11-03
+  - full_name: kamranahmedse/developer-roadmap
+    reason: Developer career roadmap — generic engineering education resource, not a founder tool.
+    stars_at_rejection: 318718
+    rejected: 2026-11-03
+  - full_name: EbookFoundation/free-programming-books
+    reason: Free programming books list — generic developer education resource, not a startup tool.
+    stars_at_rejection: 351869
+    rejected: 2026-11-03
+  - full_name: sindresorhus/awesome
+    reason: Meta awesome list of awesome lists — too generic to be useful guidance for startup
+      founders.
+    stars_at_rejection: 348218
+    rejected: 2026-11-03
+  - full_name: public-apis/public-apis
+    reason: Generic list of public APIs — not specific enough to startup use-cases.
+    stars_at_rejection: 333619
+    rejected: 2026-11-03
+  - full_name: codecrafters-io/build-your-own-x
+    reason: Build-your-own-X programming education challenges — pure learning resource for engineers.
+    stars_at_rejection: 372695
+    rejected: 2026-11-03
+  - full_name: jwasham/coding-interview-university
+    reason: Coding interview study guide — pure programming education resource.
+    stars_at_rejection: 316861
+    rejected: 2026-11-03
+  - full_name: nicklockwood/SwiftFormat
+    reason: Swift code formatting tool — developer tooling specific to iOS/Swift, not a startup
+      building resource.
+    stars_at_rejection: 8153
+    rejected: 2026-11-03
+  - full_name: home-assistant/core
+    reason: Smart home automation platform for consumers — not a startup building tool.
+    stars_at_rejection: 79283
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashOS
+    reason: Cryptocurrency mining operating system — consumer/gaming hardware, out of scope.
+    stars_at_rejection: 282
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashQE
+    reason: NiceHash miner quality estimation — consumer cryptocurrency mining utility, out of scope.
+    stars_at_rejection: 44
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashMiner
+    reason: NiceHash GUI miner for consumers — consumer cryptocurrency mining app, out of scope.
+    stars_at_rejection: 3958
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashUnboxing
+    reason: Empty unboxing/marketing repository — no substantive content.
+    stars_at_rejection: 20
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashLegacy
+    reason: Archived legacy NiceHash miner — consumer cryptocurrency app, out of scope.
+    stars_at_rejection: 3938
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashRigManager
+    reason: Consumer GPU rig management for cryptocurrency mining — consumer hardware tool, out
+      of scope.
+    stars_at_rejection: 93
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashEQMiner
+    reason: Legacy Equihash miner — abandoned consumer crypto mining app, out of scope.
+    stars_at_rejection: 479
+    rejected: 2026-11-03
+  - full_name: maids-cc/laravel-tabler
+    reason: Tabler admin panel preset for Laravel — UI theme preset, not a standalone founder tool.
+    stars_at_rejection: 255
+    rejected: 2026-11-03
+  - full_name: nicehash/MiningSimulation
+    reason: Simulation of NiceHash mining — academic/consumer mining experiment, out of scope.
+    stars_at_rejection: 20
+    rejected: 2026-11-03
+  - full_name: nicehash/BetaTestingBountyProgram
+    reason: NiceHash beta bounty program documentation — not code, not a tool.
+    stars_at_rejection: 62
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashAmdControl
+    reason: AMD GPU overclock tool for mining — consumer hardware tool, out of scope.
+    stars_at_rejection: 62
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashBot
+    reason: Defunct NiceHash trading bot — abandoned crypto trading utility, out of scope.
+    stars_at_rejection: 304
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashExchangeApi
+    reason: Abandoned NiceHash exchange API wrapper — archived crypto exchange client, out of
+      scope.
+    stars_at_rejection: 57
+    rejected: 2026-11-03
+  - full_name: nicehash/NiceHashQuickMinerMonitor
+    reason: NiceHash quick miner monitoring add-on — consumer crypto mining companion, out of
+      scope.
+    stars_at_rejection: 56
+    rejected: 2026-11-03
