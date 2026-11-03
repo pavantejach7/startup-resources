@@ -1,0 +1,46 @@
+# Daily curation loop for the startup-growth repo database.
+#
+# Shape follows looprail's overnight-queue / fix-tests examples: one worker
+# triages, a real command proves the data is consistent, and a critic on a
+# different model reviews the actual diff for lazy or off-target curation.
+#
+#   node scripts/fetch.mjs   # (runs before this loop, in scripts/daily.sh)
+#   looprail run             # worker curates -> npm test -> blind critic
+name: curate-startup-repos
+goal: |
+  Triage every entry in data/candidates.yaml following CURATION.md exactly:
+  accept it into data/repos.yaml with a category and a concrete
+  why_for_founders sentence, or reject it into data/rejected.yaml with a
+  reason. Done means: data/candidates.yaml is `candidates: []`, `npm test`
+  exits 0, and an independent critic finds no accepted repo that a founder
+  would not use and no why_for_founders line that merely restates the
+  description. Do not touch scripts/, data/categories.yaml, package.json or
+  CURATION.md.
+
+# Structural guard: the validator, the taxonomy and the rules can't be
+# weakened to make the tester pass. Scope bounds every edit to the data files.
+protect: ["scripts/**", "data/categories.yaml", "package.json", "CURATION.md", "looprail.yaml"]
+scope: ["data/repos.yaml", "data/candidates.yaml", "data/rejected.yaml", "README.md", ".looprail/**"]
+ledger: true
+
+agents:
+  curator: { adapter: claude-code, model: sonnet, permissions: safe }
+  # independent reviewer on a different model than the curator
+  reviewer: { adapter: claude-code, model: opus, permissions: safe }
+
+graph:
+  curate: { role: executor, agent: curator, context: fresh }
+  # npm test = validate --strict (schema, categories, no pending candidates,
+  # real why_for_founders lines) + render README.md
+  check:  { role: tester, after: curate, run: npm test, expect: exit 0 }
+  review: { role: critic, agent: reviewer, of: curate, after: check, blind: true,
+            prompt: "Review the workspace diff against CURATION.md. Fail if any accepted repo is not something a founder would use to build, market, sell, fund, staff or run a startup (or, for new-open-source, a notable fresh project); if any why_for_founders line just restates the repo description instead of naming the job it does for a founder; if any category is clearly wrong; or if any rejection reason is vague. If you pass but see minor issues, name them on a GAPS: line." }
+
+rails:
+  max_iterations: 5
+  max_cost_usd: 8
+  max_wall_minutes: 40
+  stall_after: 3
+  replan_limit: 1
+
+verdict: { policy: all-pass }

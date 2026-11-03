@@ -1,0 +1,84 @@
+// Renders README.md from the database.
+import fs from 'node:fs';
+import { FILES, loadCategories, loadRepos, daysAgo } from './lib.mjs';
+
+const categories = loadCategories();
+const db = loadRepos();
+const fmt = (n) => n.toLocaleString('en-US');
+const esc = (s) => String(s || '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
+
+// Star growth over the last 7 days from the history file.
+const growth = new Map();
+if (fs.existsSync(FILES.history)) {
+  const cutoff = daysAgo(7);
+  const first = new Map();
+  for (const line of fs.readFileSync(FILES.history, 'utf8').split('\n').slice(1)) {
+    const [date, name, stars] = line.split(',');
+    if (!name || date < cutoff) continue;
+    if (!first.has(name)) first.set(name, Number(stars));
+  }
+  for (const r of db.repos) if (first.has(r.full_name)) growth.set(r.full_name, r.stars - first.get(r.full_name));
+}
+
+const byCat = new Map(categories.map((c) => [c.id, []]));
+for (const r of db.repos) byCat.get(r.category)?.push(r);
+for (const list of byCat.values()) list.sort((a, b) => b.stars - a.stars);
+
+const out = [];
+out.push('# Startup Growth Repos');
+out.push('');
+out.push('A curated, daily-refreshed database of the most-starred GitHub repositories that help founders build, market, sell and run a startup from the ground up, plus notable new open source.');
+out.push('');
+out.push(`**${fmt(db.repos.length)} repos** across **${categories.length} categories**. Last updated: **${db.updated}**. Source of truth: [\`data/repos.yaml\`](data/repos.yaml).`);
+out.push('');
+out.push('## Categories');
+out.push('');
+for (const c of categories) out.push(`- [${c.name}](#${c.id}) (${byCat.get(c.id).length})`);
+out.push('');
+
+const recent = db.repos.filter((r) => r.added >= daysAgo(7)).sort((a, b) => b.stars - a.stars);
+if (recent.length) {
+  out.push('## Added this week');
+  out.push('');
+  for (const r of recent.slice(0, 25)) out.push(`- [${r.full_name}](${r.url}) (${fmt(r.stars)} ★, ${categories.find((c) => c.id === r.category)?.name}) - ${esc(r.why_for_founders)}`);
+  out.push('');
+}
+
+const movers = [...growth.entries()].filter(([, d]) => d > 0).sort((a, b) => b[1] - a[1]).slice(0, 15);
+if (movers.length) {
+  out.push('## Fastest growing (7 days)');
+  out.push('');
+  out.push('| Repo | +Stars | Total |');
+  out.push('|---|---:|---:|');
+  for (const [name, d] of movers) {
+    const r = db.repos.find((x) => x.full_name === name);
+    out.push(`| [${name}](${r.url}) | +${fmt(d)} | ${fmt(r.stars)} |`);
+  }
+  out.push('');
+}
+
+for (const c of categories) {
+  const list = byCat.get(c.id);
+  out.push(`## <a id="${c.id}"></a>${c.name}`);
+  out.push('');
+  out.push(c.description);
+  out.push('');
+  if (!list.length) {
+    out.push('_No entries yet._');
+    out.push('');
+    continue;
+  }
+  out.push('| Repo | Stars | Why founders care | Lang | Last push |');
+  out.push('|---|---:|---|---|---|');
+  for (const r of list) {
+    out.push(`| [${r.full_name}](${r.url}) | ${fmt(r.stars)} | ${esc(r.why_for_founders)} | ${r.language || ''} | ${r.pushed_at} |`);
+  }
+  out.push('');
+}
+
+out.push('---');
+out.push('');
+out.push('Stars refresh daily via the GitHub search API; new candidates are curated by a [looprail](https://github.com/saimeda32/looprail) loop (`looprail.yaml`) that adds a one-line "why founders care" and is checked by an independent critic. See [`data/categories.yaml`](data/categories.yaml) for the queries behind each category.');
+out.push('');
+fs.writeFileSync(FILES.readme, out.join('\n'));
+console.log(`README.md rendered: ${db.repos.length} repos, ${recent.length} added this week, ${movers.length} movers`);

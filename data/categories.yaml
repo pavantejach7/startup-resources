@@ -1,0 +1,169 @@
+# Category taxonomy for the startup-growth repo database.
+#
+# Each category lists the GitHub search queries that feed it. The fetcher runs
+# every query (sorted by stars), merges the results, and writes anything not
+# yet in repos.yaml / rejected.yaml into candidates.yaml for curation.
+#
+# Query syntax is GitHub's repository search syntax. `{{90d}}` / `{{30d}}` are
+# replaced with an ISO date that many days before today.
+#
+# Order matters: when a repo shows up in several categories, the first match
+# becomes its suggested category and the others are listed as alternatives.
+
+categories:
+  - id: founder-playbooks
+    name: Founder playbooks & startup knowledge
+    description: How to start, validate, and grow a company - curated reading, YC-style advice, checklists and collections written for founders.
+    queries:
+      - 'topic:startup stars:>500'
+      - 'topic:startups stars:>500'
+      - 'topic:entrepreneurship stars:>300'
+      - 'awesome startup in:name,description stars:>500'
+      - 'founder in:description stars:>800'
+      - 'topic:indie-hacker stars:>200'
+      - 'topic:side-project stars:>500'
+
+  - id: product-management
+    name: Product management & discovery
+    description: Finding product-market fit - roadmaps, feedback boards, feature flags, experimentation and PRD/strategy resources.
+    queries:
+      - 'topic:product-management stars:>300'
+      - 'topic:roadmap stars:>1500'
+      - 'topic:feature-flags stars:>2000'
+      - 'topic:ab-testing stars:>1000'
+      - 'topic:user-feedback stars:>300'
+
+  - id: marketing-growth
+    name: Marketing, SEO & growth
+    description: Getting customers - SEO, content, growth hacking, email, social, landing pages and web analytics.
+    queries:
+      - 'topic:marketing stars:>500'
+      - 'topic:growth-hacking stars:>200'
+      - 'topic:seo stars:>2000'
+      - 'topic:email-marketing stars:>500'
+      - 'topic:newsletter stars:>1500'
+      - 'topic:web-analytics stars:>2000'
+      - 'topic:landing-page stars:>1500'
+      - 'topic:link-in-bio stars:>500'
+
+  - id: sales-crm
+    name: Sales & CRM
+    description: Closing deals - CRMs, outreach, lead generation, scheduling and sales playbooks.
+    queries:
+      - 'topic:crm stars:>800'
+      - 'topic:sales stars:>300'
+      - 'topic:lead-generation stars:>300'
+      - 'topic:scheduling stars:>3000'
+      - 'topic:cold-email stars:>100'
+
+  - id: customer-support
+    name: Customer support & community
+    description: Keeping customers - helpdesks, live chat, knowledge bases, community platforms and status pages.
+    queries:
+      - 'topic:customer-support stars:>500'
+      - 'topic:helpdesk stars:>500'
+      - 'topic:live-chat stars:>500'
+      - 'topic:knowledge-base stars:>1500'
+      - 'topic:status-page stars:>1000'
+      - 'topic:community-platform stars:>300'
+
+  - id: fundraising-finance
+    name: Fundraising, finance & billing
+    description: Money - pitch decks, investor lists, cap tables, accounting, invoicing, subscriptions and payments.
+    queries:
+      - 'topic:fundraising stars:>100'
+      - 'topic:pitch-deck stars:>50'
+      - 'topic:venture-capital stars:>100'
+      - 'topic:accounting stars:>1500'
+      - 'topic:invoicing stars:>800'
+      - 'topic:subscriptions stars:>1500'
+      - 'topic:billing stars:>1500'
+
+  - id: legal-hr-ops
+    name: Legal, hiring, HR & operations
+    description: Running the company - contracts, hiring, remote work, handbooks, HR tooling and internal ops.
+    queries:
+      - 'topic:hiring stars:>300'
+      - 'topic:hr stars:>500'
+      - 'topic:remote-work stars:>500'
+      - 'topic:handbook stars:>500'
+      - 'topic:legal stars:>300'
+      - 'topic:open-source-license stars:>300'
+
+  - id: saas-starters
+    name: SaaS starter kits & boilerplates
+    description: Ship the first version fast - production-ready SaaS boilerplates with auth, billing, teams and dashboards included.
+    queries:
+      - 'topic:saas-boilerplate stars:>500'
+      - 'topic:saas-starter stars:>300'
+      - 'topic:saas stars:>3000'
+      - 'topic:boilerplate stripe stars:>1500'
+      - 'topic:starter-kit stars:>3000'
+
+  - id: engineering-foundations
+    name: Engineering foundations & best practices
+    description: Build it right - system design, architecture, code quality, security basics and engineering management for small teams.
+    queries:
+      - 'topic:system-design stars:>5000'
+      - 'topic:best-practices stars:>3000'
+      - 'topic:software-architecture stars:>3000'
+      - 'topic:clean-code stars:>3000'
+      - 'topic:engineering-management stars:>500'
+      - 'topic:software-engineering stars:>5000'
+
+  - id: devops-self-hosting
+    name: DevOps, deployment & self-hosting
+    description: Run it cheaply - PaaS alternatives, deployment tools, monitoring and the self-hosted stack that replaces expensive SaaS.
+    queries:
+      - 'topic:self-hosted stars:>8000'
+      - 'topic:paas stars:>3000'
+      - 'topic:deployment stars:>8000'
+      - 'topic:monitoring stars:>10000'
+      - 'topic:uptime-monitoring stars:>2000'
+
+  - id: data-analytics
+    name: Data, analytics & BI
+    description: Know your numbers - product analytics, dashboards, business intelligence and data pipelines.
+    queries:
+      - 'topic:business-intelligence stars:>2000'
+      - 'topic:product-analytics stars:>1000'
+      - 'topic:dashboard stars:>8000'
+      - 'topic:data-visualization stars:>10000'
+
+  - id: no-code-automation
+    name: No-code, low-code & automation
+    description: Do more with fewer people - workflow automation, internal tools, form builders and integration platforms.
+    queries:
+      - 'topic:workflow-automation stars:>2000'
+      - 'topic:low-code stars:>3000'
+      - 'topic:no-code stars:>2000'
+      - 'topic:internal-tools stars:>1000'
+      - 'topic:form-builder stars:>1500'
+
+  - id: ai-for-startups
+    name: AI & LLM tooling
+    description: Build with AI - agent frameworks, LLM app builders, RAG, model serving and AI coding tools that small teams use to move faster.
+    queries:
+      - 'topic:llm stars:>15000'
+      - 'topic:ai-agents stars:>8000'
+      - 'topic:rag stars:>8000'
+      - 'topic:llm-apps stars:>5000'
+      - 'topic:ai-coding stars:>3000'
+
+  - id: design-ux
+    name: Design, UI & UX
+    description: Look credible on day one - design systems, component libraries, icon sets, templates and design resources.
+    queries:
+      - 'topic:design-system stars:>5000'
+      - 'topic:ui-components stars:>8000'
+      - 'topic:design-resources stars:>1000'
+      - 'topic:icons stars:>8000'
+      - 'topic:tailwind-components stars:>2000'
+
+  - id: new-open-source
+    name: New & trending open source
+    description: Fresh projects gaining stars fast - created recently, across any domain, worth a founder's look.
+    queries:
+      - 'created:>{{90d}} stars:>300'
+      - 'created:>{{30d}} stars:>100'
+      - 'created:>{{180d}} stars:>1500'

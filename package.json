@@ -1,0 +1,19 @@
+{
+  "name": "startup-growth-repos",
+  "version": "1.0.0",
+  "description": "Daily-updated, categorized database of top-starred GitHub repos for founders",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "validate": "node scripts/validate.mjs --strict",
+    "render": "node scripts/render.mjs",
+    "test": "node scripts/validate.mjs --strict && node scripts/render.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "yaml": "^2.8.1"
+  },
+  "private": true
+}

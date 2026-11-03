@@ -1,0 +1,5 @@
+node_modules/
+.looprail/
+data/candidates.json
+logs/
+data/.cache/
