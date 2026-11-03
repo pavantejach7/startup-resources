@@ -13,9 +13,9 @@ LOG="logs/$(date +%F).log"
   looprail run --yes; rc=$?
   echo "looprail exit=$rc"
   echo "=== $(date) render"
-  node scripts/validate.mjs && node scripts/render.mjs
+  node scripts/validate.mjs && node scripts/render.mjs && node scripts/render-html.mjs
   if git rev-parse --git-dir >/dev/null 2>&1; then
-    git add -A data README.md .looprail/ledger.jsonl 2>/dev/null
+    git add -A data README.md index.html .looprail/ledger.jsonl 2>/dev/null
     git commit -q -m "daily update $(date +%F) (looprail exit $rc)" && echo "committed" || echo "nothing to commit"
   fi
   echo "=== $(date) done"

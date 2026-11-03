@@ -5,8 +5,8 @@
   "scripts": {
     "fetch": "node scripts/fetch.mjs",
     "validate": "node scripts/validate.mjs --strict",
-    "render": "node scripts/render.mjs",
-    "test": "node scripts/validate.mjs --strict && node scripts/render.mjs"
+    "render": "node scripts/render.mjs && node scripts/render-html.mjs",
+    "test": "node scripts/validate.mjs --strict && node scripts/render.mjs && node scripts/render-html.mjs"
   },
   "keywords": [],
   "author": "",

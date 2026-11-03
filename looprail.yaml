@@ -20,7 +20,7 @@ goal: |
 # Structural guard: the validator, the taxonomy and the rules can't be
 # weakened to make the tester pass. Scope bounds every edit to the data files.
 protect: ["scripts/**", "data/categories.yaml", "package.json", "CURATION.md", "looprail.yaml"]
-scope: ["data/repos.yaml", "data/candidates.yaml", "data/rejected.yaml", "README.md", ".looprail/**"]
+scope: ["data/repos.yaml", "data/candidates.yaml", "data/rejected.yaml", "README.md", "index.html", ".looprail/**"]
 ledger: true
 
 agents:
