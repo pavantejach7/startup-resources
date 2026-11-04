@@ -1072,3 +1072,207 @@ rejected:
       scope.
     stars_at_rejection: 56
     rejected: 2026-11-03
+  - full_name: ai-job-search-dev/ai-job-search
+    reason: Individual job application framework for personal job hunting, not startup operational tooling
+    stars_at_rejection: 69532
+    rejected: 2026-11-04
+  - full_name: HKUDS/DeepTutor
+    reason: AI tutoring system for student education, not startup operational tooling
+    stars_at_rejection: 54985
+    rejected: 2026-11-04
+  - full_name: cilium/cilium
+    reason: Kubernetes networking and eBPF infrastructure layer, too deep in the stack for most pre-Series A startups
+    stars_at_rejection: 25773
+    rejected: 2026-11-04
+  - full_name: HunYiSage/dsh-purge
+    reason: Unclear project scope; insufficient information to determine founder value
+    stars_at_rejection: 17939
+    rejected: 2026-11-04
+  - full_name: Droid-Deck/DroidDeck
+    reason: Android remote device deck viewer for personal use, not startup operational tooling
+    stars_at_rejection: 17836
+    rejected: 2026-11-04
+  - full_name: openai/math
+    reason: LLM mathematics research evaluation suite for academic benchmarking, not founder operational tooling
+    stars_at_rejection: 17332
+    rejected: 2026-11-04
+  - full_name: dataelement/dsh-desktop
+    reason: Desktop application without sufficient description to establish clear founder value
+    stars_at_rejection: 17263
+    rejected: 2026-11-04
+  - full_name: amplication/amplication
+    reason: Enterprise-scale developer platform for large engineering organizations, overkill for early-stage startups
+    stars_at_rejection: 16010
+    rejected: 2026-11-04
+  - full_name: alibaba/lowcode-engine
+    reason: Low-code engine SDK for building low-code platforms; tool for platform builders not startup operators
+    stars_at_rejection: 15872
+    rejected: 2026-11-04
+  - full_name: storytold/lightcraft
+    reason: AI-assisted video production tool for content creators, not in startup operational categories
+    stars_at_rejection: 15475
+    rejected: 2026-11-04
+  - full_name: virgili0/Virgilio
+    reason: Data science learning guide and educational resource, not startup operational tooling
+    stars_at_rejection: 15004
+    rejected: 2026-11-04
+  - full_name: taowen/awesome-lowcode
+    reason: Meta-list of low-code tools; individual tools are better represented by already-accepted entries
+    stars_at_rejection: 14742
+    rejected: 2026-11-04
+  - full_name: tandpfun/skill-icons
+    reason: Icon set for technology stack badges in READMEs, decorative only not operational tooling
+    stars_at_rejection: 13388
+    rejected: 2026-11-04
+  - full_name: alicevision/Meshroom
+    reason: Photogrammetry and 3D reconstruction software for visual artists, out of scope
+    stars_at_rejection: 13063
+    rejected: 2026-11-04
+  - full_name: khangich/machine-learning-interview
+    reason: ML interview preparation guide for individual engineers job hunting, not startup operational tooling
+    stars_at_rejection: 12854
+    rejected: 2026-11-04
+  - full_name: alexeymezenin/laravel-best-practices
+    reason: Laravel best practices guide for one specific framework, too narrowly scoped for a cross-stack database
+    stars_at_rejection: 12320
+    rejected: 2026-11-04
+  - full_name: aspnetboilerplate/aspnetboilerplate
+    reason: ASP.NET boilerplate framework for .NET only; too framework-specific for the general startup audience
+    stars_at_rejection: 11997
+    rejected: 2026-11-04
+  - full_name: jdan/98.css
+    reason: Novelty Windows 98 CSS UI kit, retro aesthetic joke library not suitable for production startup use
+    stars_at_rejection: 11594
+    rejected: 2026-11-04
+  - full_name: causefx/Organizr
+    reason: Personal homelab dashboard for organizing self-hosted services, hobbyist use not startup operational tooling
+    stars_at_rejection: 5824
+    rejected: 2026-11-04
+  - full_name: aws/containers-roadmap
+    reason: AWS-specific container service feature roadmap and issue tracker, not an open-source operational tool
+    stars_at_rejection: 5359
+    rejected: 2026-11-04
+  - full_name: ChristianLempa/cheat-sheets
+    reason: Personal sysadmin cheat sheet collection, not structured or maintained as founder tooling
+    stars_at_rejection: 4830
+    rejected: 2026-11-04
+  - full_name: armankhondker/awesome-ai-ml-resources
+    reason: Generic personal curated AI/ML resource list, unfocused and does not meet curation quality bar
+    stars_at_rejection: 4688
+    rejected: 2026-11-04
+  - full_name: slowmist/Knowledge-Base
+    reason: Blockchain security audit knowledge base, too niche for most startup founders
+    stars_at_rejection: 4628
+    rejected: 2026-11-04
+  - full_name: s4kibs4mi/java-developer-roadmap
+    reason: Java developer learning roadmap for individual engineers, not startup operational tooling
+    stars_at_rejection: 4550
+    rejected: 2026-11-04
+  - full_name: kriasoft/react-firebase-starter
+    reason: Stale Firebase and React starter template, superseded by modern SaaS boilerplates already in repos.yaml
+    stars_at_rejection: 4512
+    rejected: 2026-11-04
+  - full_name: zudochkin/awesome-newsletters
+    reason: Directory of tech newsletters to subscribe to, not actionable tooling for startup founders
+    stars_at_rejection: 4510
+    rejected: 2026-11-04
+  - full_name: typedb/typedb
+    reason: Polymorphic graph database for specialized knowledge engineering, too niche for general startup stack
+    stars_at_rejection: 4500
+    rejected: 2026-11-04
+  - full_name: aadi1011/AI-ML-Roadmap-from-scratch
+    reason: AI/ML learning roadmap for students becoming data scientists, not startup operational tooling
+    stars_at_rejection: 4291
+    rejected: 2026-11-04
+  - full_name: miroslavpejic85/p2p
+    reason: Browser-based P2P video call app for personal communication, not startup operational tooling
+    stars_at_rejection: 4086
+    rejected: 2026-11-04
+  - full_name: aasthas2022/SDE-Interview-and-Prep-Roadmap
+    reason: SDE interview preparation checklist for individual engineers job hunting, not startup tooling
+    stars_at_rejection: 4023
+    rejected: 2026-11-04
+  - full_name: milanm/DotNet-Developer-Roadmap
+    reason: .NET developer learning roadmap for individual engineers, not startup operational tooling
+    stars_at_rejection: 3757
+    rejected: 2026-11-04
+  - full_name: WuKongOpenSource/WukongCRM-11.0-JAVA
+    reason: Legacy Java CRM with outdated stack and limited maintenance; more capable alternatives already accepted
+    stars_at_rejection: 2449
+    rejected: 2026-11-04
+  - full_name: jenndryden/Canadian-Tech-Internships-and-New-Grad-2025
+    reason: Canadian tech internship listings for job seekers, not startup operational tooling
+    stars_at_rejection: 1957
+    rejected: 2026-11-04
+  - full_name: FJ-OMS/oms-erp
+    reason: Chinese ERP system for order management, lacks English documentation and too narrowly scoped
+    stars_at_rejection: 1928
+    rejected: 2026-11-04
+  - full_name: rebase-network/who-is-hiring
+    reason: Job board repository listing hiring companies, for job seekers not startup founders
+    stars_at_rejection: 1859
+    rejected: 2026-11-04
+  - full_name: junh0328/prepare_frontend_interview
+    reason: Frontend engineering interview prep repository in Korean, not startup operational tooling
+    stars_at_rejection: 1737
+    rejected: 2026-11-04
+  - full_name: idisfkj/android-startup
+    reason: Android app initialization library for mobile developers, not startup operational tooling
+    stars_at_rejection: 1675
+    rejected: 2026-11-04
+  - full_name: tableau/TabPy
+    reason: Python execution server for Tableau only, too narrowly tied to one paid proprietary product
+    stars_at_rejection: 1654
+    rejected: 2026-11-04
+  - full_name: 25H/Maya
+    reason: Unclear purpose from description; insufficient information to determine founder value
+    stars_at_rejection: 1646
+    rejected: 2026-11-04
+  - full_name: wklchris/Note-by-LaTeX
+    reason: LaTeX typesetting notes in Chinese for academic document writing, not startup operational tooling
+    stars_at_rejection: 1618
+    rejected: 2026-11-04
+  - full_name: zapplyjobs/New-Grad-Jobs-2027
+    reason: New graduate job listings for 2027 graduates, not startup operational tooling
+    stars_at_rejection: 1591
+    rejected: 2026-11-04
+  - full_name: doyoe/css-handbook
+    reason: CSS property reference handbook in Chinese, developer reference documentation not startup operational tooling
+    stars_at_rejection: 1545
+    rejected: 2026-11-04
+  - full_name: marmelo/tech-companies-in-portugal
+    reason: Directory of tech companies in Portugal for job seekers, not startup operational tooling
+    stars_at_rejection: 1528
+    rejected: 2026-11-04
+  - full_name: mategol/PySilon
+    reason: Remote access trojan (RAT) tool with potential for malicious use, security risk out of scope
+    stars_at_rejection: 1283
+    rejected: 2026-11-04
+  - full_name: Viveckh/Veniqa
+    reason: Abandoned MEVN e-commerce demo app, no longer maintained and not suitable for production use
+    stars_at_rejection: 1191
+    rejected: 2026-11-04
+  - full_name: TowhidKashem/snapchat-clone
+    reason: Snapchat clone tutorial app for learning React Native, not startup operational tooling
+    stars_at_rejection: 1141
+    rejected: 2026-11-04
+  - full_name: itflow-org/itflow
+    reason: PSA platform for managed service providers (MSPs), too niche for general startup use
+    stars_at_rejection: 1052
+    rejected: 2026-11-04
+  - full_name: awes-io/awes-io
+    reason: Legacy Laravel admin starter kit with outdated dependencies and no recent activity
+    stars_at_rejection: 860
+    rejected: 2026-11-04
+  - full_name: easychen/docker2saas
+    reason: Docker-to-SaaS deployment helper with minimal recent activity, superseded by more capable tools in repos.yaml
+    stars_at_rejection: 822
+    rejected: 2026-11-04
+  - full_name: leemonade/leemons
+    reason: LMS and education platform for academic institutions, out of scope for startup founder tooling
+    stars_at_rejection: 291
+    rejected: 2026-11-04
+  - full_name: connor11528/tech-companies-and-startups
+    reason: Outdated 2017-era list of tech companies for job seekers, not startup operational tooling
+    stars_at_rejection: 250
+    rejected: 2026-11-04
