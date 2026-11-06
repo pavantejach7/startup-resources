@@ -1276,3 +1276,203 @@ rejected:
     reason: Outdated 2017-era list of tech companies for job seekers, not startup operational tooling
     stars_at_rejection: 250
     rejected: 2026-11-04
+  - full_name: photoprism/photoprism
+    reason: Personal photo management and organization app, not a business or startup tool
+    stars_at_rejection: 40415
+    rejected: 2026-11-06
+  - full_name: IceWhaleTech/CasaOS
+    reason: Home personal cloud system designed for Raspberry Pi and home servers, not business infrastructure
+    stars_at_rejection: 37582
+    rejected: 2026-11-06
+  - full_name: wtfutil/wtf
+    reason: Personal terminal information dashboard, not relevant to startup or business operations
+    stars_at_rejection: 17142
+    rejected: 2026-11-06
+  - full_name: hicccc77/WeFlow
+    reason: WeChat chat record export and personal annual report app, not a business tool
+    stars_at_rejection: 15871
+    rejected: 2026-11-06
+  - full_name: terkelg/awesome-creative-coding
+    reason: Creative coding and generative art resource list with no startup, business, or product angle
+    stars_at_rejection: 15553
+    rejected: 2026-11-06
+  - full_name: DataTalksClub/machine-learning-zoomcamp
+    reason: Machine learning engineering course, educational content not directly applicable as a startup tool
+    stars_at_rejection: 14925
+    rejected: 2026-11-06
+  - full_name: visgl/deck.gl
+    reason: Specialized geospatial WebGL visualization framework, not broadly relevant to startup operations
+    stars_at_rejection: 14739
+    rejected: 2026-11-06
+  - full_name: oxnr/awesome-bigdata
+    reason: Generic big data frameworks list with no startup or business angle
+    stars_at_rejection: 14718
+    rejected: 2026-11-06
+  - full_name: mwaskom/seaborn
+    reason: Python data science plotting library for statistical analysis, not a business intelligence tool
+    stars_at_rejection: 14098
+    rejected: 2026-11-06
+  - full_name: FormidableLabs/webpack-dashboard
+    reason: Developer tooling dashboard specifically for webpack, narrow scope and largely superseded
+    stars_at_rejection: 13948
+    rejected: 2026-11-06
+  - full_name: capistrano/capistrano
+    reason: Ruby-specific deployment automation tool, too narrow for most startup stacks
+    stars_at_rejection: 13013
+    rejected: 2026-11-06
+  - full_name: seedds/nxnative
+    reason: Nintendo Switch game emulator for iOS and Mac, gaming software not relevant to startups
+    stars_at_rejection: 12837
+    rejected: 2026-11-06
+  - full_name: 0voice/expert_readed_books
+    reason: Chinese engineering book list from 2021 with no direct startup or business angle
+    stars_at_rejection: 12822
+    rejected: 2026-11-06
+  - full_name: mhadidg/software-architecture-books
+    reason: Software architecture book list last updated March 2023, no actionable startup content
+    stars_at_rejection: 11429
+    rejected: 2026-11-06
+  - full_name: deployphp/deployer
+    reason: PHP-only deployment tool, too narrow for general startup use
+    stars_at_rejection: 11121
+    rejected: 2026-11-06
+  - full_name: wix/react-native-calendars
+    reason: Narrow React Native calendar UI component, not broadly useful for startup founders
+    stars_at_rejection: 10325
+    rejected: 2026-11-06
+  - full_name: pengchujin/aerial-tv
+    reason: Personal TV launcher for Chinese Android TV devices, consumer app not a startup tool
+    stars_at_rejection: 10313
+    rejected: 2026-11-06
+  - full_name: MrXujiang/h5-Dooring
+    reason: H5 mobile page builder targeting Chinese WeChat Mini Programs, not relevant to most founders
+    stars_at_rejection: 10011
+    rejected: 2026-11-06
+  - full_name: alirezadir/AIMLInterviews
+    reason: AI and ML interview preparation guide, not a tool for building or running a startup
+    stars_at_rejection: 9961
+    rejected: 2026-11-06
+  - full_name: cadence-workflow/cadence
+    reason: Heavy distributed workflow engine from Uber designed for large engineering organizations, overkill for startups
+    stars_at_rejection: 9541
+    rejected: 2026-11-06
+  - full_name: ccfddl/ccf-deadlines
+    reason: Academic conference deadline tracker, relevant only to researchers not startup founders
+    stars_at_rejection: 9520
+    rejected: 2026-11-06
+  - full_name: shashank88/system_design
+    reason: System design interview preparation resources, not a startup or business tool
+    stars_at_rejection: 9291
+    rejected: 2026-11-06
+  - full_name: ashishps1/awesome-behavioral-interviews
+    reason: Behavioral interview preparation guide, not relevant to building or running a startup
+    stars_at_rejection: 8988
+    rejected: 2026-11-06
+  - full_name: cakephp/cakephp
+    reason: Generic PHP web framework with no startup-specific angle or unique advantage for founders
+    stars_at_rejection: 8792
+    rejected: 2026-11-06
+  - full_name: unclebob/ub-mode
+    reason: No description or topics provided, cannot evaluate startup relevance
+    stars_at_rejection: 7190
+    rejected: 2026-11-06
+  - full_name: eidam/cf-workers-status-page
+    reason: Last active August 2024, superseded by better-maintained status page alternatives
+    stars_at_rejection: 2812
+    rejected: 2026-11-06
+  - full_name: GerevAI/gerev
+    reason: Abandoned project, last pushed December 2023, not maintained
+    stars_at_rejection: 2806
+    rejected: 2026-11-06
+  - full_name: helpyio/helpy
+    reason: Abandoned project, last pushed March 2023, not maintained
+    stars_at_rejection: 2467
+    rejected: 2026-11-06
+  - full_name: django-helpdesk/django-helpdesk
+    reason: Django-specific internal helpdesk with low adoption, too narrow and framework-locked
+    stars_at_rejection: 1693
+    rejected: 2026-11-06
+  - full_name: feiskyer/sdn-handbook
+    reason: Specialized SDN networking handbook for sysadmins, not relevant to startup founders
+    stars_at_rejection: 1525
+    rejected: 2026-11-06
+  - full_name: AwesomeVisa/awesome-immigration
+    reason: Visa and immigration awesome list, not a tool for running or building a startup
+    stars_at_rejection: 1499
+    rejected: 2026-11-06
+  - full_name: yuanyuanxiang/SimpleRemoter
+    reason: Remote access RAT software described as for learning only, not appropriate for curation
+    stars_at_rejection: 1406
+    rejected: 2026-11-06
+  - full_name: tonydeng/sdn-handbook
+    reason: Chinese SDN networking handbook last updated 2021, specialized for network engineers
+    stars_at_rejection: 1258
+    rejected: 2026-11-06
+  - full_name: dromara/skyeye
+    reason: Chinese office and ERP management system, not relevant to English-speaking startup founders
+    stars_at_rejection: 1244
+    rejected: 2026-11-06
+  - full_name: PostHog/posthog.com
+    reason: PostHog marketing website and documentation repo, not the actual product
+    stars_at_rejection: 1168
+    rejected: 2026-11-06
+  - full_name: ARMSX2/ARMSX3
+    reason: PlayStation 3 emulator for Android ARM64, gaming software not relevant to startups
+    stars_at_rejection: 984
+    rejected: 2026-11-06
+  - full_name: maximmax42/Discord-CustomRP
+    reason: Discord Rich Presence status customization for Windows, personal utility not a startup tool
+    stars_at_rejection: 968
+    rejected: 2026-11-06
+  - full_name: DSAppTeam/Anchors
+    reason: Android app startup sequence initialization framework, too low-level and narrow for founders
+    stars_at_rejection: 833
+    rejected: 2026-11-06
+  - full_name: simplenlg/simplenlg
+    reason: Academic Java natural language generation library, not applicable to building a startup
+    stars_at_rejection: 833
+    rejected: 2026-11-06
+  - full_name: Madi-S/Lead-Generation
+    reason: Raw scraping scripts with minimal documentation, superseded by better maintained lead generation tools
+    stars_at_rejection: 681
+    rejected: 2026-11-06
+  - full_name: d-ivashchuk/cascade
+    reason: Abandoned SaaS boilerplate, last pushed May 2024, no recent maintenance or community
+    stars_at_rejection: 657
+    rejected: 2026-11-06
+  - full_name: ocluf/justship
+    reason: Svelte SaaS boilerplate with limited adoption and no recent updates since November 2024
+    stars_at_rejection: 636
+    rejected: 2026-11-06
+  - full_name: Saas-Starter-Kit/Saas-Kit-prisma
+    reason: Outdated Next.js SaaS template, last pushed July 2024, superseded by better maintained starters
+    stars_at_rejection: 624
+    rejected: 2026-11-06
+  - full_name: alifarooq9/launchmvpfast
+    reason: Starter kit with low adoption and minimal differentiation from other Next.js SaaS boilerplates
+    stars_at_rejection: 618
+    rejected: 2026-11-06
+  - full_name: NextJSTemplates/play-nextjs
+    reason: Generic Next.js SaaS boilerplate with limited differentiation from better maintained alternatives
+    stars_at_rejection: 608
+    rejected: 2026-11-06
+  - full_name: ScrapingBee/google-reviews-scraper
+    reason: Thin wrapper for ScrapingBee paid API with minimal open-source value, abandoned after launch
+    stars_at_rejection: 603
+    rejected: 2026-11-06
+  - full_name: venturedrake/laravel-crm
+    reason: Laravel-specific CRM package, too narrow for general startup use and limited adoption
+    stars_at_rejection: 471
+    rejected: 2026-11-06
+  - full_name: impress-org/givewp
+    reason: WordPress-only donation plugin, applicable only to nonprofit fundraising on WordPress sites
+    stars_at_rejection: 367
+    rejected: 2026-11-06
+  - full_name: AlexChalakov/awesome-generative-ai-companies
+    reason: Stale list of AI companies with 120 stars, last updated November 2024, minimal curation value
+    stars_at_rejection: 120
+    rejected: 2026-11-06
+  - full_name: Stanestane/game-design-skills-bundle
+    reason: Game design skills bundle for indie game developers, not relevant to startup or business founders
+    stars_at_rejection: 93
+    rejected: 2026-11-06
