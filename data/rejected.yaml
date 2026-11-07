@@ -828,8 +828,8 @@ rejected:
     stars_at_rejection: 72937
     rejected: 2026-11-03
   - full_name: bilawalsidhu/gods-eye-view
-    reason: Geospatial OSINT satellite visualization tool — not a tool founders reach for while
-      building a company.
+    reason: Geospatial OSINT satellite visualization tool — not a tool founders reach for while building
+      a company.
     stars_at_rejection: 62416
     rejected: 2026-11-03
   - full_name: Ebony-Vinyl/dsh-our-free-model
@@ -862,8 +862,8 @@ rejected:
     stars_at_rejection: 32674
     rejected: 2026-11-03
   - full_name: hypit-ai/hypit
-    reason: Video face-swapping and viral content cloning tool — significant misuse potential and not
-      a core founder or startup use case.
+    reason: Video face-swapping and viral content cloning tool — significant misuse potential and not a
+      core founder or startup use case.
     stars_at_rejection: 27653
     rejected: 2026-11-03
   - full_name: guillaumemeyer/watermarks-remover
@@ -890,13 +890,11 @@ rejected:
     stars_at_rejection: 22152
     rejected: 2026-11-03
   - full_name: joonspk-research/generative_agents
-    reason: Stanford academic simulation research — no practical use for founders building products
-      today.
+    reason: Stanford academic simulation research — no practical use for founders building products today.
     stars_at_rejection: 25086
     rejected: 2026-11-03
   - full_name: openai/openai-realtime-console
-    reason: Demo console for the Realtime API — example app, not a tool a founder would deploy or
-      extend.
+    reason: Demo console for the Realtime API — example app, not a tool a founder would deploy or extend.
     stars_at_rejection: 8064
     rejected: 2026-11-03
   - full_name: humanloop/humanloop-tutorial-code
@@ -937,8 +935,8 @@ rejected:
     stars_at_rejection: 170217
     rejected: 2026-11-03
   - full_name: vercel/next.js
-    reason: Web framework — a programming dependency evaluated when choosing a tech stack, not a
-      startup resource.
+    reason: Web framework — a programming dependency evaluated when choosing a tech stack, not a startup
+      resource.
     stars_at_rejection: 131817
     rejected: 2026-11-03
   - full_name: twbs/bootstrap
@@ -960,18 +958,16 @@ rejected:
     stars_at_rejection: 185
     rejected: 2026-11-03
   - full_name: hackclub/sprig
-    reason: Hack Club educational game console for young developers — consumer/education toy, not
-      a startup tool.
+    reason: Hack Club educational game console for young developers — consumer/education toy, not a
+      startup tool.
     stars_at_rejection: 1632
     rejected: 2026-11-03
   - full_name: shadcn-ui/taxonomy
-    reason: Demo Next.js app showcasing shadcn components — example project, not a deployable SaaS
-      starter.
+    reason: Demo Next.js app showcasing shadcn components — example project, not a deployable SaaS starter.
     stars_at_rejection: 20777
     rejected: 2026-11-03
   - full_name: gothinkster/realworld
-    reason: RealWorld demo app for framework comparison — educational reference, not a startup
-      starter.
+    reason: RealWorld demo app for framework comparison — educational reference, not a startup starter.
     stars_at_rejection: 81553
     rejected: 2026-11-03
   - full_name: donnemartin/system-design-primer
@@ -988,8 +984,7 @@ rejected:
     stars_at_rejection: 351869
     rejected: 2026-11-03
   - full_name: sindresorhus/awesome
-    reason: Meta awesome list of awesome lists — too generic to be useful guidance for startup
-      founders.
+    reason: Meta awesome list of awesome lists — too generic to be useful guidance for startup founders.
     stars_at_rejection: 348218
     rejected: 2026-11-03
   - full_name: public-apis/public-apis
@@ -1005,8 +1000,8 @@ rejected:
     stars_at_rejection: 316861
     rejected: 2026-11-03
   - full_name: nicklockwood/SwiftFormat
-    reason: Swift code formatting tool — developer tooling specific to iOS/Swift, not a startup
-      building resource.
+    reason: Swift code formatting tool — developer tooling specific to iOS/Swift, not a startup building
+      resource.
     stars_at_rejection: 8153
     rejected: 2026-11-03
   - full_name: home-assistant/core
@@ -1034,8 +1029,7 @@ rejected:
     stars_at_rejection: 3938
     rejected: 2026-11-03
   - full_name: nicehash/NiceHashRigManager
-    reason: Consumer GPU rig management for cryptocurrency mining — consumer hardware tool, out
-      of scope.
+    reason: Consumer GPU rig management for cryptocurrency mining — consumer hardware tool, out of scope.
     stars_at_rejection: 93
     rejected: 2026-11-03
   - full_name: nicehash/NiceHashEQMiner
@@ -1063,13 +1057,11 @@ rejected:
     stars_at_rejection: 304
     rejected: 2026-11-03
   - full_name: nicehash/NiceHashExchangeApi
-    reason: Abandoned NiceHash exchange API wrapper — archived crypto exchange client, out of
-      scope.
+    reason: Abandoned NiceHash exchange API wrapper — archived crypto exchange client, out of scope.
     stars_at_rejection: 57
     rejected: 2026-11-03
   - full_name: nicehash/NiceHashQuickMinerMonitor
-    reason: NiceHash quick miner monitoring add-on — consumer crypto mining companion, out of
-      scope.
+    reason: NiceHash quick miner monitoring add-on — consumer crypto mining companion, out of scope.
     stars_at_rejection: 56
     rejected: 2026-11-03
   - full_name: ai-job-search-dev/ai-job-search
@@ -1081,7 +1073,8 @@ rejected:
     stars_at_rejection: 54985
     rejected: 2026-11-04
   - full_name: cilium/cilium
-    reason: Kubernetes networking and eBPF infrastructure layer, too deep in the stack for most pre-Series A startups
+    reason: Kubernetes networking and eBPF infrastructure layer, too deep in the stack for most
+      pre-Series A startups
     stars_at_rejection: 25773
     rejected: 2026-11-04
   - full_name: HunYiSage/dsh-purge
@@ -1093,7 +1086,8 @@ rejected:
     stars_at_rejection: 17836
     rejected: 2026-11-04
   - full_name: openai/math
-    reason: LLM mathematics research evaluation suite for academic benchmarking, not founder operational tooling
+    reason: LLM mathematics research evaluation suite for academic benchmarking, not founder operational
+      tooling
     stars_at_rejection: 17332
     rejected: 2026-11-04
   - full_name: dataelement/dsh-desktop
@@ -1101,11 +1095,13 @@ rejected:
     stars_at_rejection: 17263
     rejected: 2026-11-04
   - full_name: amplication/amplication
-    reason: Enterprise-scale developer platform for large engineering organizations, overkill for early-stage startups
+    reason: Enterprise-scale developer platform for large engineering organizations, overkill for
+      early-stage startups
     stars_at_rejection: 16010
     rejected: 2026-11-04
   - full_name: alibaba/lowcode-engine
-    reason: Low-code engine SDK for building low-code platforms; tool for platform builders not startup operators
+    reason: Low-code engine SDK for building low-code platforms; tool for platform builders not startup
+      operators
     stars_at_rejection: 15872
     rejected: 2026-11-04
   - full_name: storytold/lightcraft
@@ -1117,7 +1113,8 @@ rejected:
     stars_at_rejection: 15004
     rejected: 2026-11-04
   - full_name: taowen/awesome-lowcode
-    reason: Meta-list of low-code tools; individual tools are better represented by already-accepted entries
+    reason: Meta-list of low-code tools; individual tools are better represented by already-accepted
+      entries
     stars_at_rejection: 14742
     rejected: 2026-11-04
   - full_name: tandpfun/skill-icons
@@ -1129,27 +1126,33 @@ rejected:
     stars_at_rejection: 13063
     rejected: 2026-11-04
   - full_name: khangich/machine-learning-interview
-    reason: ML interview preparation guide for individual engineers job hunting, not startup operational tooling
+    reason: ML interview preparation guide for individual engineers job hunting, not startup operational
+      tooling
     stars_at_rejection: 12854
     rejected: 2026-11-04
   - full_name: alexeymezenin/laravel-best-practices
-    reason: Laravel best practices guide for one specific framework, too narrowly scoped for a cross-stack database
+    reason: Laravel best practices guide for one specific framework, too narrowly scoped for a
+      cross-stack database
     stars_at_rejection: 12320
     rejected: 2026-11-04
   - full_name: aspnetboilerplate/aspnetboilerplate
-    reason: ASP.NET boilerplate framework for .NET only; too framework-specific for the general startup audience
+    reason: ASP.NET boilerplate framework for .NET only; too framework-specific for the general startup
+      audience
     stars_at_rejection: 11997
     rejected: 2026-11-04
   - full_name: jdan/98.css
-    reason: Novelty Windows 98 CSS UI kit, retro aesthetic joke library not suitable for production startup use
+    reason: Novelty Windows 98 CSS UI kit, retro aesthetic joke library not suitable for production
+      startup use
     stars_at_rejection: 11594
     rejected: 2026-11-04
   - full_name: causefx/Organizr
-    reason: Personal homelab dashboard for organizing self-hosted services, hobbyist use not startup operational tooling
+    reason: Personal homelab dashboard for organizing self-hosted services, hobbyist use not startup
+      operational tooling
     stars_at_rejection: 5824
     rejected: 2026-11-04
   - full_name: aws/containers-roadmap
-    reason: AWS-specific container service feature roadmap and issue tracker, not an open-source operational tool
+    reason: AWS-specific container service feature roadmap and issue tracker, not an open-source
+      operational tool
     stars_at_rejection: 5359
     rejected: 2026-11-04
   - full_name: ChristianLempa/cheat-sheets
@@ -1169,7 +1172,8 @@ rejected:
     stars_at_rejection: 4550
     rejected: 2026-11-04
   - full_name: kriasoft/react-firebase-starter
-    reason: Stale Firebase and React starter template, superseded by modern SaaS boilerplates already in repos.yaml
+    reason: Stale Firebase and React starter template, superseded by modern SaaS boilerplates already in
+      repos.yaml
     stars_at_rejection: 4512
     rejected: 2026-11-04
   - full_name: zudochkin/awesome-newsletters
@@ -1177,7 +1181,8 @@ rejected:
     stars_at_rejection: 4510
     rejected: 2026-11-04
   - full_name: typedb/typedb
-    reason: Polymorphic graph database for specialized knowledge engineering, too niche for general startup stack
+    reason: Polymorphic graph database for specialized knowledge engineering, too niche for general
+      startup stack
     stars_at_rejection: 4500
     rejected: 2026-11-04
   - full_name: aadi1011/AI-ML-Roadmap-from-scratch
@@ -1197,7 +1202,8 @@ rejected:
     stars_at_rejection: 3757
     rejected: 2026-11-04
   - full_name: WuKongOpenSource/WukongCRM-11.0-JAVA
-    reason: Legacy Java CRM with outdated stack and limited maintenance; more capable alternatives already accepted
+    reason: Legacy Java CRM with outdated stack and limited maintenance; more capable alternatives
+      already accepted
     stars_at_rejection: 2449
     rejected: 2026-11-04
   - full_name: jenndryden/Canadian-Tech-Internships-and-New-Grad-2025
@@ -1229,7 +1235,8 @@ rejected:
     stars_at_rejection: 1646
     rejected: 2026-11-04
   - full_name: wklchris/Note-by-LaTeX
-    reason: LaTeX typesetting notes in Chinese for academic document writing, not startup operational tooling
+    reason: LaTeX typesetting notes in Chinese for academic document writing, not startup operational
+      tooling
     stars_at_rejection: 1618
     rejected: 2026-11-04
   - full_name: zapplyjobs/New-Grad-Jobs-2027
@@ -1237,7 +1244,8 @@ rejected:
     stars_at_rejection: 1591
     rejected: 2026-11-04
   - full_name: doyoe/css-handbook
-    reason: CSS property reference handbook in Chinese, developer reference documentation not startup operational tooling
+    reason: CSS property reference handbook in Chinese, developer reference documentation not startup
+      operational tooling
     stars_at_rejection: 1545
     rejected: 2026-11-04
   - full_name: marmelo/tech-companies-in-portugal
@@ -1265,7 +1273,8 @@ rejected:
     stars_at_rejection: 860
     rejected: 2026-11-04
   - full_name: easychen/docker2saas
-    reason: Docker-to-SaaS deployment helper with minimal recent activity, superseded by more capable tools in repos.yaml
+    reason: Docker-to-SaaS deployment helper with minimal recent activity, superseded by more capable
+      tools in repos.yaml
     stars_at_rejection: 822
     rejected: 2026-11-04
   - full_name: leemonade/leemons
@@ -1281,7 +1290,8 @@ rejected:
     stars_at_rejection: 40415
     rejected: 2026-11-06
   - full_name: IceWhaleTech/CasaOS
-    reason: Home personal cloud system designed for Raspberry Pi and home servers, not business infrastructure
+    reason: Home personal cloud system designed for Raspberry Pi and home servers, not business
+      infrastructure
     stars_at_rejection: 37582
     rejected: 2026-11-06
   - full_name: wtfutil/wtf
@@ -1297,11 +1307,13 @@ rejected:
     stars_at_rejection: 15553
     rejected: 2026-11-06
   - full_name: DataTalksClub/machine-learning-zoomcamp
-    reason: Machine learning engineering course, educational content not directly applicable as a startup tool
+    reason: Machine learning engineering course, educational content not directly applicable as a
+      startup tool
     stars_at_rejection: 14925
     rejected: 2026-11-06
   - full_name: visgl/deck.gl
-    reason: Specialized geospatial WebGL visualization framework, not broadly relevant to startup operations
+    reason: Specialized geospatial WebGL visualization framework, not broadly relevant to startup
+      operations
     stars_at_rejection: 14739
     rejected: 2026-11-06
   - full_name: oxnr/awesome-bigdata
@@ -1353,7 +1365,8 @@ rejected:
     stars_at_rejection: 9961
     rejected: 2026-11-06
   - full_name: cadence-workflow/cadence
-    reason: Heavy distributed workflow engine from Uber designed for large engineering organizations, overkill for startups
+    reason: Heavy distributed workflow engine from Uber designed for large engineering organizations,
+      overkill for startups
     stars_at_rejection: 9541
     rejected: 2026-11-06
   - full_name: ccfddl/ccf-deadlines
@@ -1433,7 +1446,8 @@ rejected:
     stars_at_rejection: 833
     rejected: 2026-11-06
   - full_name: Madi-S/Lead-Generation
-    reason: Raw scraping scripts with minimal documentation, superseded by better maintained lead generation tools
+    reason: Raw scraping scripts with minimal documentation, superseded by better maintained lead
+      generation tools
     stars_at_rejection: 681
     rejected: 2026-11-06
   - full_name: d-ivashchuk/cascade
@@ -1453,7 +1467,8 @@ rejected:
     stars_at_rejection: 618
     rejected: 2026-11-06
   - full_name: NextJSTemplates/play-nextjs
-    reason: Generic Next.js SaaS boilerplate with limited differentiation from better maintained alternatives
+    reason: Generic Next.js SaaS boilerplate with limited differentiation from better maintained
+      alternatives
     stars_at_rejection: 608
     rejected: 2026-11-06
   - full_name: ScrapingBee/google-reviews-scraper
@@ -1473,6 +1488,67 @@ rejected:
     stars_at_rejection: 120
     rejected: 2026-11-06
   - full_name: Stanestane/game-design-skills-bundle
-    reason: Game design skills bundle for indie game developers, not relevant to startup or business founders
+    reason: Game design skills bundle for indie game developers, not relevant to startup or business
+      founders
     stars_at_rejection: 93
     rejected: 2026-11-06
+  - full_name: asgeirtj/system_prompts_leaks
+    reason: "critic audit: Leaked-prompt collection of proprietary vendor system prompts; not a founder
+      tool and distributes leaked material."
+    stars_at_rejection: 70966
+    rejected: 2026-11-07
+  - full_name: Zagitta/gpu-unlock
+    reason: "critic audit: Low-level GeForce driver/throughput unlock hack for consumer GPUs; hardware
+      tinkering with no business angle."
+    stars_at_rejection: 17661
+    rejected: 2026-11-07
+  - full_name: nicolargo/glances
+    reason: "critic audit: top/htop-style system monitor for a single machine; no business angle,
+      SigNoz/Beszel/Checkmate already cover server monitoring."
+    stars_at_rejection: 33908
+    rejected: 2026-11-07
+  - full_name: rohitg00/ai-engineering-from-scratch
+    reason: "critic audit: Learn-from-scratch AI/deep-learning/computer-vision curriculum; courseware
+      rather than a tool or startup playbook."
+    stars_at_rejection: 77214
+    rejected: 2026-11-07
+  - full_name: bojieli/ai-agent-book
+    reason: "critic audit: Chinese-language technical textbook on AI agents; courseware/book, not
+      something a founder reaches for while building."
+    stars_at_rejection: 57354
+    rejected: 2026-11-07
+  - full_name: halfrost/Halfrost-Field
+    reason: "critic audit: Personal engineering blog (source-code deep dives, algorithms, notes);
+      personal blogs are out of scope."
+    stars_at_rejection: 13251
+    rejected: 2026-11-07
+  - full_name: vasanthk/react-bits
+    reason: "critic audit: React patterns and tips collection; pure framework learning material with no
+      startup or business angle."
+    stars_at_rejection: 17423
+    rejected: 2026-11-07
+  - full_name: glanceapp/glance
+    reason: "critic audit: Homelab personal feed/RSS start-page dashboard; personal productivity toy
+      with no business job."
+    stars_at_rejection: 38057
+    rejected: 2026-11-07
+  - full_name: apexcharts/apexcharts.js
+    reason: "critic audit: Generic JavaScript charting library; generic charting libs are out of scope
+      for a founder database."
+    stars_at_rejection: 15187
+    rejected: 2026-11-07
+  - full_name: robbins23/daisyui-admin-dashboard-template
+    reason: "critic audit: Last pushed 2024-05-26, over two years ago; abandoned template, and newer
+      admin templates are already curated."
+    stars_at_rejection: 1106
+    rejected: 2026-11-07
+  - full_name: helloo1568/slidemuse
+    reason: "critic audit: PPT skill aimed at Chinese student academic competitions (Challenge Cup
+      etc.), not investor pitches; why misstates its purpose."
+    stars_at_rejection: 198
+    rejected: 2026-11-07
+  - full_name: kiryano/Scout
+    reason: "critic audit: Scrapes personal emails from Instagram/TikTok/LinkedIn bios; breaks platform
+      ToS and invites GDPR/anti-spam liability."
+    stars_at_rejection: 799
+    rejected: 2026-11-07
