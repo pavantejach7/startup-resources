@@ -12293,3 +12293,811 @@ repos:
       applications — structure your fundraising story and keep it up to date in version control.
     added: 2026-11-04
     last_checked: 2026-11-07
+  - full_name: sickn33/agentic-awesome-skills
+    url: https://github.com/sickn33/agentic-awesome-skills
+    description: 2,926+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core
+      adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+    stars: 49296
+    language: Python
+    created_at: 2026-01-14
+    pushed_at: 2026-11-06
+    topics:
+      - agent-skills
+      - agentic-skills
+      - ai-agent-skills
+      - ai-agents
+      - ai-coding
+      - ai-workflows
+      - antigravity
+      - antigravity-skills
+      - claude-code
+      - claude-code-skills
+      - codex-cli
+      - codex-skills
+      - cursor
+      - cursor-skills
+      - developer-tools
+      - gemini-cli
+      - gemini-skills
+      - kiro
+      - mcp
+      - skill-library
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Drop 2,900+ pre-built AI coding skills into Claude Code or Cursor to automate
+      daily dev tasks without writing custom prompts from scratch.
+    added: 2026-11-06
+    tags:
+      - agent-skills
+      - coding-agents
+  - full_name: medusajs/medusa
+    url: https://github.com/medusajs/medusa
+    description: The world's most flexible commerce platform for agents and developers
+    stars: 37120
+    language: TypeScript
+    created_at: 2020-01-18
+    pushed_at: 2026-11-07
+    topics:
+      - ai-coding
+      - ai-tools
+      - commerce
+      - e-commerce
+      - ecommerce
+      - framework
+      - javascript
+      - medusa
+      - nodejs
+      - react
+      - typescript
+    archived: false
+    category: saas-starters
+    why_for_founders: Open-source commerce engine you own end-to-end — build bespoke storefronts,
+      subscriptions, or B2B portals without paying Shopify a revenue cut.
+    added: 2026-11-06
+    tags:
+      - ecommerce
+      - self-hosted
+  - full_name: esengine/DeepSeek-Reasonix
+    url: https://github.com/esengine/DeepSeek-Reasonix
+    description: A reliable coding agent for complex software engineering tasks.
+    stars: 36123
+    language: Go
+    created_at: 2026-04-21
+    pushed_at: 2026-11-07
+    topics:
+      - agent
+      - agent-framework
+      - ai-agent
+      - ai-coding
+      - cli
+      - coding-agent
+      - deepseek
+      - developer-tools
+      - dsh
+      - dsh-plugin
+      - ink
+      - llm
+      - prompt-caching
+      - r1
+      - terminal
+      - tool-use
+      - tui
+      - typescript
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Local coding agent that handles complex, multi-file engineering tasks autonomously,
+      cutting hours of repetitive implementation work from your sprint.
+    added: 2026-11-06
+    tags:
+      - coding-agents
+      - deepseek
+  - full_name: taosdata/TDengine
+    url: https://github.com/taosdata/TDengine
+    description: High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios
+    stars: 25187
+    language: C
+    created_at: 2019-07-11
+    pushed_at: 2026-11-07
+    topics:
+      - bigdata
+      - cloud-native
+      - cluster
+      - connected-vehicles
+      - database
+      - distributed
+      - financial-analysis
+      - industrial-iot
+      - iot
+      - metrics
+      - monitoring
+      - scalability
+      - sql
+      - tdengine
+      - time-series
+      - time-series-database
+      - tsdb
+    archived: false
+    category: devops-self-hosting
+    why_for_founders: Self-hosted time-series database handling millions of IoT or metrics writes per
+      second, eliminating expensive InfluxDB Cloud or Timescale bills.
+    added: 2026-11-06
+    tags:
+      - database
+      - time-series
+  - full_name: osquery/osquery
+    url: https://github.com/osquery/osquery
+    description: SQL powered operating system instrumentation, monitoring, and analytics.
+    stars: 23740
+    language: C++
+    created_at: 2014-07-29
+    pushed_at: 2026-11-06
+    topics:
+      - hacktoberfest
+      - intrusion-detection
+      - monitoring
+      - security
+      - sql
+    archived: false
+    category: devops-self-hosting
+    why_for_founders: Query every machine in your fleet with SQL — catch config drift, trace process
+      trees, and audit security posture without buying a heavyweight SIEM.
+    added: 2026-11-06
+    tags:
+      - security
+      - monitoring
+  - full_name: pranshuparmar/witr
+    url: https://github.com/pranshuparmar/witr
+    description: Why is this running? Trace any process, port, container, or file back to what started
+      it - CLI + TUI.
+    stars: 22950
+    language: Go
+    created_at: 2025-12-20
+    pushed_at: 2026-10-23
+    topics:
+      - cli
+      - containers
+      - devops
+      - docker
+      - freebsd
+      - go
+      - golang
+      - incident-response
+      - kubernetes
+      - linux
+      - macos
+      - monitoring
+      - observability
+      - process-management
+      - sysadmin
+      - systemd
+      - terminal
+      - troubleshooting
+      - tui
+      - windows
+    archived: false
+    category: devops-self-hosting
+    why_for_founders: Instantly trace which startup script, cron, or container spawned any mystery
+      process or port, cutting incident triage from hours to seconds.
+    added: 2026-11-06
+    tags:
+      - debugging
+      - observability
+  - full_name: milind-soni/OpenMausBot
+    url: https://github.com/milind-soni/OpenMausBot
+    description: Open-source Grok Bot alternative with a virtual machine that bots can use
+    stars: 15788
+    language: TypeScript
+    created_at: 2026-08-11
+    pushed_at: 2026-11-07
+    topics:
+      - ai-agents
+      - claude-code
+      - codex
+      - computer-use
+      - docker
+      - electron
+      - expo
+      - grok
+      - grok-bot
+      - grok-bot-alternative
+      - self-hosted
+      - typescript
+    archived: false
+    category: new-open-source
+    why_for_founders: Open-source Grok Bot alternative giving AI agents a sandboxed VM with a browser,
+      so they can click, fill forms, and extract data from any site.
+    added: 2026-11-06
+    tags:
+      - computer-use
+      - ai-agents
+  - full_name: coreui/coreui-free-bootstrap-admin-template
+    url: https://github.com/coreui/coreui-free-bootstrap-admin-template
+    description: Free Bootstrap Admin & Dashboard Template Built for AI-Assisted Development
+    stars: 12260
+    language: HTML
+    created_at: 2016-08-04
+    pushed_at: 2026-08-14
+    topics:
+      - admin
+      - admin-dashboard
+      - admin-panel
+      - admin-template
+      - admin-theme
+      - admin-ui
+      - adminlte
+      - bootstrap
+      - bootstrap-admin
+      - bootstrap-admin-dashboard
+      - bootstrap-admin-panel
+      - bootstrap-admin-template
+      - bootstrap-admin-template-free
+      - bootstrap5
+      - bootstrap5-template
+      - css
+      - dashboard
+      - scss
+      - template
+      - theme
+    archived: false
+    category: design-ux
+    why_for_founders: Production-ready Bootstrap 5 admin shell with charts, tables, and forms pre-built,
+      so you can ship an internal dashboard in an afternoon, not a week.
+    added: 2026-11-06
+    tags:
+      - admin-template
+      - dashboard
+  - full_name: imsnif/bandwhich
+    url: https://github.com/imsnif/bandwhich
+    description: Terminal bandwidth utilization tool
+    stars: 12050
+    language: Rust
+    created_at: 2019-09-06
+    pushed_at: 2026-08-01
+    topics:
+      - bandwidth
+      - cli
+      - dashboard
+      - networking
+    archived: false
+    category: devops-self-hosting
+    why_for_founders: Live terminal view of which process or remote IP is eating your bandwidth, letting
+      you spot runaway jobs or unexpected data exfiltration instantly.
+    added: 2026-11-06
+    tags:
+      - networking
+      - monitoring
+  - full_name: futurice/ios-good-practices
+    url: https://github.com/futurice/ios-good-practices
+    description: Good ideas for iOS development, by Futurice developers.
+    stars: 10980
+    language: null
+    created_at: 2014-09-01
+    pushed_at: 2024-04-30
+    topics:
+      - apple
+      - architecture
+      - best-practices
+      - good-practices
+      - ios
+      - objective-c
+      - provisioning-profiles
+      - swift
+      - xcode
+    archived: false
+    category: engineering-foundations
+    why_for_founders: Battle-tested iOS architecture and tooling decisions from a 1,000-person studio —
+      saves a first-time mobile team weeks of wrong-turn research.
+    added: 2026-11-06
+    tags:
+      - ios
+      - mobile
+  - full_name: OWASP/wstg
+    url: https://github.com/OWASP/wstg
+    description: The Web Security Testing Guide is a comprehensive Open Source guide to testing the
+      security of web applications and web services.
+    stars: 10219
+    language: CSS
+    created_at: 2017-05-14
+    pushed_at: 2026-11-05
+    topics:
+      - application-security
+      - appsec
+      - best-practices
+      - bugbounty
+      - guide
+      - hacking
+      - hacktoberfest
+      - owasp
+      - penetration-testing
+      - pentesting
+      - security
+    archived: false
+    category: engineering-foundations
+    why_for_founders: Step-by-step web security checklist covering every OWASP risk category, so a small
+      team can audit its own product before launch or a pentest.
+    added: 2026-11-06
+    tags:
+      - security
+      - owasp
+  - full_name: astrit/css.gg
+    url: https://github.com/astrit/css.gg
+    description: 700+ Pure CSS, SVG & Figma UI Icons, 6000+ glyphs, patterns, colors and layouts.
+    stars: 10056
+    language: JavaScript
+    created_at: 2019-10-01
+    pushed_at: 2024-08-26
+    topics:
+      - adobe-xd
+      - api
+      - css
+      - css-icon
+      - customizable
+      - figma
+      - figma-ui-icons
+      - icons
+      - json
+      - multiple-icons
+      - npm
+      - purecss
+      - retina-ready
+      - styled-components
+      - svg
+      - svg-icon
+      - svg-icon-pack
+      - svg-icons
+      - svg-sprite
+      - svg-sprites
+    archived: false
+    category: design-ux
+    why_for_founders: 700+ MIT-licensed pure-CSS and SVG icons in one library with npm, Figma, and JSON
+      export — zero image requests and no licensing headaches.
+    added: 2026-11-06
+    tags:
+      - icons
+      - css
+  - full_name: carbon-design-system/carbon
+    url: https://github.com/carbon-design-system/carbon
+    description: A design system built by IBM
+    stars: 9607
+    language: TypeScript
+    created_at: 2017-03-13
+    pushed_at: 2026-11-07
+    topics:
+      - design-system
+      - hacktoberfest
+      - javascript
+      - react
+      - scss
+    archived: false
+    category: design-ux
+    why_for_founders: IBM's enterprise-grade React component library gives your app an immediately
+      credible, accessible UI without hiring a dedicated designer.
+    added: 2026-11-06
+    tags:
+      - design-system
+      - react
+  - full_name: themesberg/flowbite
+    url: https://github.com/themesberg/flowbite
+    description: Open-source UI component library and front-end development framework based on Tailwind CSS
+    stars: 9381
+    language: HTML
+    created_at: 2021-07-28
+    pushed_at: 2026-06-27
+    topics:
+      - components
+      - css
+      - design-system
+      - eslint
+      - figma
+      - flowbite
+      - html
+      - hugo
+      - javascript
+      - prettier
+      - tailwind
+      - tailwindcss
+      - typescript
+      - ui-components
+      - ui-framework
+      - ui-library
+      - webpack
+    archived: false
+    category: design-ux
+    why_for_founders: 300+ Tailwind-native UI components with ready Figma files and framework adapters —
+      go from wireframe to shipped page in hours, not days.
+    added: 2026-11-06
+    tags:
+      - tailwind
+      - ui-components
+  - full_name: givanz/VvvebJs
+    url: https://github.com/givanz/VvvebJs
+    description: Drag and drop page builder library written in vanilla javascript without dependencies
+      or build tools.
+    stars: 8727
+    language: JavaScript
+    created_at: 2017-10-11
+    pushed_at: 2026-07-01
+    topics:
+      - bootstrap
+      - bootstrap5
+      - builder
+      - drag-and-drop
+      - editor
+      - free
+      - javascript
+      - low-code
+      - no-code
+      - nocode
+      - nodejs
+      - open-source
+      - page-builder
+      - scss
+      - site-generator
+      - ui
+      - vanilla-javascript
+      - website-builder
+      - website-generation
+      - wysiwyg
+    archived: false
+    category: no-code-automation
+    why_for_founders: Embed a drag-and-drop page builder in your own product without dependencies, so
+      non-technical customers can customize their own pages without leaving your app.
+    added: 2026-11-06
+    tags:
+      - page-builder
+      - no-code
+  - full_name: YaoApp/yao
+    url: https://github.com/YaoApp/yao
+    description: ✨ All your agents and workspaces in one place, on every device you own. Track tasks on
+      a board, accessible from desktop, mobile, browser, or API. Self-hosted.
+    stars: 8274
+    language: Go
+    created_at: 2021-09-06
+    pushed_at: 2026-11-06
+    topics:
+      - agent-harness
+      - agent-orchestration
+      - agent-skills
+      - agent-workspaces
+      - ai-agents
+      - ai-native
+      - claude-code
+      - coding-agent
+      - deepseek
+      - deepseek-harness
+      - dsh
+      - dsh-plugin
+      - jev
+      - local-first
+      - no-code
+      - own-your-data
+      - typed-decisions
+    archived: false
+    category: ai-for-startups
+    why_for_founders: Self-hosted workspace combining AI agents, kanban boards, and mobile access in one
+      app — replaces Linear plus Notion plus a custom agent dashboard for small teams.
+    added: 2026-11-06
+    tags:
+      - ai-agents
+      - self-hosted
+  - full_name: ethanplusai/sellbird
+    url: https://github.com/ethanplusai/sellbird
+    description: "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude
+      or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold
+      email, sends it and handles the replies."
+    stars: 4645
+    language: Python
+    created_at: 2026-03-12
+    pushed_at: 2026-11-07
+    topics:
+      - ai-agent
+      - autonomous-agent
+      - claude
+      - claude-code
+      - codex
+      - cold-email
+      - email-verification
+      - harvey
+      - lead-generation
+      - outreach
+      - prospecting
+      - python
+      - sales-automation
+      - sellbird
+    archived: false
+    category: sales-crm
+    why_for_founders: Automated outbound engine that finds decision-makers, verifies their emails, writes
+      personalized cold copy, sends it, and routes replies — all from one open-source codebase.
+    added: 2026-11-06
+    tags:
+      - cold-email
+      - sales-automation
+  - full_name: iamvishnusankar/next-sitemap
+    url: https://github.com/iamvishnusankar/next-sitemap
+    description: Sitemap generator for next.js. Generate sitemap(s) and robots.txt for all
+      static/pre-rendered/dynamic/server-side pages.
+    stars: 3750
+    language: TypeScript
+    created_at: 2020-08-02
+    pushed_at: 2026-05-13
+    topics:
+      - next-sitemap
+      - nextjs
+      - react
+      - seo
+      - sitemap
+      - sitemap-generator
+      - typescript
+    archived: false
+    category: marketing-growth
+    why_for_founders: One package generates XML sitemaps and robots.txt for every page in your Next.js
+      app automatically at build time, so you never miss a URL in Google.
+    added: 2026-11-06
+    tags:
+      - seo
+      - nextjs
+  - full_name: ContainerSolutions/k8s-deployment-strategies
+    url: https://github.com/ContainerSolutions/k8s-deployment-strategies
+    description: Kubernetes deployment strategies explained
+    stars: 3650
+    language: Go
+    created_at: 2017-09-21
+    pushed_at: 2024-04-24
+    topics:
+      - ab-testing
+      - blue-green-deployment
+      - canary
+      - canary-deployment
+      - deployment-automation
+      - deployment-strategy
+      - grafana
+      - helm
+      - kubernetes
+      - kubernetes-deployment-strategies
+      - prometheus
+    archived: false
+    category: engineering-foundations
+    why_for_founders: Working code examples of every Kubernetes rollout strategy — blue/green, canary,
+      shadow — so your team deploys confidently without reading a spec sheet.
+    added: 2026-11-06
+    tags:
+      - kubernetes
+      - deployment
+  - full_name: milesmcc/shynet
+    url: https://github.com/milesmcc/shynet
+    description: Modern, privacy-friendly, and detailed web analytics that works without cookies or JS.
+    stars: 3157
+    language: Python
+    created_at: 2020-04-09
+    pushed_at: 2026-03-15
+    topics:
+      - a17t
+      - analytics
+      - django
+      - docker
+      - kubernetes
+      - monitoring
+      - noscript
+      - privacy
+      - python
+      - security
+      - self-hosted
+      - web-analytics
+    archived: false
+    category: marketing-growth
+    why_for_founders: Cookie-free, JS-optional web analytics you self-host — GDPR-safe visitor data with
+      no data broker in the middle and no recurring SaaS fee.
+    added: 2026-11-06
+    tags:
+      - analytics
+      - privacy
+  - full_name: cskefu/cskefu
+    url: https://github.com/cskefu/cskefu
+    description: 🌲 春松客服，开源客服系统
+    stars: 2905
+    language: JavaScript
+    created_at: 2018-08-31
+    pushed_at: 2026-09-23
+    topics:
+      - chatbot
+      - contact-center
+      - customer-support
+      - java
+      - multi-channel
+      - omni-channel
+      - osgi
+      - springboot
+    archived: false
+    category: customer-support
+    why_for_founders: Self-hosted omni-channel helpdesk combining live chat, email, and social in one
+      queue — Zendesk-level coverage at zero per-seat cost.
+    added: 2026-11-06
+    tags:
+      - helpdesk
+      - self-hosted
+  - full_name: taoshihan1991/goflylivechat
+    url: https://github.com/taoshihan1991/goflylivechat
+    description: "开源在线客服系统GO语言开发GO-FLY,免费在线客服系统/GOFLY LIVE CHAT: open source self-hosted private cloud
+      customer support live chat software by golang"
+    stars: 2601
+    language: HTML
+    created_at: 2020-04-15
+    pushed_at: 2025-09-04
+    topics:
+      - chat
+      - chatbot
+      - customer-service
+      - customer-support
+      - golang
+      - livechat
+      - private-cloud
+      - self-hosted
+      - web-chat
+    archived: false
+    category: customer-support
+    why_for_founders: Lightweight self-hosted live chat widget you deploy on your own cloud in minutes,
+      keeping customer conversation data off third-party servers.
+    added: 2026-11-06
+    tags:
+      - live-chat
+      - self-hosted
+  - full_name: ankane/awesome-legal
+    url: https://github.com/ankane/awesome-legal
+    description: Awesome free legal documents for companies
+    stars: 1211
+    language: null
+    created_at: 2020-01-08
+    pushed_at: 2026-07-04
+    topics:
+      - awesome
+      - awesome-list
+      - legal
+      - legal-documents
+    archived: false
+    category: legal-hr-ops
+    why_for_founders: Curated set of free, vetted legal docs — NDAs, offer letters, privacy policies —
+      so early-stage founders spend money on lawyers only when it matters.
+    added: 2026-11-06
+    tags:
+      - legal
+      - templates
+  - full_name: orangehrm/orangehrm
+    url: https://github.com/orangehrm/orangehrm
+    description: OrangeHRM is a comprehensive Human Resource Management (HRM) System that captures  all
+      the essential functionalities required for any enterprise.
+    stars: 1162
+    language: PHP
+    created_at: 2017-01-05
+    pushed_at: 2026-06-28
+    topics:
+      - enterprise
+      - hr
+      - human-resources-management-system
+      - leave-management
+      - mysql
+      - open-source
+      - orangehrm
+      - php
+      - restful-api
+      - sourceforge-downloads
+    archived: false
+    category: legal-hr-ops
+    why_for_founders: Full-featured self-hosted HRMS covering leave, performance, and recruitment —
+      Workday functionality at the cost of your own server.
+    added: 2026-11-06
+    tags:
+      - hrms
+      - self-hosted
+  - full_name: captableinc/captable
+    url: https://github.com/captableinc/captable
+    description: "#1 Open-Source Captable, an alternative to Carta, Pully, Angelist and others."
+    stars: 829
+    language: TypeScript
+    created_at: 2024-01-09
+    pushed_at: 2025-06-04
+    topics:
+      - captable
+      - convertible-note
+      - dataroom
+      - equity
+      - esign
+      - founder
+      - fundraising
+      - investor
+      - nextjs
+      - open-source
+      - options
+      - prisma
+      - safe
+      - shares
+      - startup
+      - typescript
+    archived: false
+    category: fundraising-finance
+    why_for_founders: Open-source Carta alternative — manage your cap table, SAFEs, convertible notes,
+      and 409A grants without paying thousands in platform fees.
+    added: 2026-11-06
+    tags:
+      - cap-table
+      - equity
+  - full_name: FlareStarter/flarestarter
+    url: https://github.com/FlareStarter/flarestarter
+    description: A full-stack, edge-native SaaS starter built with TanStack Start + Cloudflare
+      Workers  | 基于 TanStack Start + Cloudflare Workers 构建的全栈、边缘原生 SaaS 起步模板
+    stars: 460
+    language: TypeScript
+    created_at: 2026-06-24
+    pushed_at: 2026-08-07
+    topics:
+      - better-auth
+      - cloudflare-d1
+      - cloudflare-workers
+      - drizzle-orm
+      - edge
+      - i18n
+      - react
+      - saas-boilerplate
+      - saas-starter
+      - stripe
+      - tanstack-start
+      - typescript
+    archived: false
+    category: saas-starters
+    why_for_founders: Edge-native SaaS template on Cloudflare Workers with auth, Stripe, and D1 wired up
+      — deployable globally in one command for near-zero hosting cost.
+    added: 2026-11-06
+    tags:
+      - cloudflare
+      - saas-boilerplate
+  - full_name: buyukakyuz/email-sleuth
+    url: https://github.com/buyukakyuz/email-sleuth
+    description: Discover and verify professional emails using names + domains
+    stars: 427
+    language: Rust
+    created_at: 2025-04-26
+    pushed_at: 2025-12-20
+    topics:
+      - cold-email
+      - contact-enrichment
+      - dns
+      - email-verification
+      - lead-generation
+      - open-source
+      - rust-cli
+      - smtp
+      - web-scraping
+    archived: false
+    category: sales-crm
+    why_for_founders: CLI that finds and SMTP-verifies professional emails from names and domains, giving
+      clean lead lists without paying Hunter or Apollo.
+    added: 2026-11-06
+    tags:
+      - email-verification
+      - lead-generation
+  - full_name: shipwords-dev/shipwords
+    url: https://github.com/shipwords-dev/shipwords
+    description: Ship a money-making AI site for every new keyword. Cloudflare-native starter with auth,
+      credits, payments and AI generation. | 新词站群框架：一个新词一个站，一个下午上线。起量的继续迭代，没起来的放着不管。不变的共享，变的独立。
+    stars: 357
+    language: TypeScript
+    created_at: 2026-10-28
+    pushed_at: 2026-11-03
+    topics:
+      - ai
+      - cloudflare
+      - cloudflare-workers
+      - d1
+      - react
+      - saas-boilerplate
+      - saas-starter
+      - seo
+      - stripe
+      - tanstack-start
+    archived: false
+    category: saas-starters
+    why_for_founders: AI-powered per-keyword site starter on Cloudflare — spin up revenue-generating
+      micro-sites for each target phrase, test them cheaply, and double down on winners.
+    added: 2026-11-06
+    tags:
+      - programmatic-seo
+      - cloudflare

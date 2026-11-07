@@ -1552,3 +1552,70 @@ rejected:
       ToS and invites GDPR/anti-spam liability."
     stars_at_rejection: 799
     rejected: 2026-11-07
+  - full_name: feder-cr/Jobs_Applier_AI_Agent
+    reason: Individual job application automation bot for personal job seekers, not for founders building
+      a company.
+    stars_at_rejection: 32383
+    rejected: 2026-11-06
+  - full_name: cyrus-and/gdb-dashboard
+    reason: GDB debugger visual interface for C/C++ developers; niche lower-level tool not relevant for
+      startup founders.
+    stars_at_rejection: 12280
+    rejected: 2026-11-06
+  - full_name: cpp-best-practices/cppbestpractices
+    reason: C++ best practices guide for individual developers; not relevant for the vast majority of
+      startup founders who do not write C++.
+    stars_at_rejection: 8851
+    rejected: 2026-11-06
+  - full_name: heartcombo/simple_form
+    reason: Rails-specific form DSL; too narrow for non-Rails startups and duplicates functionality
+      already in Rails itself.
+    stars_at_rejection: 8223
+    rejected: 2026-11-06
+  - full_name: ly05010419/MacNativeGames
+    reason: Native port of Nintendo Switch games to Apple Silicon; a game project with no relevance to
+      founders building companies.
+    stars_at_rejection: 7211
+    rejected: 2026-11-06
+  - full_name: xiaoyang111222/cn-math-taxonomy
+    reason: Chinese K-12 math and physics curriculum knowledge graph; educational content with no
+      startup or business angle.
+    stars_at_rejection: 6945
+    rejected: 2026-11-06
+  - full_name: pimcore/pimcore
+    reason: Enterprise PIM/MDM/DAM/CDP platform; too heavyweight and complex for early-stage startups
+      that do not yet manage large product catalogs.
+    stars_at_rejection: 3889
+    rejected: 2026-11-06
+  - full_name: salmer/CppDeveloperRoadmap
+    reason: C++ learning roadmap for individual developers; not startup-focused and not actionable for
+      a founding team.
+    stars_at_rejection: 3578
+    rejected: 2026-11-06
+  - full_name: artesaos/seotools
+    reason: Laravel-specific SEO meta tag package; too framework-narrow for general founder use.
+    stars_at_rejection: 3369
+    rejected: 2026-11-06
+  - full_name: isaackogan/TikTokLive
+    reason: TikTok LIVE API client for receiving livestream events; too platform-specific and narrow for
+      most founders.
+    stars_at_rejection: 1634
+    rejected: 2026-11-06
+  - full_name: tuan3w/awesome-tech-rss
+    reason: Passive RSS feed list for tech/startup reading; not an actionable tool a founder deploys or
+      builds with.
+    stars_at_rejection: 823
+    rejected: 2026-11-06
+  - full_name: aragon/client
+    reason: Ethereum DAO management interface; blockchain-specific and niche, not relevant to most
+      startup founders.
+    stars_at_rejection: 822
+    rejected: 2026-11-06
+  - full_name: vietanhdev/shipfast
+    reason: Abandoned SaaS AI starter with last push in October 2023, over three years stale.
+    stars_at_rejection: 553
+    rejected: 2026-11-06
+  - full_name: shanmugharajk/react-point-of-sale
+    reason: Basic POS demo app with 424 stars; too low quality and not production-grade for curation.
+    stars_at_rejection: 424
+    rejected: 2026-11-06
