@@ -20,7 +20,7 @@ goal: |
 # Structural guard: the validator, the taxonomy and the rules can't be
 # weakened to make the tester pass. Scope bounds every edit to the data files.
 protect: ["scripts/**", "data/categories.yaml", "package.json", "CURATION.md", "looprail.yaml"]
-scope: ["data/repos.yaml", "data/candidates.yaml", "data/rejected.yaml", "README.md", "index.html", ".looprail/**"]
+scope: ["data/repos.yaml", "data/candidates.yaml", "data/rejected.yaml", "README.md", "index.html", ".looprail/**", "logs/**"]
 ledger: true
 
 agents:
@@ -39,7 +39,7 @@ graph:
 rails:
   max_iterations: 5
   max_cost_usd: 8
-  max_wall_minutes: 40
+  max_wall_minutes: 60
   stall_after: 3
   replan_limit: 1
 

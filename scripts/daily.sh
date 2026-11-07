@@ -8,7 +8,7 @@ mkdir -p logs
 LOG="logs/$(date +%F).log"
 {
   echo "=== $(date) fetch"
-  node scripts/fetch.mjs --per-query 30 --max-per-category 8 || exit 1
+  node scripts/fetch.mjs --per-query 30 --max-per-category 3 || exit 1
   echo "=== $(date) curate (looprail)"
   looprail run --yes; rc=$?
   echo "looprail exit=$rc"
