@@ -1619,3 +1619,52 @@ rejected:
     reason: Basic POS demo app with 424 stars; too low quality and not production-grade for curation.
     stars_at_rejection: 424
     rejected: 2026-11-06
+  - full_name: didi/DoKit
+    reason: Specialized mobile debugging toolkit for iOS, Android and mini-apps; not relevant to most
+      startup founders building web or backend products.
+    stars_at_rejection: 20414
+    rejected: 2026-11-07
+  - full_name: mertJF/tailblocks
+    reason: Last push January 2023 — over three years stale; Tailwind v4 breaking changes make these
+      blocks incompatible with current projects.
+    stars_at_rejection: 8878
+    rejected: 2026-11-07
+  - full_name: greatfrontend/awesome-front-end-system-design
+    reason: Front-end system design interview prep resource; targets developers studying for interviews,
+      not founders building products.
+    stars_at_rejection: 8619
+    rejected: 2026-11-07
+  - full_name: rddmwmddr/android-ad-cleaner
+    reason: Removes ads from Chinese Android phone skins via ADB; a consumer utility with no startup use
+      case.
+    stars_at_rejection: 6917
+    rejected: 2026-11-07
+  - full_name: anhao/ai-pose-gallery-zh
+    reason: Chinese AI art pose reference gallery; no startup or business-building relevance.
+    stars_at_rejection: 6360
+    rejected: 2026-11-07
+  - full_name: vuesion/vuesion
+    reason: Nuxt 3 boilerplate explicitly described as no longer maintained in its own readme; active
+      development moved to a commercial product.
+    stars_at_rejection: 2872
+    rejected: 2026-11-07
+  - full_name: getrebuild/rebuild
+    reason: Chinese-language enterprise management platform (ERP/CRM/HRM); too heavyweight for startups
+      and documentation is primarily in Chinese.
+    stars_at_rejection: 1102
+    rejected: 2026-11-07
+  - full_name: disclose/diodb
+    reason: Database of corporate bug bounty and vulnerability disclosure programs for security
+      researchers to find targets; not actionable for startup founders.
+    stars_at_rejection: 1081
+    rejected: 2026-11-07
+  - full_name: cbovis/awesome-digital-nomads
+    reason: Digital nomad lifestyle resource list; not about building or growing a company, and last
+      updated over two years ago.
+    stars_at_rejection: 1080
+    rejected: 2026-11-07
+  - full_name: aolofsson/awesome-semiconductor-startups
+    reason: Semiconductor startup database targeting hardware and chip companies; too niche for the
+      general early-stage founder audience.
+    stars_at_rejection: 795
+    rejected: 2026-11-07
