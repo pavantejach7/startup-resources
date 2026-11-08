@@ -1668,3 +1668,63 @@ rejected:
       general early-stage founder audience.
     stars_at_rejection: 795
     rejected: 2026-11-07
+  - full_name: bettercap/bettercap
+    reason: Offensive network attack and MITM toolkit for security researchers and red teamers; not a startup operational tool.
+    stars_at_rejection: 20248
+    rejected: 2026-11-08
+  - full_name: dianping/cat
+    reason: Chinese-language enterprise APM tied to Meituan's internal infrastructure; documentation inaccessible to English-speaking founders.
+    stars_at_rejection: 18934
+    rejected: 2026-11-08
+  - full_name: akveo/eva-icons
+    reason: Last push March 2023, over 3 years ago; project is effectively unmaintained.
+    stars_at_rejection: 8814
+    rejected: 2026-11-08
+  - full_name: prasadgujar/low-level-design-primer
+    reason: Explicitly an interview preparation resource for system design rounds, not founder-operational content.
+    stars_at_rejection: 7978
+    rejected: 2026-11-08
+  - full_name: zortos293/Lichii
+    reason: Nintendo Switch 2 emulator; no startup relevance.
+    stars_at_rejection: 6446
+    rejected: 2026-11-08
+  - full_name: Jakeschincariol/day-trader-skill
+    reason: Personal day trading toolkit for retail traders; no startup-building relevance.
+    stars_at_rejection: 6100
+    rejected: 2026-11-08
+  - full_name: simbasjungles/free-my-tv
+    reason: Consumer smart TV launcher app; no startup relevance.
+    stars_at_rejection: 6072
+    rejected: 2026-11-08
+  - full_name: zubair-trabzada/ai-marketing-claude
+    reason: Never updated after its creation date; pushed_at equals created_at, indicating a one-time dump with no ongoing maintenance.
+    stars_at_rejection: 2872
+    rejected: 2026-11-08
+  - full_name: Combodo/iTop
+    reason: ITSM and CMDB tool designed for internal IT departments, not customer-facing support; too enterprise-heavy for the target audience.
+    stars_at_rejection: 1214
+    rejected: 2026-11-08
+  - full_name: bestpractical/rt
+    reason: Ancient Perl codebase from 2009 with poor deployment ergonomics; better-maintained self-hosted helpdesks already in catalog.
+    stars_at_rejection: 1170
+    rejected: 2026-11-08
+  - full_name: timeoff-management/timeoff-management-application
+    reason: Last pushed March 2024, over 2.5 years ago; appears abandoned for HR tooling that requires active maintenance.
+    stars_at_rejection: 1047
+    rejected: 2026-11-08
+  - full_name: itsdouges/typescript-transformer-handbook
+    reason: Deep-dive into TypeScript compiler transformer internals for tooling authors; not relevant to founders building products.
+    stars_at_rejection: 1020
+    rejected: 2026-11-08
+  - full_name: zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships
+    reason: Student internship job board aimed at applicants, not a founder hiring tool.
+    stars_at_rejection: 964
+    rejected: 2026-11-08
+  - full_name: werkamsus/Lilith
+    reason: Offensive security C++ tool abandoned since April 2020; not founder-relevant.
+    stars_at_rejection: 748
+    rejected: 2026-11-08
+  - full_name: emilepetrone/financial_lessons
+    reason: Personal finance guide for salaried FAANG employees covering 401k and stock options; not startup-building content.
+    stars_at_rejection: 731
+    rejected: 2026-11-08

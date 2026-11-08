@@ -1,5 +1,5 @@
-generated: 2026-11-07
+generated: 2026-11-08
 note: "Curate each entry: move it to repos.yaml with a why_for_founders line and a category, or to
   rejected.yaml with a reason. validate.mjs --strict fails while this list is non-empty."
-overflow: 273
+overflow: 234
 candidates: []
