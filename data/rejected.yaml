@@ -1728,3 +1728,47 @@ rejected:
     reason: Personal finance guide for salaried FAANG employees covering 401k and stock options; not startup-building content.
     stars_at_rejection: 731
     rejected: 2026-11-08
+  - full_name: IBAnimatable/IBAnimatable
+    reason: Last push February 2023 (3+ years ago); iOS UI animation and prototyping library for Interface Builder — abandoned and iOS-specific, not startup-operational.
+    stars_at_rejection: 8636
+    rejected: 2026-11-09
+  - full_name: P1xt/p1xt-guides
+    reason: Self-study programming curriculum covering CS fundamentals, game development and web development — not an operational tool founders adopt while building a company.
+    stars_at_rejection: 7179
+    rejected: 2026-11-09
+  - full_name: igorwojda/android-showcase
+    reason: Android sample application demonstrating Kotlin and architecture best practices; serves as a learning reference, not a tool or library founders directly adopt.
+    stars_at_rejection: 6809
+    rejected: 2026-11-09
+  - full_name: tabixio/tabix
+    reason: Last push January 2023 (nearly 4 years ago); abandoned ClickHouse query UI with no active maintenance.
+    stars_at_rejection: 2296
+    rejected: 2026-11-09
+  - full_name: PavelGrigoryevDS/awesome-data-analysis
+    reason: Data science learning resource covering Python, ML, statistics and interview prep; targets learners and practitioners, not startup founders building products.
+    stars_at_rejection: 2193
+    rejected: 2026-11-09
+  - full_name: chatwoot/chatwoot-mobile-app
+    reason: Mobile companion app to chatwoot/chatwoot which is already in the catalog; adds no standalone value as a separate entry.
+    stars_at_rejection: 1087
+    rejected: 2026-11-09
+  - full_name: pH7Software/pH7-Social-Dating-CMS
+    reason: Niche white-label dating site CMS; only relevant to founders explicitly building consumer dating apps, too specialized for the general startup catalog.
+    stars_at_rejection: 1074
+    rejected: 2026-11-09
+  - full_name: Nithur-M/work-from-anywhere
+    reason: Job listing aggregator for employees seeking remote positions, not a founder hiring or operational tool.
+    stars_at_rejection: 954
+    rejected: 2026-11-09
+  - full_name: upupming/new-grad-positions
+    reason: Chinese-language student internship job board for the 2022-23 hiring cycle; abandoned February 2023 and not relevant to founders.
+    stars_at_rejection: 884
+    rejected: 2026-11-09
+  - full_name: derniercri/snatch
+    reason: Last push September 2017 (9 years ago); abandoned Rust download accelerator with no startup relevance.
+    stars_at_rejection: 686
+    rejected: 2026-11-09
+  - full_name: startupdeals/startupdeals
+    reason: Last push July 2024 (over 2 years ago); startup deals collection where offers expire, making a stale list actively misleading.
+    stars_at_rejection: 644
+    rejected: 2026-11-09
