@@ -1772,3 +1772,71 @@ rejected:
     reason: Last push July 2024 (over 2 years ago); startup deals collection where offers expire, making a stale list actively misleading.
     stars_at_rejection: 644
     rejected: 2026-11-09
+  - full_name: apex/up
+    reason: Last push March 2024 (over 2 years ago); serverless AWS deployer appears abandoned.
+    stars_at_rejection: 8792
+    rejected: 2026-11-10
+  - full_name: openshift/origin
+    reason: OpenShift conformance test suite for enterprise Kubernetes; too specialized for small founding teams.
+    stars_at_rejection: 8691
+    rejected: 2026-11-10
+  - full_name: PapirusDevelopmentTeam/papirus-icon-theme
+    reason: Linux desktop icon theme for personal use; not relevant to startup building.
+    stars_at_rejection: 8203
+    rejected: 2026-11-10
+  - full_name: Minireel/HGhub
+    reason: Third-party entertainment video client; not a founder tool.
+    stars_at_rejection: 7921
+    rejected: 2026-11-10
+  - full_name: EduardoPires/EquinoxProject
+    reason: ASP.NET showcase demonstrating DDD and CQRS architecture; sample learning reference, not adoptable software.
+    stars_at_rejection: 6784
+    rejected: 2026-11-10
+  - full_name: singgel/JAVA
+    reason: Chinese repository of Java programming books and algorithm study material; pure learning resource with no startup relevance.
+    stars_at_rejection: 6726
+    rejected: 2026-11-10
+  - full_name: kingcharleslzy-ai/dsh-purge
+    reason: DeepSeek harness community fork tagged for jailbreak and prompt injection; not a legitimate founder tool.
+    stars_at_rejection: 6472
+    rejected: 2026-11-10
+  - full_name: valentderah/totk-pc-recomp
+    reason: Static recompilation of The Legend of Zelda to PC; falls under the excluded game/emulator category.
+    stars_at_rejection: 6342
+    rejected: 2026-11-10
+  - full_name: AlexAnys/awesome-openclaw-usecases-zh
+    reason: Chinese-language OpenClaw automation use-case list targeting mainland workflows; language barrier limits adoption outside the Chinese market.
+    stars_at_rejection: 4454
+    rejected: 2026-11-10
+  - full_name: lorabv/awesome-agile
+    reason: Last push August 2024 (over 2 years ago); agile resource list appears abandoned.
+    stars_at_rejection: 1497
+    rejected: 2026-11-10
+  - full_name: opensupports/opensupports
+    reason: Last push April 2024 (over 2 years ago); helpdesk ticket system appears abandoned.
+    stars_at_rejection: 1038
+    rejected: 2026-11-10
+  - full_name: gavindsouza/awesome-frappe
+    reason: Frappe framework resource list; too narrow for general founder use outside the ERPNext ecosystem.
+    stars_at_rejection: 816
+    rejected: 2026-11-10
+  - full_name: LexPredict/lexpredict-lexnlp
+    reason: Last push May 2024 (over 2 years ago); legal NLP library appears abandoned.
+    stars_at_rejection: 798
+    rejected: 2026-11-10
+  - full_name: esmadrider/deno-tutorial
+    reason: Last push July 2021 (over 5 years ago); Chinese Deno programming tutorial, abandoned and not founder-relevant.
+    stars_at_rejection: 790
+    rejected: 2026-11-10
+  - full_name: uetchy/namae
+    reason: Last push May 2023 (over 3 years ago); project name checker appears abandoned.
+    stars_at_rejection: 715
+    rejected: 2026-11-10
+  - full_name: Startup-Landing/Startup-Landing
+    reason: Last push March 2022 (over 4 years ago); startup landing page templates, abandoned.
+    stars_at_rejection: 674
+    rejected: 2026-11-10
+  - full_name: hyiltiz/vim-plugins-profile
+    reason: Vim plugin profiler with no founder relevance; last push June 2022 (over 4 years ago), abandoned.
+    stars_at_rejection: 627
+    rejected: 2026-11-10
