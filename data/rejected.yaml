@@ -1840,3 +1840,59 @@ rejected:
     reason: Vim plugin profiler with no founder relevance; last push June 2022 (over 4 years ago), abandoned.
     stars_at_rejection: 627
     rejected: 2026-11-10
+  - full_name: peach-mitao/peach
+    reason: Personal media library manager for local video metadata scraping; not a tool founders reach for while building a company.
+    stars_at_rejection: 14889
+    rejected: 2026-11-11
+  - full_name: yihui-dev/awesome-opus5-5-videos
+    reason: Showcase collection of AI-generated videos with prompts; entertainment resource, not a startup tool.
+    stars_at_rejection: 14868
+    rejected: 2026-11-11
+  - full_name: jnMetaCode/superpowers-zh
+    reason: Chinese-language-only localization of the superpowers project; language barrier limits use outside the Chinese market.
+    stars_at_rejection: 8521
+    rejected: 2026-11-11
+  - full_name: kubevela/kubevela
+    reason: Kubernetes application platform requiring existing K8s infrastructure expertise; too complex for a typical early-stage founding team without dedicated DevOps.
+    stars_at_rejection: 7919
+    rejected: 2026-11-11
+  - full_name: rebassjs/rebass
+    reason: Last push July 2023 (over 3 years ago); React component library based on styled-system appears abandoned.
+    stars_at_rejection: 7896
+    rejected: 2026-11-11
+  - full_name: react95-io/React95
+    reason: Windows 95 retro novelty UI library; last push January 2024 (nearly 3 years ago) and not suitable for production startup UI.
+    stars_at_rejection: 7292
+    rejected: 2026-11-11
+  - full_name: SWE-bench/SWE-bench
+    reason: Academic benchmark for evaluating LLMs on GitHub issue resolution; not a tool a founding team adopts for building their product.
+    stars_at_rejection: 6173
+    rejected: 2026-11-11
+  - full_name: JuanCrg90/Clean-Code-Notes
+    reason: Personal reading notes on the Clean Code book; not a curated resource or actionable tool for founders.
+    stars_at_rejection: 6125
+    rejected: 2026-11-11
+  - full_name: byted-technologies/Coldimail
+    reason: Faculty outreach tool for graduate school applicants finding professors; not a startup founder tool.
+    stars_at_rejection: 5949
+    rejected: 2026-11-11
+  - full_name: nishant-Tiwari24/coding-resources
+    reason: CS student month-by-month placement prep roadmap; pure learning resource for interview preparation, not a founder tool.
+    stars_at_rejection: 3592
+    rejected: 2026-11-11
+  - full_name: rust-lang/this-week-in-rust
+    reason: Newsletter data/content repository for the Rust programming community; not a startup tool.
+    stars_at_rejection: 2658
+    rejected: 2026-11-11
+  - full_name: kujian/frontendDaily
+    reason: Chinese-only frontend development blog; language barrier excludes most founders.
+    stars_at_rejection: 2387
+    rejected: 2026-11-11
+  - full_name: Lamiiine/Awesome-daily-list-of-visa-sponsored-jobs
+    reason: Job listing resource for visa-sponsored employment; not a tool for founders building companies.
+    stars_at_rejection: 729
+    rejected: 2026-11-11
+  - full_name: theainerd/MLInterview
+    reason: Last push April 2021 (over 5 years ago); ML interview prep list, abandoned.
+    stars_at_rejection: 540
+    rejected: 2026-11-11
