@@ -1896,3 +1896,71 @@ rejected:
     reason: Last push April 2021 (over 5 years ago); ML interview prep list, abandoned.
     stars_at_rejection: 540
     rejected: 2026-11-11
+  - full_name: lemomo-ai/lemo-opuscar
+    reason: Film-style animation collection for Claude Code; creative entertainment tool, not a startup business or operations tool.
+    stars_at_rejection: 15258
+    rejected: 2026-11-12
+  - full_name: NotRexed/Hookshot
+    reason: Native recompilation of a Nintendo Switch 2 game; game reverse-engineering project, not a founder tool.
+    stars_at_rejection: 8624
+    rejected: 2026-11-12
+  - full_name: anefzaoui/misterdownloadmanager
+    reason: Consumer download manager app (torrents, video downloads); not relevant to running or building a startup.
+    stars_at_rejection: 7752
+    rejected: 2026-11-12
+  - full_name: elastic/eui
+    reason: Elastic's own design system optimized for Kibana/Elasticsearch aesthetics; too specialized for general startup use.
+    stars_at_rejection: 6387
+    rejected: 2026-11-12
+  - full_name: vicoyeh/pointers-for-software-engineers
+    reason: Generic CS learning topic list without startup or business angle; last push June 2024, no active maintenance.
+    stars_at_rejection: 5744
+    rejected: 2026-11-12
+  - full_name: ben1234560/k8s_PaaS
+    reason: Chinese-language-only Kubernetes PaaS tutorial; language barrier excludes most founders.
+    stars_at_rejection: 5471
+    rejected: 2026-11-12
+  - full_name: felipe-augusto/clean-code-javascript
+    reason: Portuguese-language-only Brazilian translation of Clean Code; language barrier limits utility. Last push July 2023.
+    stars_at_rejection: 4923
+    rejected: 2026-11-12
+  - full_name: royeo/awesome-programming-books
+    reason: Chinese-only programming book recommendation list; last push July 2022, abandoned.
+    stars_at_rejection: 4920
+    rejected: 2026-11-12
+  - full_name: phodal/growth-ionic
+    reason: Explicitly deprecated app abandoned since September 2017; over 9 years without updates.
+    stars_at_rejection: 2149
+    rejected: 2026-11-12
+  - full_name: kristijanhusak/laravel-form-builder
+    reason: Laravel-framework-specific form builder package; too narrow for general startup use.
+    stars_at_rejection: 1714
+    rejected: 2026-11-12
+  - full_name: mattmezza/vue-beautiful-chat
+    reason: Frontend-only Vue chat UI widget; lacks backend infrastructure needed for a production customer support tool.
+    stars_at_rejection: 1566
+    rejected: 2026-11-12
+  - full_name: pragmaticivan/guia-do-trabalho-remoto
+    reason: Portuguese-language remote work guide; language barrier limits utility for most founders.
+    stars_at_rejection: 700
+    rejected: 2026-11-12
+  - full_name: Kikobeats/js-mythbusters
+    reason: JavaScript performance optimization handbook; general developer resource without startup or business angle.
+    stars_at_rejection: 636
+    rejected: 2026-11-12
+  - full_name: chaitin/KoalaQA
+    reason: Primarily Chinese-language customer support community tool; description and documentation are in Chinese only.
+    stars_at_rejection: 562
+    rejected: 2026-11-12
+  - full_name: dev-aniketj/awesome-app-ideas
+    reason: Sparse list pushed only twice in January 2023; too thin to provide real value for founders.
+    stars_at_rejection: 361
+    rejected: 2026-11-12
+  - full_name: myinvestpilot/ai-architecture
+    reason: Architecture design notes for a single private investment application; not a generalizable resource for founders.
+    stars_at_rejection: 333
+    rejected: 2026-11-12
+  - full_name: esengine/DeepSeek-Reasonix
+    reason: Archived repository; no longer maintained and should not appear in a curated active-tools list.
+    stars_at_rejection: 36154
+    rejected: 2026-11-12
