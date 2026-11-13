@@ -1964,3 +1964,33 @@ rejected:
     reason: Archived repository; no longer maintained and should not appear in a curated active-tools list.
     stars_at_rejection: 36154
     rejected: 2026-11-12
+  - full_name: huamidev/GestaltX
+    reason: iOS device modification tool for region-code tweaks and jailbreak features; no startup-building
+      value.
+    stars_at_rejection: 7200
+    rejected: 2026-11-13
+  - full_name: basscss/basscss
+    reason: Effectively abandoned (last push 2022-12-30, over 3 years ago) and superseded by the Tailwind
+      CSS utility-first framework.
+    stars_at_rejection: 5898
+    rejected: 2026-11-13
+  - full_name: knative/docs
+    reason: Documentation-only repository for the Knative framework; not a tool or resource founders would
+      adopt directly.
+    stars_at_rejection: 5111
+    rejected: 2026-11-13
+  - full_name: kargnas/damn-my-slow-kt
+    reason: Korean-language tool for filing KT Telecom refund complaints; too regional and niche for general
+      startup use.
+    stars_at_rejection: 646
+    rejected: 2026-11-13
+  - full_name: six2dez/wahh_extras
+    reason: Specialist pentesting supplement with no startup-building value; last updated 2023 and outside
+      curation scope.
+    stars_at_rejection: 570
+    rejected: 2026-11-13
+  - full_name: PNGTRID/AnvilWiki
+    reason: Game wiki template too niche for general startup use; founders need general documentation
+      solutions, not gaming-specific wikis.
+    stars_at_rejection: 226
+    rejected: 2026-11-13
