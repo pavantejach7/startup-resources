@@ -68,7 +68,7 @@ ${list.length ? `<table>
   <th class="c-push"><button data-sort="push">Last push</button></th>
 </tr></thead>
 <tbody>${list.map(row).join('\n')}</tbody>
-</table>` : '<p class="empty">Nothing curated here yet. The daily loop fills it as candidates pass review.</p>'}
+</table>` : '<p class="empty">Nothing curated here yet. The weekly loop fills it as candidates pass review.</p>'}
 <p class="no-match" hidden>No repos in this category match your search.</p>
 </section>`;
 }
@@ -81,7 +81,7 @@ const html = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Startup Growth Repos</title>
-<meta name="description" content="${total} curated, daily-refreshed GitHub repositories for founders: build, market, sell, fund and run a startup, plus new open source worth watching.">
+<meta name="description" content="${total} curated, weekly-refreshed GitHub repositories for founders: build, market, sell, fund and run a startup, plus new open source worth watching.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -217,7 +217,7 @@ tr[hidden]{display:none}
 <body>
 <div class="layout">
 <aside class="rail">
-  <a class="brand" href="#">Startup Growth Repos<small>${fmt(total)} open-source tools and playbooks for founders, refreshed daily</small></a>
+  <a class="brand" href="#">Startup Growth Repos<small>${fmt(total)} open-source tools and playbooks for founders, refreshed weekly</small></a>
   <nav aria-label="Categories">
     ${categories.map((c) => `<a href="#${c.id}" data-nav="${c.id}" data-empty="${byCat.get(c.id).length === 0}"><span>${esc(c.name)}</span><span class="n" data-nav-count>${byCat.get(c.id).length}</span></a>`).join('\n    ')}
   </nav>

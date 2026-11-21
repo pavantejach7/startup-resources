@@ -1994,3 +1994,58 @@ rejected:
       solutions, not gaming-specific wikis.
     stars_at_rejection: 226
     rejected: 2026-11-13
+  - full_name: cskefu/cskefu
+    reason: Archived repository — no longer maintained; archived repos do not belong in the curated
+      list.
+    stars_at_rejection: 2906
+    rejected: 2026-11-21
+  - full_name: RoutineMiku/apkstart
+    reason: Android APK emulator for Windows — emulator/runner tool, not useful for startup founders
+      building a company.
+    stars_at_rejection: 8846
+    rejected: 2026-11-21
+  - full_name: huami1314/GestaltX
+    reason: iOS MobileGestalt parameter editor for device region/feature spoofing — no startup value,
+      same class as the previously rejected GestaltX variant.
+    stars_at_rejection: 8685
+    rejected: 2026-11-21
+  - full_name: spacecloud-io/space-cloud
+    reason: Last pushed July 2024 (over 2 years ago) — abandoned project, superseded by actively
+      maintained alternatives.
+    stars_at_rejection: 4000
+    rejected: 2026-11-21
+  - full_name: danielstjules/jsinspect
+    reason: Last pushed March 2024 (over 2.5 years ago) — abandoned; modern linters and AI code
+      review cover duplicate-detection natively.
+    stars_at_rejection: 3577
+    rejected: 2026-11-21
+  - full_name: readytotouch/readytotouch
+    reason: Job-search list of companies using Go/Rust/Scala — a job-hunting resource for developers,
+      not relevant to founders building a company.
+    stars_at_rejection: 2075
+    rejected: 2026-11-21
+  - full_name: dunky11/react-saas-template
+    reason: Last pushed May 2024 (over 2 years ago) — abandoned React+MUI SaaS template superseded
+      by actively maintained starters.
+    stars_at_rejection: 1959
+    rejected: 2026-11-21
+  - full_name: alyssaxuu/animockup
+    reason: Last pushed July 2022 (over 4 years ago) — abandoned browser mockup tool with no recent
+      activity.
+    stars_at_rejection: 1940
+    rejected: 2026-11-21
+  - full_name: goodseafly/how-to-make-work-pay
+    reason: Chinese-language guide for employees reclaiming wages and benefits — employee-side labor
+      law, not relevant for startup founders.
+    stars_at_rejection: 1357
+    rejected: 2026-11-21
+  - full_name: AIPMAndy/how-to-survive-unemployment
+    reason: Chinese-language layoff survival handbook for workers — not relevant to founders building
+      or running a startup.
+    stars_at_rejection: 596
+    rejected: 2026-11-21
+  - full_name: archlizheng/AIPM-Wiki
+    reason: Chinese-language AI PM interview prep knowledge base — interview/career prep focus, not
+      startup building, and language-limited audience.
+    stars_at_rejection: 530
+    rejected: 2026-11-21

@@ -27,7 +27,7 @@ for (const list of byCat.values()) list.sort((a, b) => b.stars - a.stars);
 const out = [];
 out.push('# Startup Growth Repos');
 out.push('');
-out.push('A curated, daily-refreshed database of the most-starred GitHub repositories that help founders build, market, sell and run a startup from the ground up, plus notable new open source.');
+out.push('A curated, weekly-refreshed database of the most-starred GitHub repositories that help founders build, market, sell and run a startup from the ground up, plus notable new open source.');
 out.push('');
 out.push(`**${fmt(db.repos.length)} repos** across **${categories.length} categories**. Last updated: **${db.updated}**. Source of truth: [\`data/repos.yaml\`](data/repos.yaml).`);
 out.push('');
@@ -90,7 +90,7 @@ for (const c of categories) {
 
 out.push('---');
 out.push('');
-out.push('Stars refresh daily via the GitHub search API; new candidates are curated by a [looprail](https://github.com/saimeda32/looprail) loop (`looprail.yaml`) that adds a one-line "why founders care" and is checked by an independent critic. See [`data/categories.yaml`](data/categories.yaml) for the queries behind each category.');
+out.push('Stars refresh weekly via the GitHub search API; new candidates are curated by a [looprail](https://github.com/saimeda32/looprail) loop (`looprail.yaml`) that adds a one-line "why founders care" and is checked by an independent critic. See [`data/categories.yaml`](data/categories.yaml) for the queries behind each category.');
 out.push('');
 fs.writeFileSync(FILES.readme, out.join('\n'));
 console.log(`README.md rendered: ${db.repos.length} repos, ${recent.length} added this week, ${fresh.length} created in last 6 months, ${movers.length} movers`);

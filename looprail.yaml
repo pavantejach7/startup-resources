@@ -1,10 +1,10 @@
-# Daily curation loop for the startup-growth repo database.
+# Weekly curation loop for the startup-growth repo database.
 #
 # Shape follows looprail's overnight-queue / fix-tests examples: one worker
 # triages, a real command proves the data is consistent, and a critic on a
 # different model reviews the actual diff for lazy or off-target curation.
 #
-#   node scripts/fetch.mjs   # (runs before this loop, in scripts/daily.sh)
+#   node scripts/fetch.mjs   # (runs before this loop, in scripts/weekly.sh)
 #   looprail run             # worker curates -> npm test -> blind critic
 name: curate-startup-repos
 goal: |
@@ -38,8 +38,8 @@ graph:
 
 rails:
   max_iterations: 5
-  max_cost_usd: 8
-  max_wall_minutes: 60
+  max_cost_usd: 12
+  max_wall_minutes: 90
   stall_after: 3
   replan_limit: 1
 
