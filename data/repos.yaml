@@ -17020,7 +17020,8 @@ repos:
       - vercel
     archived: false
     category: devops-self-hosting
-    why_for_founders: "Self-hosted Heroku/Vercel alternative on Kubernetes: deploy any app with git push and built-in preview environments for $0/month."
+    why_for_founders: "Self-hosted Heroku/Vercel alternative on Kubernetes: deploy any app with git push
+      and built-in preview environments for $0/month."
     added: 2026-11-13
     last_checked: 2026-11-13
   - full_name: ivanpaulovich/clean-architecture-manga
@@ -17060,7 +17061,7 @@ repos:
     last_checked: 2026-11-13
   - full_name: mithi/react-philosophies
     url: https://github.com/mithi/react-philosophies
-    description: "\U0001F9D8  Things I think about when I write React code \U0001F9D8"
+    description: 🧘  Things I think about when I write React code 🧘
     stars: 3733
     language: null
     created_at: 2021-09-25
@@ -17072,14 +17073,14 @@ repos:
       - reactjs
     archived: false
     category: engineering-foundations
-    why_for_founders: Distilled React design lessons from real production experience — saves a small team
-      from the most common architecture mistakes.
+    why_for_founders: Distilled React design lessons from real production experience — saves a small
+      team from the most common architecture mistakes.
     added: 2026-11-13
     last_checked: 2026-11-13
   - full_name: TailAdmin/tailadmin-free-tailwind-dashboard-template
     url: https://github.com/TailAdmin/tailadmin-free-tailwind-dashboard-template
-    description: Free and Open-source Tailwind CSS Dashboard Admin Template that comes with all essential
-      dashboard UI components, pages and elements
+    description: Free and Open-source Tailwind CSS Dashboard Admin Template that comes with all
+      essential dashboard UI components, pages and elements
     stars: 2393
     language: HTML
     created_at: 2023-01-24
@@ -17114,8 +17115,8 @@ repos:
     url: https://github.com/appeeky/aso-skills
     description: AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie
       developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent
-      Skills-compatible AI assistant to help with keyword research, metadata optimization, competitor
-      analysis, and app growth.
+      Skills-compatible AI assistant to help with keyword research, metadata optimization,
+      competitor analysis, and app growth.
     stars: 2297
     language: MDX
     created_at: 2026-02-27
@@ -17185,7 +17186,8 @@ repos:
       - tailwindcss
     archived: false
     category: design-ux
-    why_for_founders: "Community-sourced Tailwind component catalog: copy-paste UI blocks covering common patterns before you reach for a paid library."
+    why_for_founders: "Community-sourced Tailwind component catalog: copy-paste UI blocks covering
+      common patterns before you reach for a paid library."
     added: 2026-11-13
     last_checked: 2026-11-13
   - full_name: vinceanalytics/vince
@@ -17241,8 +17243,8 @@ repos:
   - full_name: tegojs/tego
     url: https://github.com/tegojs/tego
     description: Tego is a pluggable Node.js framework for building customizable development platforms.
-      It enables developers to create their own no-code/low-code systems or event-driven applications,
-      while the core focuses on stability and environment adaptability.
+      It enables developers to create their own no-code/low-code systems or event-driven
+      applications, while the core focuses on stability and environment adaptability.
     stars: 1107
     language: TypeScript
     created_at: 2024-10-15
@@ -17270,8 +17272,8 @@ repos:
   - full_name: product-on-purpose/pm-skills
     url: https://github.com/product-on-purpose/pm-skills
     description: "68 plug-and-play, best-practice product management skills for AI agents: 30 Triple
-      Diamond phase + 11 foundation + 12 utility + 15 tool (Foundation Sprint + Design Sprint). Plus 6
-      sub-agents, workflows, 200+ output samples, guides, and CI-enforced contracts. Apache 2.0."
+      Diamond phase + 11 foundation + 12 utility + 15 tool (Foundation Sprint + Design Sprint). Plus
+      6 sub-agents, workflows, 200+ output samples, guides, and CI-enforced contracts. Apache 2.0."
     stars: 803
     language: JavaScript
     created_at: 2026-01-09
@@ -17298,9 +17300,9 @@ repos:
   - full_name: TexasBedouin/vibe-check
     url: https://github.com/TexasBedouin/vibe-check
     description: "By a 12-year product manager who builds 0-to-1: takes a beginner from a vague idea to
-      a buildable plan, then guides the build (GitHub basics, clean-code habits, a verify-and-iterate
-      loop, a checkup for the mess). For Claude Code, Codex, and Antigravity. grill-me is for
-      engineers, vibe-check is for everyone else."
+      a buildable plan, then guides the build (GitHub basics, clean-code habits, a
+      verify-and-iterate loop, a checkup for the mess). For Claude Code, Codex, and Antigravity.
+      grill-me is for engineers, vibe-check is for everyone else."
     stars: 640
     language: HTML
     created_at: 2026-06-05
@@ -17397,8 +17399,8 @@ repos:
       - helpdesk
     archived: false
     category: customer-support
-    why_for_founders: Self-hosted support inbox with live chat and team collaboration — replaces Intercom
-      or Zendesk with a zero-cost open-source stack.
+    why_for_founders: Self-hosted support inbox with live chat and team collaboration — replaces
+      Intercom or Zendesk with a zero-cost open-source stack.
     added: 2026-11-13
     last_checked: 2026-11-13
   - full_name: Gingiris/gingiris-launch
@@ -17433,7 +17435,7 @@ repos:
       - viral-marketing
     archived: false
     category: founder-playbooks
-    why_for_founders: Step-by-step Product Hunt launch playbook from a 30x #1 winner, with real case
-      studies from Manus, Devin and AFFiNE — covers AI product GTM.
+    why_for_founders: "Step-by-step Product Hunt launch playbook from a 30x #1 winner, with real case
+      studies from Manus, Devin and AFFiNE — covers AI product GTM."
     added: 2026-11-13
     last_checked: 2026-11-13

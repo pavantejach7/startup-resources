@@ -74,6 +74,12 @@ Move every entry out of `data/candidates.yaml` into exactly one of:
   during curation - the validator and the critic treat that as gaming.
 - Invent stars, dates or descriptions. Only the fetcher sets those fields.
 - Leave an entry half-moved (present in two files, or in none).
+- Hand-edit `data/repos.yaml`, `data/rejected.yaml` or `data/candidates.yaml`.
+  Always go through `node scripts/triage.mjs` (accept / reject / batch). A
+  hand-written entry once broke the whole file with an unquoted ` #`.
+- Read `data/repos.yaml` in full. It is tens of thousands of lines and burns
+  the budget. `node scripts/triage.mjs list` shows what is pending; grep for a
+  name if you need to check for a duplicate.
 - Create scratch files under `data/` or anywhere else in the repo. Scratch
   files go in `.looprail/` only; anything else trips the scope rail.
 - Touch the `overflow:` number in candidates.yaml. It is informational; the
