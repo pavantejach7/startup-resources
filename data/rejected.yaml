@@ -2049,3 +2049,48 @@ rejected:
       startup building, and language-limited audience.
     stars_at_rejection: 530
     rejected: 2026-11-21
+  - full_name: kgrzybek/sample-dotnet-core-cqrs-api
+    reason: Narrower .NET/C#-specific CQRS code sample; last push Feb 2024, over 2 years ago;
+      kgrzybek/modular-monolith-with-ddd already curated from the same author covering DDD patterns.
+    stars_at_rejection: 3062
+    rejected: 2026-11-21
+  - full_name: chinesehuazhou/python-weekly
+    reason: Chinese Python developer newsletter; language-specific programming content, not a startup
+      tool or founder resource.
+    stars_at_rejection: 1912
+    rejected: 2026-11-21
+  - full_name: LiveDuo/destack
+    reason: Abandoned Next.js page builder; last push Oct 2024, over 2 years ago and no longer
+      maintained.
+    stars_at_rejection: 1835
+    rejected: 2026-11-21
+  - full_name: KatrielMoses/MailAccess
+    reason: Email OSINT and breach detection tool for security researchers and pentesters; not a
+      founder use case for building or growing a company.
+    stars_at_rejection: 1824
+    rejected: 2026-11-21
+  - full_name: mdbootstrap/adminlte-laravel
+    reason: Outdated Laravel 5 and Bootstrap 3 admin template; multiple major framework versions old
+      and not useful for new projects.
+    stars_at_rejection: 1793
+    rejected: 2026-11-21
+  - full_name: Sjamilla/awesome-recruitment
+    reason: Generic recruiter resource list with no startup angle; last push Jan 2024, nearly 3 years
+      ago.
+    stars_at_rejection: 546
+    rejected: 2026-11-21
+  - full_name: vorojar/ai-native-hiring-guide
+    reason: Chinese-language AI-native engineering hiring handbook with no updates since creation;
+      niche scope and language barrier limit usefulness.
+    stars_at_rejection: 483
+    rejected: 2026-11-21
+  - full_name: ahmeabd/italia-corpus
+    reason: Machine-readable Italian legislation corpus; too geographically narrow to be useful for
+      most startup founders.
+    stars_at_rejection: 462
+    rejected: 2026-11-21
+  - full_name: madaan/memprompt
+    reason: Academic GPT-3 memory-prompting research from 2021, last updated April 2023 and superseded
+      by modern LLM memory techniques.
+    stars_at_rejection: 331
+    rejected: 2026-11-21
