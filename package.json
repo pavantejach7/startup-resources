@@ -6,7 +6,9 @@
     "fetch": "node scripts/fetch.mjs",
     "validate": "node scripts/validate.mjs --strict",
     "render": "node scripts/render.mjs && node scripts/render-html.mjs",
-    "test": "node scripts/validate.mjs --strict && node scripts/render.mjs && node scripts/render-html.mjs"
+    "test": "node scripts/validate.mjs --strict && node scripts/render.mjs && node scripts/render-html.mjs",
+    "build:site": "node scripts/build-site.mjs",
+    "test:site": "node --test \"tests/site/*.test.mjs\""
   },
   "keywords": [],
   "author": "",
