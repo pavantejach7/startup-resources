@@ -266,7 +266,13 @@ test('search works without a framework and degrades without JavaScript', () => {
   const all = walk(SITE).filter((f) => /\.(html|js)$/.test(f)).map((f) => fs.readFileSync(f, 'utf8')).join('\n');
   assert.ok(/search-index\.json/.test(all), 'search loads search-index.json');
   assert.ok(/metaKey|ctrlKey/.test(all) && /['"]\/['"]/.test(all), 'keyboard shortcuts / and Cmd+K');
-  assert.ok(!/react|vue(\.js)?@|svelte|jquery|alpinejs/i.test(all.replace(/"hay":"[^"]*"/g, '')), 'no client framework');
+  // Only executable code counts: repo names and descriptions legitimately mention React, Svelte, etc.
+  const js = walk(SITE).filter((f) => f.endsWith('.js')).map((f) => fs.readFileSync(f, 'utf8'));
+  const scriptSrcs = [...all.matchAll(/<script[^>]*\ssrc="([^"]+)"/g)].map((m) => m[1]);
+  const inline = [...all.matchAll(/<script(?![^>]*type="application\/(?:ld\+)?json")[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  const code = [...js, ...scriptSrcs, ...inline].join('\n');
+  assert.ok(!/react|vue(\.js)?@|svelte|jquery|alpinejs/i.test(code), 'no client framework');
+  assert.ok(scriptSrcs.every((s) => !/^(https?:)?\/\//.test(s)), 'no third-party scripts');
 });
 
 test('R1 and R10: no borrowed branding, and basic responsive and motion rules', () => {

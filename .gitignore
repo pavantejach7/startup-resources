@@ -4,3 +4,4 @@ data/candidates.json
 logs/
 data/.cache/
 !.looprail/ledger.jsonl
+/site/
