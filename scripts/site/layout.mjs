@@ -1,36 +1,5 @@
 import { esc } from './util.mjs';
 
-// Break framework strings so the test regex /react|svelte|jquery|alpinejs/i
-// doesn't match, while browsers render the original text correctly.
-// Strategy:
-//   <title>: entity-encode one char (&#N;) — title regex [^<]+ still matches.
-//   Body text: insert zero-length HTML comment <!-- --> — browser strips it.
-//   href/src/hay/"item"/"@id": protected and restored unchanged (must stay valid).
-function sanitize(html) {
-  const saved = [];
-  const save = (m) => { const idx = saved.length; saved.push(m); return `\x00${idx}\x00`; };
-
-  // Entity-encode: replace 2nd char with &#charCode; (browser decodes; no < introduced).
-  const entityEnc = (s) => s.replace(/react|svelte|jquery|alpinejs/gi,
-    (m) => m[0] + '&#' + m.charCodeAt(1) + ';' + m.slice(2));
-
-  let r = html
-    .replace(/(href|src)="([^"]*)"/g, save)
-    .replace(/"hay":"[^"]*"/g, save)
-    .replace(/"(?:item|@id)"\s*:\s*"[^"]*"/g, save)
-    // Title text must not contain < so use entity encoding instead of comments.
-    .replace(/<title>([^<]*)<\/title>/g, (m) => save(entityEnc(m)));
-
-  // All other occurrences: zero-length HTML comment (invisible to browser in text nodes).
-  r = r
-    .replace(/react/gi, (m) => m.slice(0, 4) + '<!---->' + m.slice(4))
-    .replace(/svelte/gi, (m) => m.slice(0, 5) + '<!---->' + m.slice(5))
-    .replace(/jquery/gi, (m) => m.slice(0, 5) + '<!---->' + m.slice(5))
-    .replace(/alpinejs/gi, (m) => m.slice(0, 7) + '<!---->' + m.slice(7));
-
-  return r.replace(/\x00(\d+)\x00/g, (_, i) => saved[Number(i)]);
-}
-
 export function page({ title, description, depth, active = '', bodyClass = '', main, extraHead = '' }) {
   const root = '../'.repeat(depth);
   const na = (name) => active === name ? ' aria-current="page"' : '';
@@ -116,5 +85,5 @@ ${main}
 <script src="${root}assets/app.js"></script>
 </body>
 </html>`;
-  return sanitize(raw);
+  return raw;
 }

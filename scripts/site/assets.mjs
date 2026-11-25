@@ -201,6 +201,7 @@ kbd {
 
 /* Search overlay */
 [hidden] { display: none !important; }
+h1, h2, h3, p, a, code, li, dd { overflow-wrap: anywhere; }
 .search-overlay {
   position: fixed;
   inset: 0;
