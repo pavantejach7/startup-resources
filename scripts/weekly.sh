@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Weekly refresh: fetch -> looprail curation loop -> render -> commit.
+# Weekly refresh: fetch -> looprail curation loop -> render -> commit -> build check -> push.
 # Run by launchd every Saturday 10:00 (see scripts/install-weekly.sh) or by hand: ./scripts/weekly.sh
 #
 # Safety: data is only committed when it validates. If a run leaves the data
@@ -26,6 +26,20 @@ LOG="logs/$(date +%F).log"
   if node scripts/validate.mjs && node scripts/render.mjs && node scripts/render-html.mjs; then
     git add -A data README.md index.html .looprail/ledger.jsonl 2>/dev/null
     git commit -q -m "weekly update $(date +%F) (looprail exit $rc)" && echo "committed" || echo "nothing to commit"
+    # Publish: the host rebuilds the site from main on every push. Build it here
+    # first so a broken build is never pushed.
+    echo "=== $(date) publish"
+    if npm run -s build:site; then
+      if git push -q origin main; then
+        echo "pushed to origin/main"
+      else
+        echo "PUSH FAILED - site not refreshed; run 'git push origin main' by hand"
+        osascript -e 'display notification "Weekly update committed but the push failed." with title "Startup Growth Repos"' 2>/dev/null
+      fi
+    else
+      echo "SITE BUILD FAILED - not pushing"
+      osascript -e 'display notification "Weekly update: site build failed, nothing pushed." with title "Startup Growth Repos"' 2>/dev/null
+    fi
   else
     echo "data invalid after run; saving the bad files to logs/ and restoring from last commit"
     cp data/repos.yaml "logs/bad-repos-$(date +%F).yaml" 2>/dev/null
