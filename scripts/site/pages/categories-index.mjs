@@ -18,9 +18,10 @@ export function buildCategoriesIndex(model) {
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, 40);
 
-  const catGrid = categories.map((c) => {
+  const catGrid = categories.map((c, i) => {
     const count = catCounts[c.id] || 0;
     return `<a href="${esc(c.id)}/" class="cat-card cat-card-full">
+  <span class="cat-idx" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
   <strong>${esc(c.name)}</strong>
   <p class="cat-desc">${esc(c.description)}</p>
   <span class="cat-count">${count} repos</span>
@@ -33,13 +34,14 @@ export function buildCategoriesIndex(model) {
 
   const main = `<div class="page-wrap">
   <div class="page-hdr">
+    <p class="page-eyebrow">Founder jobs</p>
     <h1>Categories</h1>
     <p class="page-desc">Repos organized by founder job – not technology. ${categories.length} categories covering every stage from idea to scale.</p>
   </div>
-  <div class="category-grid cat-index-grid">
+  <div class="category-grid cat-index-grid stagger">
     ${catGrid}
   </div>
-  <section class="home-section" style="padding-left:0;padding-right:0;margin-top:3rem;">
+  <section class="home-section tags-section reveal">
     <h2>Common tags (top 40)</h2>
     <ul class="tag-list">
       ${tagCloud}

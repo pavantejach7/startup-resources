@@ -17,11 +17,12 @@ export function buildCategoryPage(cat, model) {
 
   const reposHtml = catRepos.length === 0
     ? `<p class="page-desc">No repos in this category yet. <a href="../../repos/">Browse all repos</a>.</p>`
-    : `<div class="repo-grid">${catRepos.map((r) => repoCard(r, fromPath, buildDate)).join('\n')}</div>`;
+    : `<div class="repo-grid stagger">${catRepos.map((r) => repoCard(r, fromPath, buildDate)).join('\n')}</div>`;
 
   const main = `<div class="page-wrap">
   ${bc}
   <div class="page-hdr">
+    <p class="page-eyebrow">Category</p>
     <h1>${esc(cat.name)}</h1>
     <p class="page-desc">${esc(cat.description)}</p>
     <p class="page-desc">${fmtInt(catRepos.length)} repo${catRepos.length === 1 ? '' : 's'} in this category.</p>

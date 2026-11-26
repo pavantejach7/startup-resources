@@ -1,13 +1,17 @@
 import { page } from '../layout.mjs';
 
 export function buildNotFound(model) {
-  const main = `<div class="notfound-wrap">
-  <h1>404</h1>
-  <p>Page not found.</p>
-  <p>
-    <a href="index.html">Go home</a> &middot;
-    <a href="repos/">Browse all repos</a>
-  </p>
+  const main = `<div class="notfound-wrap hero">
+  <div class="hero-bg" aria-hidden="true"><div class="hero-grid"></div><div class="hero-orb hero-orb-a"></div><div class="hero-orb hero-orb-b"></div></div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow"><span class="live-dot live-dot-bad" aria-hidden="true"></span>Signal lost</p>
+    <h1><span class="grad">404</span></h1>
+    <p class="hero-sub">Page not found. It may have moved, or the link was mistyped.</p>
+    <p class="nf-actions">
+      <a href="index.html" class="btn btn-primary">Go home</a>
+      <a href="repos/" class="btn btn-outline">Browse all repos</a>
+    </p>
+  </div>
 </div>`;
 
   return page({

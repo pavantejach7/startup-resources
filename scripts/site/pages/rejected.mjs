@@ -17,10 +17,11 @@ export function buildRejected(model) {
 
   const main = `<div class="page-wrap">
   <div class="page-hdr">
+    <p class="page-eyebrow">Transparency log</p>
     <h1>Rejection Log (${fmtInt(rejected.length)})</h1>
     <p class="page-desc">Every repo our curator or critic reviewed and declined to curate, with the reason. We publish this so the bar is transparent.</p>
   </div>
-  <p>Rejections happen when a repo is not focused enough on founder-specific use cases, is archived/stale beyond our threshold, is a learning resource rather than a tool, or is geographically or linguistically too narrow. <a href="../scoring/">See our scoring system</a>.</p>
+  <p class="page-lead">Rejections happen when a repo is not focused enough on founder-specific use cases, is archived/stale beyond our threshold, is a learning resource rather than a tool, or is geographically or linguistically too narrow. <a href="../scoring/">See our scoring system</a>.</p>
   <input type="search" id="rejection-filter" class="filter-input" placeholder="Filter by name or reason&hellip;" aria-label="Filter rejections">
   <div id="rejection-list" class="rejection-list">
     ${items}

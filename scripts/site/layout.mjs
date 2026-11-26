@@ -13,13 +13,14 @@ export function page({ title, description, depth, active = '', bodyClass = '', m
 <meta name="description" content="${esc(description)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="${root}assets/styles.css">
+<script>document.documentElement.classList.add('js');</script>
 ${extraHead}</head>
 <body${bodyClass ? ` class="${esc(bodyClass)}"` : ''}>
 <header class="site-header">
   <div class="header-inner">
-    <a href="${root}index.html" class="brand">Startup Growth Repos</a>
+    <a href="${root}index.html" class="brand"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5 20.2 7.2v9.6L12 21.5 3.8 16.800V7.2z"/><path d="M12 8v8M8.5 10l3.500-2 3.500 2" stroke-linecap="round"/></svg><span>Startup Growth Repos</span></a>
     <nav class="nav-links" aria-label="Main navigation">
       <a href="${root}repos/"${na('repos')}>Repos</a>
       <a href="${root}categories/"${na('categories')}>Categories</a>
@@ -27,10 +28,12 @@ ${extraHead}</head>
       <a href="${root}trending/"${na('trending')}>Trending</a>
       <a href="${root}rejected/"${na('rejected')}>Rejected</a>
     </nav>
+    <div class="header-tools">
     <button class="search-trigger" aria-label="Open search" type="button">
-      Search <kbd aria-label="slash key">/</kbd>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.500 4.500"/></svg><span>Search</span> <kbd aria-label="slash key">/</kbd>
     </button>
-    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">◑</button>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    </div>
   </div>
 </header>
 <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search repos" hidden>

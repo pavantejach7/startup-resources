@@ -21,10 +21,10 @@ export function buildTrending(model) {
       .sort((a, b) => b.gain7d - a.gain7d || a.full_name.localeCompare(b.full_name));
 
     const listHtml = trendingRepos.length > 0
-      ? `<ol class="trending-list">
+      ? `<ol class="trending-list trending-full stagger">
     ${trendingRepos.map((r, i) => `<li class="trending-item">
-      <a href="../repos/${r.slug}/">
-        <span class="trending-rank">${i + 1}</span>
+      <a href="../repos/${r.slug}/" style="--w:${Math.max(2, Math.round((r.gain7d / trendingRepos[0].gain7d) * 100))}%">
+        <span class="trending-rank">${String(i + 1).padStart(2, '0')}</span>
         <span class="trending-name">${esc(r.full_name)}</span>
         <span class="trending-stars">${esc(fmtInt(r.stars))} total</span>
         <span class="trending-gain">+${fmtInt(r.gain7d)} &#9733; this week</span>
@@ -35,6 +35,7 @@ export function buildTrending(model) {
 
     main = `<div class="page-wrap">
   <div class="page-hdr">
+    <p class="page-eyebrow">Momentum</p>
     <h1>Trending This Week</h1>
     <p class="page-desc">Repos ranked by star gain in the 7 days before the last build. Based on ${snapshotDateCount} snapshots.</p>
   </div>

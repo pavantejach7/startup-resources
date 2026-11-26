@@ -22,6 +22,40 @@ A curated, weekly-refreshed database of the most-starred GitHub repositories tha
 - [Design, UI & UX](#design-ux) (59)
 - [New & trending open source](#new-open-source) (25)
 
+## How this repository works
+
+| Path | What it is |
+|---|---|
+| `data/repos.yaml` | The curated list: every accepted repo with its category, tags and a one-line reason a founder would use it |
+| `data/rejected.yaml` | Repos that were reviewed and turned down, each with the reason |
+| `data/categories.yaml` | The founder-job categories and the GitHub searches behind them |
+| `data/stars-history.csv` | Weekly star snapshots, used for the trending figures |
+| `scripts/` | Fetch, validate and render scripts, plus the static site generator in `scripts/site/` |
+| `CURATION.md` | The rules a repo must meet to be accepted |
+| `SITE_SPEC.md` | The specification the website was built against |
+
+This README and the website are generated from the data files, so edit the data, not the output.
+
+### Run it locally
+
+Requires Node.js 22 or newer.
+
+```bash
+npm install
+npm run build:site   # writes the website to site/
+npm run test:site    # acceptance tests for the generated site
+npm run validate     # checks the data files
+npm run render       # regenerates this README
+```
+
+Serve the built site with any static file server, for example `python3 -m http.server 4173`, then open `http://localhost:4173/site/`.
+
+### Weekly update
+
+`scripts/weekly.sh` refreshes star counts, runs the curation loop on new candidates, validates the result and commits it. `npm run fetch` reads a GitHub token from the `GH_TOKEN` or `GITHUB_TOKEN` environment variable; no token is stored in this repository.
+
+All listed repositories belong to their respective authors. This project links to them and does not host their code.
+
 ## Added this week
 
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) (53,721 ★, AI & LLM tooling) - Single desktop client for 20+ AI models with native MCP and RAG — test providers side-by-side before committing to one API bill.

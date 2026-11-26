@@ -9,8 +9,9 @@ export function buildReposIndex(model) {
 
   const main = `<div class="page-wrap">
   <div class="page-hdr">
+    <p class="page-eyebrow">Directory</p>
     <h1>All Repos (${fmtInt(repos.length)})</h1>
-    <p class="page-desc">Every curated repository, scored and reviewed for startup founders. No-JS: all cards shown below in score order.</p>
+    <p class="page-desc">Every curated repository, scored and reviewed for startup founders. Filter by founder job or freshness, or re-sort the list.</p>
   </div>
   <div class="controls-bar">
     <select id="filter-category" aria-label="Filter by category">

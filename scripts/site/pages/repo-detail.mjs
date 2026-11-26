@@ -30,24 +30,28 @@ export function buildRepoDetail(repo, model) {
     Slow: 'badge-slow', Stale: 'badge-stale', Archived: 'badge-archived',
   }[repo.badge] || 'badge-stale';
 
-  const scoreBlock = `<div class="score-block">
-  <span class="score-main" title="Overall score">${repo.score}</span>
+  const scoreBlock = `<div class="score-block reveal">
+  <div class="score-total"><span class="score-main" title="Overall score">${repo.score}</span><span class="score-of">/ 100</span></div>
   <div class="score-parts">
     <div class="score-part">
-      <span class="score-part-val">${repo.score_parts.freshness}</span>
       <span class="score-part-name">Freshness</span>
+      <span class="score-part-val">${repo.score_parts.freshness}<small> / 35</small></span>
+      <span class="score-bar" aria-hidden="true"><span style="--v:${Math.max(0, Math.min(1, repo.score_parts.freshness / 35)).toFixed(3)}"></span></span>
     </div>
     <div class="score-part">
-      <span class="score-part-val">${repo.score_parts.popularity}</span>
       <span class="score-part-name">Popularity</span>
+      <span class="score-part-val">${repo.score_parts.popularity}<small> / 30</small></span>
+      <span class="score-bar" aria-hidden="true"><span style="--v:${Math.max(0, Math.min(1, repo.score_parts.popularity / 30)).toFixed(3)}"></span></span>
     </div>
     <div class="score-part">
-      <span class="score-part-val">${repo.score_parts.momentum}</span>
       <span class="score-part-name">Momentum</span>
+      <span class="score-part-val">${repo.score_parts.momentum}<small> / 20</small></span>
+      <span class="score-bar" aria-hidden="true"><span style="--v:${Math.max(0, Math.min(1, repo.score_parts.momentum / 20)).toFixed(3)}"></span></span>
     </div>
     <div class="score-part">
-      <span class="score-part-val">${repo.score_parts.completeness}</span>
       <span class="score-part-name">Completeness</span>
+      <span class="score-part-val">${repo.score_parts.completeness}<small> / 15</small></span>
+      <span class="score-bar" aria-hidden="true"><span style="--v:${Math.max(0, Math.min(1, repo.score_parts.completeness / 15)).toFixed(3)}"></span></span>
     </div>
   </div>
   <span class="badge ${badgeClass}">${repo.badge}</span>
@@ -83,9 +87,9 @@ export function buildRepoDetail(repo, model) {
   const topicsHtml = tagList(repo.topics, 'Topics');
   const tagsHtml = tagList(repo.tags, 'Tags');
 
-  const moreSection = moreRepos.length > 0 ? `<section class="more-repos">
+  const moreSection = moreRepos.length > 0 ? `<section class="more-repos reveal">
   <h2>More for this job</h2>
-  <div class="repo-grid">
+  <div class="repo-grid stagger">
     ${moreRepos.map((r) => repoCard(r, fromPath, buildDate)).join('\n    ')}
   </div>
 </section>` : '';
@@ -105,6 +109,7 @@ export function buildRepoDetail(repo, model) {
   const main = `<div class="page-wrap">
   ${bc}
   <div class="page-hdr">
+    <p class="page-eyebrow">Repository</p>
     <h1>${esc(repo.full_name.split('/')[1])}</h1>
     <p class="mono-text">${esc(repo.full_name)}</p>
   </div>
@@ -112,12 +117,12 @@ export function buildRepoDetail(repo, model) {
   ${repo.description ? `<p class="repo-gh-desc">${esc(repo.description)}</p>` : ''}
   ${scoreBlock}
   ${metaGrid}
-  ${topicsHtml ? `<div style="margin:1rem 0"><strong style="display:block;margin-bottom:0.5rem;font-size:0.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em">Topics</strong>${topicsHtml}</div>` : ''}
-  ${tagsHtml ? `<div style="margin:1rem 0"><strong style="display:block;margin-bottom:0.5rem;font-size:0.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em">Tags</strong>${tagsHtml}</div>` : ''}
-  <div style="margin:2rem 0 1rem">
-    <a href="https://github.com/${esc(repo.full_name)}" target="_blank" rel="noopener" class="btn btn-primary">View on GitHub</a>
+  ${topicsHtml ? `<div class="meta-block"><strong class="meta-heading">Topics</strong>${topicsHtml}</div>` : ''}
+  ${tagsHtml ? `<div class="meta-block"><strong class="meta-heading">Tags</strong>${tagsHtml}</div>` : ''}
+  <div class="repo-cta">
+    <a href="https://github.com/${esc(repo.full_name)}" target="_blank" rel="noopener" class="btn btn-primary">View on GitHub <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
   </div>
-  <p style="font-size:0.8rem;color:var(--muted)">Reviewed: passed curator and independent critic review.</p>
+  <p class="review-note"><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.500 4.500L19 7.5"/></svg>Reviewed: passed curator and independent critic review.</p>
   ${moreSection}
 </div>
 <script type="application/json">{"hay":${JSON.stringify(repo.why_for_founders)}}</script>`;

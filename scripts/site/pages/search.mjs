@@ -3,6 +3,7 @@ import { page } from '../layout.mjs';
 export function buildSearch(model) {
   const main = `<div class="page-wrap">
   <div class="page-hdr">
+    <p class="page-eyebrow">Search</p>
     <h1>Search</h1>
     <p class="page-desc">Find open-source tools by name, category, description or tags.</p>
   </div>

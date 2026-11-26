@@ -6,6 +6,7 @@ export function buildAbout(model) {
 
   const main = `<div class="page-wrap info-section">
   <div class="page-hdr">
+    <p class="page-eyebrow">About</p>
     <h1>About Startup Growth Repos</h1>
     <p class="page-desc">What this is, who it&rsquo;s for, and how it works.</p>
   </div>
@@ -18,7 +19,7 @@ export function buildAbout(model) {
   <p>Solo founders, early-stage teams and indie hackers who want the right tool for the job without spending an afternoon on GitHub search. Categories map to founder jobs (marketing, fundraising, product, engineering) rather than technology stacks.</p>
 
   <h2>How the weekly pipeline works</h2>
-  <ol style="line-height:2;padding-left:1.25rem">
+  <ol class="pipeline stagger">
     <li><strong>Fetch</strong> &mdash; a cron job queries GitHub&rsquo;s search API for each category&rsquo;s queries and writes new repos into <code>candidates.yaml</code>.</li>
     <li><strong>Curator</strong> &mdash; a human (or an LLM acting as curator) reviews each candidate against the criteria: is it a tool a founder would use, is it actively maintained, does it fit the category?</li>
     <li><strong>Validator</strong> &mdash; a strict schema check runs on <code>repos.yaml</code> to catch missing fields, stale data and duplicate entries.</li>

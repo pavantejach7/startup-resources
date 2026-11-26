@@ -5,3 +5,4 @@ logs/
 data/.cache/
 !.looprail/ledger.jsonl
 /site/
+infyva-youtube-frames/
