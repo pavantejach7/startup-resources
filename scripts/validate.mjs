@@ -4,6 +4,7 @@ import { loadCategories, loadRepos, loadCandidates, loadRejected } from './lib.m
 
 const strict = process.argv.includes('--strict');
 const errors = [];
+const warnings = [];
 const categories = loadCategories();
 const catIds = new Set(categories.map((c) => c.id));
 const db = loadRepos();
@@ -30,7 +31,10 @@ for (const r of db.repos || []) {
     errors.push(`${tag}: why_for_founders restates the description; say what a founder gets from it`);
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(r.added || '')) errors.push(`${tag}: missing added date`);
-  if (r.archived) errors.push(`${tag}: archived repos do not belong in the curated list`);
+  // Repos already curated stay listed when they are archived upstream (the list never drops
+  // entries); the site badges them Archived and scores freshness 0. New candidates that are
+  // archived are still rejected by the curation rules.
+  if (r.archived) warnings.push(`${tag}: archived upstream (kept, shown with the Archived badge)`);
 }
 
 const rejected = loadRejected();
@@ -44,6 +48,7 @@ const cand = loadCandidates();
 const pending = (cand.candidates || []).length;
 if (strict && pending > 0) errors.push(`${pending} candidate(s) still untriaged in data/candidates.yaml`);
 
+for (const w of warnings) console.error(`WARN: ${w}`);
 for (const e of errors) console.error(`ERROR: ${e}`);
 console.log(`${db.repos.length} curated, ${(rejected.rejected || []).length} rejected, ${pending} pending candidates, ${errors.length} error(s)`);
 process.exit(errors.length ? 1 : 0);
