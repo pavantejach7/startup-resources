@@ -1,51 +1,90 @@
-generated: 2026-11-28
+generated: 2026-12-26
 note: "Curate each entry: move it to repos.yaml with a why_for_founders line and a category, or to
   rejected.yaml with a reason. validate.mjs --strict fails while this list is non-empty."
-overflow: 48
+overflow: 74
 candidates:
-  - full_name: DuarteSantos8/openGym
-    url: https://github.com/DuarteSantos8/openGym
-    description: Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and
-      as an Android APK. Plan routines, log workouts, see which muscles are trained, import from
-      Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.
-    stars: 24538
-    language: JavaScript
-    created_at: 2026-07-18
-    pushed_at: 2026-11-27
+  - full_name: garrytan/gstack
+    url: https://github.com/garrytan/gstack
+    description: "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs
+      that carry their own evidence, for Claude Code and other coding agents."
+    stars: 145907
+    language: TypeScript
+    created_at: 2026-03-11
+    pushed_at: 2026-12-26
     topics:
-      - apple-watch
-      - bodyweight
-      - docker
-      - fitness
-      - fitness-tracker
-      - gym
-      - health
-      - ios
-      - mcp
-      - nodejs
-      - passkeys
-      - progressive-web-applications
-      - pwa
-      - react
-      - self-hosted
-      - self-hosting
-      - vite
-      - webauthn
-      - weightlifting
-      - workout-tracker
+      - agent-skills
+      - ai-agents
+      - claude-code
+      - code-review
+      - codex
     archived: false
-    suggested_category: new-open-source
+    suggested_category: ai-for-startups
     also_matched: []
-    first_seen: 2026-11-28
+    first_seen: 2026-12-26
+  - full_name: KnowifyLab/Understand-Anything
+    url: https://github.com/KnowifyLab/Understand-Anything
+    description: Graphs that teach > graphs that impress. Turn any code into an interactive knowledge
+      graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor,
+      Copilot, Gemini CLI, and more.
+    stars: 97767
+    language: TypeScript
+    created_at: 2026-03-15
+    pushed_at: 2026-12-23
+    topics:
+      - antigravity-skills
+      - business-knowledge
+      - claude-code
+      - claude-skills
+      - codebase-analysis
+      - codex
+      - codex-skills
+      - developer-tools-ai-agent
+      - gemini-cli-skills
+      - karpathy-llm-wiki
+      - knowledge-base
+      - knowledge-graph
+      - memory
+      - opencode-skills
+      - pi-agent
+      - understandcode
+      - vibe-coding
+    archived: false
+    suggested_category: customer-support
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: blader/humanizer
+    url: https://github.com/blader/humanizer
+    description: Agent skill that removes signs of AI-generated writing from text
+    stars: 84651
+    language: Python
+    created_at: 2026-01-18
+    pushed_at: 2026-12-24
+    topics:
+      - agent-skills
+      - ai-humanizer
+      - ai-writing
+      - chatgpt
+      - claude
+      - claude-code
+      - codex
+      - cursor
+      - humanize-ai-text
+      - humanizer
+      - llm
+      - prompt-engineering
+      - writing-tools
+    archived: false
+    suggested_category: ai-for-startups
+    also_matched: []
+    first_seen: 2026-12-26
   - full_name: BaaRai/ARTEX
     url: https://github.com/BaaRai/ARTEX
-    description: "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted,
-      model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX,
-      AGPL-3.0."
-    stars: 24394
+    description: "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic,
+      evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+    stars: 53600
     language: Go
     created_at: 2026-10-08
-    pushed_at: 2026-11-28
+    pushed_at: 2026-12-26
     topics:
       - ai
       - ai-agents
@@ -71,56 +110,150 @@ candidates:
     suggested_category: new-open-source
     also_matched: []
     first_seen: 2026-11-28
-  - full_name: Marvisak/VIctory
-    url: https://github.com/Marvisak/VIctory
-    description: An attempt at running GTA VI on PC
-    stars: 14095
+  - full_name: LibreChat-AI/LibreChat
+    url: https://github.com/LibreChat-AI/LibreChat
+    description: The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini,
+      DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code
+      Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat,
+      Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
+    stars: 48625
+    language: TypeScript
+    created_at: 2023-02-12
+    pushed_at: 2026-12-26
+    topics:
+      - agentic-ai
+      - ai
+      - ai-agents
+      - anthropic
+      - artificial-intelligence
+      - claude
+      - deepseek
+      - gemini
+      - generative-ai
+      - librechat
+      - llm
+      - llm-ui
+      - mcp
+      - mcp-client
+      - multi-agent
+      - ollama
+      - openai
+      - rag
+      - self-hosted
+      - skills
+    archived: false
+    suggested_category: devops-self-hosting
+    also_matched:
+      - ai-for-startups
+    first_seen: 2026-12-26
+  - full_name: walidboulanouar/freefall
+    url: https://github.com/walidboulanouar/freefall
+    description: "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen
+      agent for macOS that works with any model."
+    stars: 44303
+    language: Python
+    created_at: 2026-12-15
+    pushed_at: 2026-12-26
+    topics:
+      - ai-agent
+      - claude
+      - computer-use
+      - desktop-agent
+      - gemini
+      - linux
+      - llm
+      - macos
+      - mcp
+      - open-source
+      - openai
+      - screen-agent
+      - skydive-alternative
+      - swift
+      - swiftui
+      - voice-assistant
+      - voice-control
+      - windows
+    archived: false
+    suggested_category: new-open-source
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: wrong-nebula/sculta
+    url: https://github.com/wrong-nebula/sculta
+    description: "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to
+      headless Blender: B-rep modeling, CLI, and MCP server"
+    stars: 39356
     language: Rust
-    created_at: 2026-11-23
-    pushed_at: 2026-11-25
+    created_at: 2026-12-02
+    pushed_at: 2026-12-25
+    topics:
+      - 3d
+      - 3mf
+      - ai-agents
+      - cad
+      - gltf
+      - mcp
+      - rust
+      - step
+    archived: false
+    suggested_category: new-open-source
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: Ray-lea/Argus
+    url: https://github.com/Ray-lea/Argus
+    description: 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+    stars: 38498
+    language: Rust
+    created_at: 2026-10-12
+    pushed_at: 2026-12-26
+    topics:
+      - gpui
+      - process-manager
+      - rust
+      - system-monitor
+      - task-manager
+      - windows
+      - windows-11
+    archived: false
+    suggested_category: new-open-source
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: anthropics/rattle
+    url: https://github.com/anthropics/rattle
+    description: ""
+    stars: 33480
+    language: Rust
+    created_at: 2026-12-17
+    pushed_at: 2026-12-17
     topics: []
     archived: false
     suggested_category: new-open-source
     also_matched: []
-    first_seen: 2026-11-28
-  - full_name: xcl-dev/xcl
-    url: https://github.com/xcl-dev/xcl
-    description: Xbox Series compatibility layer for Windows - runs console game code natively,
-      reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
-    stars: 8794
-    language: Rust
-    created_at: 2026-11-20
-    pushed_at: 2026-11-28
-    topics:
-      - d3d12
-      - gdk
-      - rdna2
-      - xbox
-    archived: false
-    suggested_category: new-open-source
-    also_matched: []
-    first_seen: 2026-11-28
+    first_seen: 2026-12-26
   - full_name: ersinkoc/phonebox
     url: https://github.com/ersinkoc/phonebox
-    description: Turn an old Android phone into a customizable desk panel and touch control deck for
-      Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and
-      automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
-    stars: 8168
+    description: "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux
+      and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions,
+      media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account,
+      no cloud."
+    stars: 19943
     language: JavaScript
     created_at: 2026-11-07
-    pushed_at: 2026-11-28
+    pushed_at: 2026-12-26
     topics:
+      - ai-coding
       - android
       - claude-code
       - codex
+      - control-deck
       - dashboard
       - desk-panel
       - dotnet
       - home-assistant
       - linux
       - macos
+      - mqtt
       - old-phone
-      - smart-stack
+      - self-hosted
       - stream-deck
       - system-monitor
       - tailscale
@@ -128,72 +261,577 @@ candidates:
       - widgets
       - windows
     archived: false
-    suggested_category: new-open-source
-    also_matched: []
+    suggested_category: data-analytics
+    also_matched:
+      - ai-for-startups
+      - new-open-source
     first_seen: 2026-11-28
-  - full_name: agent-of-empires/agent-of-empires
-    url: https://github.com/agent-of-empires/agent-of-empires
-    description: Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on
-      mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid
-      Coding.
-    stars: 5077
-    language: Rust
-    created_at: 2026-01-09
-    pushed_at: 2026-11-28
+  - full_name: botpress/botpress
+    url: https://github.com/botpress/botpress
+    description: Botpress is the AI agent platform for customer support. This repo holds the
+      integrations, SDK, CLI and plugins.
+    stars: 15036
+    language: TypeScript
+    created_at: 2016-11-16
+    pushed_at: 2026-12-23
     topics:
-      - ai-coding
+      - agent
+      - ai
+      - ai-agents
+      - ai-customer-support
+      - botpress
+      - chatgpt
+      - customer-service
+      - customer-support
+      - gpt
+      - helpdesk
+      - human-handoff
+      - llm
+      - openai
+      - prompt
+    archived: false
+    suggested_category: customer-support
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: TencentCloud/Octop
+    url: https://github.com/TencentCloud/Octop
+    description: A smarter, self-hosted AI assistant — multi-user, multi-agent.
+    stars: 14050
+    language: Python
+    created_at: 2026-07-08
+    pushed_at: 2026-12-26
+    topics:
+      - agent
+      - agent-memory
+      - agentic-ai
+      - docker
+      - harness
+      - knowledge-base
+      - local-first
+      - long-term-memory
+      - multi-agent
+      - openclaw
+      - python
+      - self-hosted
+    archived: false
+    suggested_category: customer-support
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: Ryze-AI-Adgent/open-seo-mcp-claude-skills
+    url: https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills
+    description: Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis
+      using the Ryze AI MCP connector.
+    stars: 13170
+    language: Shell
+    created_at: 2026-08-29
+    pushed_at: 2026-12-03
+    topics:
+      - ai-seo
+      - ai-visibility
+      - backlinks
       - claude
       - claude-code
+      - claude-skills
+      - dataforseo
+      - generative-engine-optimization
+      - geo
+      - geo-mcp
+      - keyword-research
+      - llm-seo
+      - mcp
+      - mcp-server
+      - open-source-seo
+      - rank-tracking
+      - seo
+      - seo-audit
+      - seo-mcp
+      - seo-mcp-server
+    archived: false
+    suggested_category: marketing-growth
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: MudBlazor/MudBlazor
+    url: https://github.com/MudBlazor/MudBlazor
+    description: Blazor Component Library based on Material Design principles. Do more with Blazor,
+      utilizing CSS and keeping JavaScript to a bare minimum.
+    stars: 10686
+    language: C#
+    created_at: 2020-08-18
+    pushed_at: 2026-12-26
+    topics:
+      - aspnetcore
+      - blazor
+      - blazor-components
+      - blazor-server
+      - blazor-ui
+      - blazor-web-app
+      - blazor-webassembly
+      - component-library
+      - csharp
+      - datagrid
+      - dotnet
+      - material-design
+      - maui-blazor
+      - mudblazor
+      - ui-components
+      - ui-library
+      - wasm
+      - webassembly
+    archived: false
+    suggested_category: design-ux
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: Ryze-AI-Adgent/marketing-engineering-skills
+    url: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills
+    description: "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai
+      (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude
+      mcp add ryze --transport http https://connector.get-ryze.ai/mcp"
+    stars: 10221
+    language: JavaScript
+    created_at: 2026-01-21
+    pushed_at: 2026-12-23
+    topics:
+      - ai-visibility
+      - claude-code
+      - claude-desktop
+      - claude-marketing-skills
+      - claude-plugin
+      - claude-skills
+      - claude-skills-for-marketing
+      - cursor
+      - geo
+      - google-ads
+      - google-ads-mcp
+      - marketing
+      - marketing-skills
+      - mcp
+      - mcp-server
+      - meta-ads
+      - meta-ads-mcp
+      - seo
+    archived: false
+    suggested_category: marketing-growth
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: dickwu/apple-design-skill
+    url: https://github.com/dickwu/apple-design-skill
+    description: Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri,
+      Electron, React Native. Compatible with Claude Code, Cursor, Codex.
+    stars: 9751
+    language: JavaScript
+    created_at: 2026-02-27
+    pushed_at: 2026-12-23
+    topics:
+      - apple-hig
+      - claude-code
+      - codex
+      - cursor
+      - design-system
+      - electron
+      - flutter
+      - liquid-glass
+      - tauri
+      - ui-ux
+    archived: false
+    suggested_category: design-ux
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: liyupi/codefather
+    url: https://github.com/liyupi/codefather
+    description: 程序员鱼皮的编程宝典 ⭐️
+      2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI
+      Agent开发学习路线等。提供编程入门教程、AI大模型应用开发教程、RAG开发实战、MCP开发教程、Prompt工程指南、LLM应用开发、技术知识分享、学习资源推荐、项目实战教程、热门面试题、求职经验、简历优化、编程自学指南等内容，适用于所有零基础学编程、学习AI开发、转行程序员、计算机专业学生、求职找工作的同学
+      💎 编程学习，就来编程导航！
+    stars: 9305
+    language: TypeScript
+    created_at: 2021-04-20
+    pushed_at: 2026-11-29
+    topics:
+      - ai
+      - ai-agents
+      - algorithm
+      - backend
+      - cpp
+      - frontend
+      - fullstack
+      - golang
+      - interview
+      - java
+      - langchain
+      - llm
+      - mcp
+      - programming
+      - python
+      - rag
+      - roadmap
+      - spring-ai
+      - vibe-coding
+      - vuepress
+    archived: false
+    suggested_category: product-management
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: ever-co/gauzy
+    url: https://github.com/ever-co/gauzy
+    description: Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co
+    stars: 8985
+    language: TypeScript
+    created_at: 2019-06-02
+    pushed_at: 2026-12-25
+    topics:
+      - accounting
+      - billing
+      - bookkeeping
+      - crm
+      - crm-platform
+      - erp
+      - expenses
+      - hr
+      - human-resources
+      - invoices
+      - invoicing
+      - issue-tracker
+      - payroll
+      - productivity
+      - project-management
+      - salary
+      - team-management
+      - time-tracker
+      - time-tracking
+      - timetracking
+    archived: false
+    suggested_category: sales-crm
+    also_matched:
+      - fundraising-finance
+      - legal-hr-ops
+    first_seen: 2026-12-26
+  - full_name: iflytek/astron-agent
+    url: https://github.com/iflytek/astron-agent
+    description: Enterprise-grade, commercial-friendly agentic workflow platform for building
+      next-generation SuperAgents.
+    stars: 8959
+    language: Python
+    created_at: 2025-09-19
+    pushed_at: 2026-12-16
+    topics:
+      - agent
+      - agentic-ai
+      - agentic-workflow
+      - ai
+      - enterprise
+      - enterprise-automation
+      - iflytek-astron
+      - llm
+      - llm-ops
+      - low-code
+      - mcp
+      - multi-agent
+      - next-gen
+      - orchestration
+      - python
+      - rpa
+      - superagent
+      - workflow
+      - workflow-engine
+    archived: false
+    suggested_category: no-code-automation
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: xingkongliang/skills-manager
+    url: https://github.com/xingkongliang/skills-manager
+    description: A lightweight desktop app to manage, sync, and organize AI agent skills across 50+
+      coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+    stars: 8273
+    language: Rust
+    created_at: 2026-03-02
+    pushed_at: 2026-12-25
+    topics:
+      - agent-skills
+      - agent-skills-manager
+      - ai-agents
+      - ai-coding
+      - claude-code
+      - claude-code-skills
+      - claude-skills
       - cli
       - codex
       - cursor
-      - factory-droid-cli
-      - gemini
+      - desktop-app
+      - developer-tools
       - gemini-cli
-      - github-copilot-cli
-      - hermes-agent
-      - llm
-      - mistral-vibe
+      - github-copilot
       - opencode
-      - orchestrator
-      - pi
-      - terminal
-      - tmux
-      - vibe
-      - vibe-coding
+      - rust
+      - skills-management
+      - skills-manager
+      - tauri
     archived: false
     suggested_category: ai-for-startups
     also_matched: []
-    first_seen: 2026-11-28
-  - full_name: zhukunpenglinyutong/desktop-cc-gui
-    url: https://github.com/zhukunpenglinyutong/desktop-cc-gui
-    description: Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode,
-      DeepSeek Harness and more in one GUI.
-    stars: 4634
+    first_seen: 2026-12-26
+  - full_name: bilalgursen/liquid-glass
+    url: https://github.com/bilalgursen/liquid-glass
+    description: "Open-source glass controls for React: every button, switch and slider is a refracting
+      WebGL lens with spring physics."
+    stars: 8159
     language: TypeScript
-    created_at: 2026-02-03
-    pushed_at: 2026-11-26
+    created_at: 2026-10-29
+    pushed_at: 2026-12-25
+    topics:
+      - liquid-glass
+      - react
+      - ui-components
+      - webgl
+    archived: false
+    suggested_category: design-ux
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: WhiteTowerAI/ohmygame
+    url: https://github.com/WhiteTowerAI/ohmygame
+    description: The open-source studio for making games with AI. Your own one-person game studio.
+      Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.
+    stars: 6905
+    language: TypeScript
+    created_at: 2026-08-11
+    pushed_at: 2026-12-26
     topics:
       - ai-coding
-      - claude-code
-      - codex
-      - deepseek-harness
-      - desktop-app
-      - dsh
-      - tauri
-      - vibe-coding
+      - ai-coding-agent
+      - ai-game-design
+      - ai-game-dev
+      - ai-game-development
+      - ai-image
+      - ai-video
+      - canvas
+      - game-ai
+      - game-assets
+      - game-development
+      - gamedev
+      - open-game
+      - open-google-playground
+      - pi-agent
+      - pi-coding-agent-theme
     archived: false
     suggested_category: ai-for-startups
     also_matched: []
-    first_seen: 2026-11-28
+    first_seen: 2026-12-26
+  - full_name: dograh-hq/dograh
+    url: https://github.com/dograh-hq/dograh
+    description: Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem,
+      BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and
+      telephony support.
+    stars: 6472
+    language: Python
+    created_at: 2025-09-09
+    pushed_at: 2026-12-26
+    topics:
+      - ai-calling
+      - asterisk-ari
+      - conversational-ai
+      - inbound-calls
+      - local-llm
+      - no-code
+      - on-prem-voice-agent-platform
+      - open-source
+      - open-source-voice-ai
+      - outbound-calls
+      - pipecat
+      - python
+      - self-hosted
+      - speech-to-speech
+      - speech-to-text
+      - telephony
+      - text-to-speech
+      - vapi-alternative
+      - voice-agents
+      - voice-ai-platform
+    archived: false
+    suggested_category: no-code-automation
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: Appllama/appllama-skills
+    url: https://github.com/Appllama/appllama-skills
+    description: A builder, not just a researcher. Agent skills that turn top-grossing app patterns into
+      native-quality mobile screens.
+    stars: 6472
+    language: null
+    created_at: 2026-08-13
+    pushed_at: 2026-11-21
+    topics:
+      - agent-skills
+      - ai-agents
+      - claude
+      - claude-code
+      - claude-code-skill
+      - claude-skills
+      - codex
+      - codex-skill
+      - cursor
+      - design-system
+      - expo
+      - mcp
+      - mobile-app-development
+      - mobile-design
+      - mobile-ui
+      - model-context-protocol
+      - react-native
+      - skills
+      - ui-design
+    archived: false
+    suggested_category: design-ux
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: INK-Q/agy-fast
+    url: https://github.com/INK-Q/agy-fast
+    description: "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM
+      turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or
+      diffs."
+    stars: 6368
+    language: TypeScript
+    created_at: 2026-11-19
+    pushed_at: 2026-12-26
+    topics:
+      - ai-agent
+      - ai-coding
+      - antigravity
+      - antigravity-cli
+      - antigravity-ide
+      - antigravity-plugins
+      - coding-agent
+      - context-optimization
+      - developer-productivity
+      - developer-tools
+      - gemini
+      - google-antigravity
+      - latency-optimization
+      - mcp
+      - mcp-plugin
+      - mcp-server
+      - model-context-protocol
+      - performance
+      - plugin
+      - token-optimization
+    archived: false
+    suggested_category: ai-for-startups
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: inkeep/openknowledge
+    url: https://github.com/inkeep/openknowledge
+    description: Beautiful, AI-native markdown IDE and LLM wiki
+    stars: 5060
+    language: TypeScript
+    created_at: 2026-06-03
+    pushed_at: 2026-12-26
+    topics:
+      - 2nd-brain
+      - agent-skills
+      - claude
+      - codex
+      - company-brain
+      - docs
+      - knowledge-
+      - knowledge-base
+      - knowledge-management
+      - llm
+      - llm-wiki
+      - llm-wiki-karpathy
+      - markdown
+      - markdown-editor
+      - md
+      - mdx
+      - notes
+      - pkm
+      - second-brain
+      - skills
+    archived: false
+    suggested_category: customer-support
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: tianma-if/edgeever
+    url: https://github.com/tianma-if/edgeever
+    description: AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform
+      sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100%
+      free on Cloudflare or Docker.
+    stars: 4684
+    language: TypeScript
+    created_at: 2026-06-26
+    pushed_at: 2026-12-26
+    topics:
+      - ai-agent
+      - cloudflare
+      - cloudflare-workers
+      - diagrams
+      - docker
+      - evernote
+      - evernote-alternative
+      - knowledge-base
+      - markdown
+      - mcp
+      - mindmap
+      - note-taking
+      - notion-alternative
+      - obsidian
+      - obsidian-alternative
+      - offline-first
+      - pkm
+      - second-brain
+      - self-hosted
+      - web-clipper
+    archived: false
+    suggested_category: customer-support
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: nick-ivanecky/open-product-management
+    url: https://github.com/nick-ivanecky/open-product-management
+    description: A curated list of product management advice for technical people.
+    stars: 4546
+    language: null
+    created_at: 2016-03-22
+    pushed_at: 2024-07-01
+    topics:
+      - management
+      - product
+      - product-hunt
+      - product-leader
+      - product-management
+      - product-manager
+      - product-roadmap
+      - silicon-valley
+    archived: false
+    suggested_category: product-management
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: Motionsites-AI/claude-skill
+    url: https://github.com/Motionsites-AI/claude-skill
+    description: "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie.
+      3 free skills, 32 designs with their full prompts."
+    stars: 4187
+    language: JavaScript
+    created_at: 2026-10-26
+    pushed_at: 2026-12-26
+    topics:
+      - 3d
+      - agent-skill
+      - cinematic
+      - claude-code
+      - claude-skill
+      - landing-page
+      - motionsites
+      - scroll-animation
+      - scrollytelling
+      - web-design
+    archived: false
+    suggested_category: marketing-growth
+    also_matched: []
+    first_seen: 2026-12-26
   - full_name: rafaelfgx/Architecture
     url: https://github.com/rafaelfgx/Architecture
     description: .NET, Angular, Clean Architecture, Clean Code, SOLID, KISS, DRY, Mediator Pattern,
       Folder-by-Feature Structure
-    stars: 3278
+    stars: 3273
     language: C#
     created_at: 2017-10-08
-    pushed_at: 2026-11-11
+    pushed_at: 2026-12-18
     topics:
       - angular
       - architecture
@@ -218,7 +856,7 @@ candidates:
     url: https://github.com/Pungyeon/clean-go-article
     description: A reference for the Go community that covers the fundamentals of writing clean code and
       discusses concrete refactoring examples specific to Go.
-    stars: 3083
+    stars: 3080
     language: null
     created_at: 2019-06-15
     pushed_at: 2023-01-31
@@ -233,11 +871,27 @@ candidates:
     suggested_category: engineering-foundations
     also_matched: []
     first_seen: 2026-11-28
+  - full_name: catcrm-ai/aicrm
+    url: https://github.com/catcrm-ai/aicrm
+    description: 招财猫 AI CRM，是一款免费的CRM客户关系管理产品，支持 Docker 私有化部署、云端版免费使用。
+    stars: 3014
+    language: Shell
+    created_at: 2018-01-29
+    pushed_at: 2026-12-23
+    topics:
+      - aicrm
+      - catcrm
+      - crm
+      - scrm
+    archived: false
+    suggested_category: sales-crm
+    also_matched: []
+    first_seen: 2026-12-26
   - full_name: joebew42/study-path
     url: https://github.com/joebew42/study-path
     description: A curated, open, and ever-evolving learning path focused on practices of software
       development, principles of software design, and software architecture.
-    stars: 3011
+    stars: 3012
     language: null
     created_at: 2015-09-30
     pushed_at: 2026-09-01
@@ -260,143 +914,209 @@ candidates:
     suggested_category: engineering-foundations
     also_matched: []
     first_seen: 2026-11-28
+  - full_name: jeremylongshore/tons-of-skills-marketplace
+    url: https://github.com/jeremylongshore/tons-of-skills-marketplace
+    description: Model-agnostic agent-skills platform with a harness-free canonical layer, verified
+      adapters, and the ccpi package manager. Explore at tonsofskills.com.
+    stars: 3011
+    language: Python
+    created_at: 2025-10-10
+    pushed_at: 2026-12-26
+    topics:
+      - agent-skills
+      - ai
+      - ai-agents
+      - anthropic
+      - automation
+      - claude-code
+      - claude-code-plugins
+      - developer-tools
+      - devops
+      - llm
+      - marketplace
+      - mcp
+      - plugin-marketplace
+      - plugin-system
+      - saas
+      - skills
+    archived: false
+    suggested_category: saas-starters
+    also_matched: []
+    first_seen: 2026-12-26
   - full_name: Illyism/seo-skills
     url: https://github.com/Illyism/seo-skills
-    description: "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents:
-      technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks &
-      GEO."
-    stars: 2203
-    language: JavaScript
+    description: "32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical &
+      on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks."
+    stars: 2705
+    language: null
     created_at: 2026-06-10
-    pushed_at: 2026-11-27
+    pushed_at: 2026-12-15
     topics:
       - agent-skills
       - ai-agents
       - ai-seo
+      - antigravity
+      - claude
       - claude-code
+      - claude-plugin
       - claude-skills
       - codex
-      - content-marketing
-      - copywriting
       - cursor
       - generative-engine-optimization
+      - geo
+      - google-search-console
       - keyword-research
       - link-building
-      - marketing
       - seo
       - seo-audit
       - seo-automation
       - seo-skills
-      - seo-tools
-      - skill-md
       - technical-seo
     archived: false
     suggested_category: marketing-growth
     also_matched: []
     first_seen: 2026-11-28
-  - full_name: marclou/mailcheap
-    url: https://github.com/marclou/mailcheap
-    description: "Newsletters where you pay for the emails you send, not for dormant subscribers, at a
-      fraction of the price of beehiiv and the like. Open source: self-host it, or use
-      mailcheap.ai."
-    stars: 1795
-    language: JavaScript
-    created_at: 2026-10-10
-    pushed_at: 2026-11-06
+  - full_name: Zafer-Liu/Data-Analysis-Agent
+    url: https://github.com/Zafer-Liu/Data-Analysis-Agent
+    description: Self-hosted AI data analyst and text-to-SQL workspace for Excel, CSV, Parquet, PDF
+      tables, and SQL databases. Turn plain-language questions into verifiable SQL, 41 charts,
+      statistical forecasts, and Word/Excel/PPT reports. Ollama & OpenAI-compatible LLMs.
+      Apache-2.0.
+    stars: 2691
+    language: Python
+    created_at: 2026-04-21
+    pushed_at: 2026-12-26
     topics:
+      - agent
+      - ai
+      - ai-agent
       - ai-agents
-      - amazon-ses
-      - beehiiv-alternative
-      - email
-      - email-marketing
-      - mailchimp-alternative
+      - ai-tools
+      - analytics
+      - business-intelligence
+      - charts
+      - chat-with-your-data
+      - data-analysis
+      - data-analytics
+      - data-visualization
+      - datavisualization
+      - llm
+      - nl2sql
+      - ollama
+      - self-hosted
+      - sql
+      - text-to-sql
+      - text2sql
+    archived: false
+    suggested_category: data-analytics
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: komako-workshop/stringers
+    url: https://github.com/komako-workshop/stringers
+    description: "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps
+      SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI &
+      520k-app MCP."
+    stars: 2310
+    language: Python
+    created_at: 2026-11-04
+    pushed_at: 2026-12-26
+    topics:
+      - agent-skills
+      - app-store
+      - app-store-review
+      - claude-code
+      - codex
+      - cursor
+      - design-md
+      - developer-tools
+      - expo
+      - flutter
+      - indie-hacker
+      - ios-animations
+      - ios-design
       - mcp
       - mcp-server
-      - mongodb
-      - newsletter
-      - nextjs
-      - self-hosted
-      - substack-alternative
+      - mobile-ui
+      - onboarding
+      - paywall
+      - react-native
+      - swiftui
     archived: false
-    suggested_category: marketing-growth
+    suggested_category: founder-playbooks
     also_matched: []
-    first_seen: 2026-11-28
-  - full_name: voidlabs/mosaico
-    url: https://github.com/voidlabs/mosaico
-    description: Mosaico - Responsive Email Template Editor
-    stars: 1783
-    language: HTML
-    created_at: 2015-06-04
-    pushed_at: 2026-09-22
-    topics:
-      - builder
-      - email
-      - email-marketing
-      - email-template
-      - javascript
-      - knockout
-    archived: false
-    suggested_category: marketing-growth
-    also_matched: []
-    first_seen: 2026-11-28
-  - full_name: gitcoffee-os/postbot
-    url: https://github.com/gitcoffee-os/postbot
-    description: PostBot 内容同步助手 一款开源的多平台内容同步分发生产力工具。
-      支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。覆盖微信/微博/今日头条/小红书/知乎/百家号/企鹅号/视频号/抖音/快手/哔哩哔哩（B站）等国内主流媒体平台，可轻松扩展兼容
-      X（Twitter）、Facebook、Instagram、TikTok、YouTube、LinkedIn 等国际媒体平台。
-    stars: 1740
+    first_seen: 2026-12-26
+  - full_name: bex-co/beancount-io
+    url: https://github.com/bex-co/beancount-io
+    description: 💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents.
+      Polished iOS & Android app built with React Native + Expo.
+    stars: 2296
     language: TypeScript
-    created_at: 2025-05-30
-    pushed_at: 2026-11-26
+    created_at: 2020-10-02
+    pushed_at: 2026-12-26
     topics:
-      - article
-      - audio
-      - automation
-      - blog
-      - cms
-      - content
-      - html
-      - image-text
-      - markdown
-      - marketing
-      - marketing-automation
-      - media
-      - multiplatform
-      - note
-      - podcast
-      - productivity-tools
-      - social-media
-      - video
+      - accounting
+      - android
+      - beancount
+      - bookkeeping
+      - double-entry
+      - expo
+      - finance
+      - fintech
+      - graphql
+      - ios
+      - ledger
+      - mobile-app
+      - money-manager
+      - personal-finance
+      - plaintext-accounting
+      - react-native
+      - typescript
+    archived: false
+    suggested_category: fundraising-finance
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: scrolltide/ai-studio-skill
+    url: https://github.com/scrolltide/ai-studio-skill
+    description: "Free Claude skill for websites that move when you scroll: scroll films, layered
+      parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at
+      scroll checkpoints on desktop and phone."
+    stars: 1999
+    language: JavaScript
+    created_at: 2026-11-23
+    pushed_at: 2026-12-22
+    topics:
+      - agent-skills
+      - ai-website-builder
+      - anthropic
+      - claude-code
+      - claude-code-plugin
+      - claude-skills
+      - frame-sequence
+      - frontend
+      - landing-page
+      - lenis
+      - parallax
+      - react
+      - scroll-animation
+      - scrollytelling
+      - tailwindcss
+      - vibe-coding
+      - vite
+      - web-design
     archived: false
     suggested_category: marketing-growth
     also_matched: []
-    first_seen: 2026-11-28
-  - full_name: elvisun/newsjack
-    url: https://github.com/elvisun/newsjack
-    description: The open-source skills that turn your agent into a full PR team.
-    stars: 1736
-    language: Go
-    created_at: 2026-05-19
-    pushed_at: 2026-11-25
-    topics:
-      - agents
-      - marketing
-      - productivity
-      - skills
-    archived: false
-    suggested_category: marketing-growth
-    also_matched: []
-    first_seen: 2026-11-28
+    first_seen: 2026-12-26
   - full_name: Speicherstadt/haben
     url: https://github.com/Speicherstadt/haben
     description: "Selbst gehostete Buchhaltung für Freiberufler, Selbstständige, Kleinunternehmer, GmbH
       und UG: E-Rechnung (ZUGFeRD, XRechnung), Belege, Bankabgleich, EÜR oder Bilanz, E-Bilanz und
       Steuererklärungen an ELSTER. Für die GoBD gebaut, DATEV-Export. Open-Source-Alternative zu
       Lexware Office (lexoffice) und sevDesk. Docker-Image für den eigenen Server."
-    stars: 853
+    stars: 1048
     language: TypeScript
     created_at: 2026-10-02
-    pushed_at: 2026-11-28
+    pushed_at: 2026-12-26
     topics:
       - accounting
       - bookkeeping
@@ -422,6 +1142,133 @@ candidates:
     suggested_category: fundraising-finance
     also_matched: []
     first_seen: 2026-11-28
+  - full_name: Fangx-AI/fangxin-skills
+    url: https://github.com/Fangx-AI/fangxin-skills
+    description: 把 AI 变成一人公司真能赚钱的工作流：可一键安装的实战 Skills + 200+ 篇收入与踩坑记录。
+    stars: 1035
+    language: JavaScript
+    created_at: 2026-05-14
+    pushed_at: 2026-12-15
+    topics:
+      - ai
+      - blog
+      - building-in-public
+      - indie-hacker
+      - one-person-company
+      - react
+      - typescript
+      - vite
+    archived: false
+    suggested_category: founder-playbooks
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: VigoZhao/AI-Visual-Prompt-Cookbook
+    url: https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook
+    description: Plug-and-play JSON style prompts for GPT Image 2 (ChatGPT Images 2.0) & Nano Banana Pro
+      (Gemini 3 Pro Image), with text prompts for Midjourney. Copy one style.json, get a consistent
+      look. New styles every week.
+    stars: 1018
+    language: HTML
+    created_at: 2026-05-11
+    pushed_at: 2026-12-22
+    topics:
+      - ai-art
+      - ai-prompts
+      - design-resources
+      - gemini
+      - generative-ai
+      - gpt-image
+      - gpt-image-2
+      - graphic-design
+      - image-generation
+      - json
+      - midjourney
+      - nano-banana
+      - nano-banana-pro
+      - poster-design
+      - prompt-engineering
+      - prompt-library
+      - prompt-templates
+      - prompts
+      - style-transfer
+      - text-to-image
+    archived: false
+    suggested_category: design-ux
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: A7s-AI/a7s-builder
+    url: https://github.com/A7s-AI/a7s-builder
+    description: Wish-driven coding for production-grade products — Agent-native full-stack builder for
+      Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)
+    stars: 888
+    language: TypeScript
+    created_at: 2026-12-14
+    pushed_at: 2026-12-24
+    topics:
+      - ai-agents
+      - claude-code
+      - cloudflare-d1
+      - cloudflare-workers
+      - codex
+      - mcp
+      - saas-starter
+      - tanstack-start
+      - typescript
+      - vibe-coding
+    archived: false
+    suggested_category: saas-starters
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: matheusmongarde/garimpo
+    url: https://github.com/matheusmongarde/garimpo
+    description: "Prospecção no mundo inteiro, grátis e open source: acha negócios no Google Maps em
+      qualquer país, gera um site com o nome de cada um, conversa no WhatsApp na língua do cliente e
+      cobra na moeda dele. Em português, inglês e espanhol. Roda no seu PC ou VPS, com API para
+      agentes de IA."
+    stars: 553
+    language: TypeScript
+    created_at: 2026-11-24
+    pushed_at: 2026-12-26
+    topics:
+      - ai-agents
+      - brasil
+      - claude-code
+      - google-maps
+      - google-maps-scraper
+      - lead-generation
+      - open-source
+      - prospecting
+      - whatsapp
+    archived: false
+    suggested_category: sales-crm
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: qianshuixia/shrimpreel
+    url: https://github.com/qianshuixia/shrimpreel
+    description: Open-source template for "one photo → AI video that follows a viral template" SaaS
+      sites, one site per trending keyword. Cloudflare Workers + D1/R2/KV/Queues, TanStack Start +
+      Hono, Google sign-in, credit packs (Waffo/Dodo), fal.ai video generation, admin console.
+    stars: 508
+    language: TypeScript
+    created_at: 2026-10-20
+    pushed_at: 2026-12-24
+    topics:
+      - ai-video
+      - cloudflare-d1
+      - cloudflare-r2
+      - cloudflare-workers
+      - fal-ai
+      - hono
+      - image-to-video
+      - react
+      - saas-boilerplate
+      - saas-template
+      - tanstack-start
+      - typescript
+    archived: false
+    suggested_category: saas-starters
+    also_matched: []
+    first_seen: 2026-12-26
   - full_name: hehehai/x-hiring
     url: https://github.com/hehehai/x-hiring
     description: 🤗 每日最新招聘信息，使用 Google AI 提取摘要
@@ -438,10 +1285,44 @@ candidates:
     suggested_category: legal-hr-ops
     also_matched: []
     first_seen: 2026-11-28
+  - full_name: saasyland/saasyland.com
+    url: https://github.com/saasyland/saasyland.com
+    description: "Open-source TanStack Start SaaS starter kit: Better Auth, Drizzle + Cloudflare D1,
+      Polar billing and licences, Resend email, an admin console, 9 languages and 100% test
+      coverage. The website code of saasyland.com."
+    stars: 450
+    language: TypeScript
+    created_at: 2023-10-10
+    pushed_at: 2026-12-26
+    topics:
+      - better-auth
+      - boilerplate
+      - cloudflare-d1
+      - cloudflare-workers
+      - drizzle
+      - full-stack-boilerplate
+      - i18n
+      - polar
+      - react
+      - saas
+      - saas-boilerplate
+      - saas-starter
+      - saas-starter-kit
+      - saas-template
+      - shadcn-ui
+      - starter-kit
+      - tailwindcss
+      - tanstack
+      - tanstack-start
+      - typescript
+    archived: false
+    suggested_category: saas-starters
+    also_matched: []
+    first_seen: 2026-12-26
   - full_name: mesaugat/tech-companies-in-nepal
     url: https://github.com/mesaugat/tech-companies-in-nepal
     description: List of tech companies based or working in Nepal. 🇳🇵
-    stars: 432
+    stars: 434
     language: null
     created_at: 2017-03-17
     pushed_at: 2025-11-15
@@ -478,11 +1359,78 @@ candidates:
     suggested_category: legal-hr-ops
     also_matched: []
     first_seen: 2026-11-28
+  - full_name: aa0101181514/tw-legal-rag
+    url: https://github.com/aa0101181514/tw-legal-rag
+    description: "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接
+      Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments,
+      statutes, agency rulings and verifiable citations."
+    stars: 405
+    language: Python
+    created_at: 2026-05-23
+    pushed_at: 2026-12-23
+    topics:
+      - case-law
+      - claude-mcp
+      - court-judgments
+      - law
+      - legal
+      - legal-ai
+      - legal-research
+      - legal-search
+      - legal-tech
+      - llm
+      - mcp
+      - mcp-server
+      - model-context-protocol
+      - python-cli
+      - rag
+      - retrieval-augmented-generation
+      - semantic-search
+      - taiwan
+      - taiwan-law
+      - taiwan-legal
+    archived: false
+    suggested_category: legal-hr-ops
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: userisaziz/google-maps-leads-scraper
+    url: https://github.com/userisaziz/google-maps-leads-scraper
+    description: Free open-source Google Maps scraper for lead generation. Scan any area tile by tile,
+      find business emails, phones & websites, export CSV. Windows, macOS, Linux.
+    stars: 404
+    language: TypeScript
+    created_at: 2026-08-01
+    pushed_at: 2026-12-24
+    topics:
+      - b2b-leads
+      - business-leads
+      - cross-platform
+      - csv-export
+      - data-extraction
+      - desktop-app
+      - electron
+      - email-extractor
+      - google-maps
+      - google-maps-scraper
+      - google-maps-scrapper
+      - lead-generation
+      - local-business
+      - mcp
+      - mcp-server
+      - open-source
+      - playwright
+      - scraper
+      - sqlite
+      - web-scraping
+    archived: false
+    suggested_category: sales-crm
+    also_matched: []
+    first_seen: 2026-12-26
   - full_name: irlab-sdu/fuzi.mingcha
     url: https://github.com/irlab-sdu/fuzi.mingcha
     description: 夫子•明察司法大模型是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM
       为大模型底座，基于海量中文无监督司法语料与有监督司法微调数据训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及司法对话等功能，旨在为用户提供全方位、高精准的法律咨询与解答服务。
-    stars: 402
+    stars: 404
     language: Python
     created_at: 2023-08-31
     pushed_at: 2025-07-30
@@ -500,110 +1448,218 @@ candidates:
     suggested_category: legal-hr-ops
     also_matched: []
     first_seen: 2026-11-28
-  - full_name: accordproject/template-archive
-    url: https://github.com/accordproject/template-archive
-    description: Smart Legal Contracts & Templating System
-    stars: 382
-    language: TypeScript
-    created_at: 2017-11-02
-    pushed_at: 2026-10-20
+  - full_name: namanh11611/flutter_mvvm_riverpod
+    url: https://github.com/namanh11611/flutter_mvvm_riverpod
+    description: Production-ready Flutter MVVM starter template with Riverpod 3, Supabase, RevenueCat,
+      go_router, Firebase & AI-ready AGENTS.md for indie developers.
+    stars: 402
+    language: Dart
+    created_at: 2024-11-28
+    pushed_at: 2026-12-08
     topics:
-      - accord-project
-      - blockchain
-      - cicero
-      - cicero-engine
-      - clause
-      - contracts
-      - corda
-      - digital-asset
-      - ethereum
-      - hyperledger
-      - legal
-      - legal-templates
-      - legaltech
-      - parse
-      - smartcontracts
-      - templates
-      - tezos
+      - ai-coding
+      - flutter
+      - flutter-app
+      - flutter-boilerplate
+      - flutter-examples
+      - flutter-starter
+      - flutter-starter-kit
+      - flutter-template
+      - go-router
+      - indie-hacker
+      - mvvm
+      - mvvm-architecture
+      - mvvm-pattern
+      - mvvm-sample
+      - revenuecat
+      - riverpod
+      - riverpod-examples
+      - riverpod-state-management
+      - supabase
+      - supabase-database
     archived: false
-    suggested_category: legal-hr-ops
+    suggested_category: founder-playbooks
     also_matched: []
-    first_seen: 2026-11-28
-  - full_name: context-dot-dev/enrichable
-    url: https://github.com/context-dot-dev/enrichable
-    description: Open-source AI spreadsheet for data enrichment. Build lead lists from a prompt,
-      research every row with live web data, and find work emails. Powered by Context.dev.
-    stars: 312
-    language: TypeScript
-    created_at: 2026-10-30
-    pushed_at: 2026-11-24
-    topics:
-      - ai
-      - ai-agents
-      - clay-alternative
-      - company-data
-      - data-enrichment
-      - email-finder
-      - lead-enrichment
-      - lead-generation
-      - mcp
-      - mcp-server
-      - nextjs
-      - open-source
-      - openai
-      - prospecting
-      - sales-intelligence
-      - self-hosted
-      - spreadsheet
-      - typescript
-      - web-research
-      - web-scraping
-    archived: false
-    suggested_category: sales-crm
-    also_matched: []
-    first_seen: 2026-11-28
-  - full_name: Kandid-ai/AgentSDR
-    url: https://github.com/Kandid-ai/AgentSDR
-    description: "Open-source AI SDR: email sequences, LinkedIn and WhatsApp outreach, enrichment
-      tables, and an AI CRM that classifies every reply and drafts the answer. Self-hosted, bring
-      your own AI key."
-    stars: 107
-    language: TypeScript
-    created_at: 2026-10-02
-    pushed_at: 2026-11-28
-    topics:
-      - ai-crm
-      - ai-sdr
-      - cold-email
-      - crm
-      - email-outreach
-      - lead-generation
-      - linkedin-automation
-      - outbound
-      - sales-automation
-      - sales-engagement
-      - sdr
-      - whatsapp
-    archived: false
-    suggested_category: sales-crm
-    also_matched: []
-    first_seen: 2026-11-28
-  - full_name: Jakeschincariol/closer-skill
-    url: https://github.com/Jakeschincariol/closer-skill
-    description: "11 Claude skills that run your whole sales team: find leads, cold outreach,
-      follow-ups, call coaching and contracts. Free."
-    stars: 101
+    first_seen: 2026-12-26
+  - full_name: QuestMeet/questmeet-skill
+    url: https://github.com/QuestMeet/questmeet-skill
+    description: This Skill lets your AI agent connect you with the right people or their bots (mostly
+      closed-source) in the opportunity network.
+    stars: 399
     language: Python
-    created_at: 2026-11-01
-    pushed_at: 2026-11-01
+    created_at: 2026-04-20
+    pushed_at: 2026-12-21
     topics:
-      - claude
+      - agent-skills
+      - ai-agent
+      - chatgpt-plugin
+      - chatgpt-skills
       - claude-skills
-      - cold-email
-      - crm
+      - codex-plugin
+      - codex-skills
+      - deepseek-harness
+      - dsh
+      - dsh-pack
+      - dsh-plugin
+      - freelance
+      - hiring
+      - job-search
+      - lead-generation
+      - networking
+      - recruiting
       - sales
-      - sales-coaching
+      - skills
+      - sourcing
     archived: false
     suggested_category: sales-crm
+    also_matched:
+      - legal-hr-ops
+    first_seen: 2026-12-26
+  - full_name: linda-io-03/u-he-more-feedback-machine-2065
+    url: https://github.com/linda-io-03/u-he-more-feedback-machine-2065
+    description: u-he More Feedback Machine 2065 continues the company's delay processor line for
+      Windows users, with dual delay lines and a modulation matrix for shaping feedback.
+    stars: 380
+    language: Rust
+    created_at: 2026-12-22
+    pushed_at: 2026-12-24
+    topics:
+      - alternative-to-feedback-machine
+      - beginner-u-he
+      - feedback
+      - feedback-machine-for-pc
+      - feedback-machine-tutorial
+      - feedback-systems
+      - guide-setup-feedback-machine
+      - haptic-feedback
+      - how-to-install-u-he
+      - u-he-advanced-tutorial
+      - u-he-for-pc
+      - u-he-home-studio-setup
+      - u-he-installation-guide
+      - u-he-more-feedback
+      - u-he-new-version
+      - u-he-pro-2026
+      - u-he-tips-and-tricks
+      - u-he-win-11
+      - user-feedback
+      - visual-feedback
+    archived: false
+    suggested_category: product-management
     also_matched: []
-    first_seen: 2026-11-28
+    first_seen: 2026-12-26
+  - full_name: bmz404/ReelCue
+    url: https://github.com/bmz404/ReelCue
+    description: Video scoring for AI agents. Compare nine music previews, choose a style, and create an
+      original frame-locked score with dialogue, sound effects and editable stems. Works with Codex,
+      Claude Code, Cursor and Gemini CLI.
+    stars: 285
+    language: HTML
+    created_at: 2026-12-03
+    pushed_at: 2026-12-24
+    topics:
+      - ai-music
+      - audio-mixing
+      - cc0-samples
+      - claude-code
+      - clean-stems
+      - codex
+      - cursor-mcp
+      - daw
+      - ffmpeg
+      - gemini-cli
+      - indie-hacker
+      - local-first
+      - mcp-server
+      - multitrack-audio
+      - reelcue
+      - sound-design
+      - suno-alternative
+      - video-editing
+      - video-scoring
+      - web-audio
+    archived: false
+    suggested_category: founder-playbooks
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: tjboudreaux/cc-skills-vc-fundraising
+    url: https://github.com/tjboudreaux/cc-skills-vc-fundraising
+    description: AI-powered pitch analysis, fundraising strategy, and investor relations for startup
+      founders -- a Claude Code plugin grounded in first principles from Sequoia, a16z, Benchmark,
+      and YC
+    stars: 157
+    language: null
+    created_at: 2026-02-19
+    pushed_at: 2026-03-06
+    topics:
+      - ai-tools
+      - board-deck
+      - claude-code
+      - first-principles
+      - fundraising
+      - investor-relations
+      - investor-update
+      - pitch-deck
+      - series-a
+      - startup
+      - startup-toolkit
+      - vc-fundraising
+      - venture-capital
+    archived: false
+    suggested_category: fundraising-finance
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: coordinate-lab/qifei-proposal-skill
+    url: https://github.com/coordinate-lab/qifei-proposal-skill
+    description: QIFEI proposal governance and HTML-first presentation skill
+    stars: 143
+    language: Python
+    created_at: 2026-07-16
+    pushed_at: 2026-12-16
+    topics:
+      - agent-skills
+      - ai-agent
+      - ai-ppt
+      - claude-code
+      - codex
+      - pitch-deck
+      - ppt
+      - ppt-skill
+      - ppt-skills
+      - presentation
+      - proposal
+      - slides
+    archived: false
+    suggested_category: fundraising-finance
+    also_matched: []
+    first_seen: 2026-12-26
+  - full_name: heuv-technologies/graviola-skills
+    url: https://github.com/heuv-technologies/graviola-skills
+    description: Official Graviola AI-agent skills for investor research, fundraising, go-to-market
+      experiments, recruiting, and hiring. Connect the Graviola people-search workspace through MCP
+      to research people, compare evidence, and prepare outreach.
+    stars: 113
+    language: null
+    created_at: 2026-12-08
+    pushed_at: 2026-12-08
+    topics:
+      - ai-agents
+      - ai-skills
+      - b2b
+      - candidate-sourcing
+      - claude-code
+      - fundraising
+      - go-to-market
+      - graviola
+      - hiring
+      - investor-research
+      - mcp
+      - model-context-protocol
+      - people-search
+      - recruiting
+      - sales-prospecting
+      - skills
+    archived: false
+    suggested_category: fundraising-finance
+    also_matched: []
+    first_seen: 2026-12-26
